@@ -1,0 +1,512 @@
+#
+msgid ""
+msgstr ""
+
+#, python-format
+msgid "Deleted %(num)d dataset"
+msgid_plural "Deleted %(num)d datasets"
+msgstr[0] "%(num)d деректер жиыны жойылды"
+msgstr[1] "%(num)d деректер жиыны жойылды"
+msgstr[2] "%(num)d деректер жиыны жойылды"
+
+#, python-format
+msgid "Deleted %(num)d report schedule"
+msgid_plural "Deleted %(num)d report schedules"
+msgstr[0] "%(num)d есеп кестесі жойылды"
+msgstr[1] "%(num)d есеп кестесі жойылды"
+msgstr[2] "%(num)d есеп кестесі жойылды"
+
+#, python-format
+msgid "Deleted %(num)d rules"
+msgid_plural "Deleted %(num)d rules"
+msgstr[0] "%(num)d ереже жойылды"
+msgstr[1] "%(num)d ереже жойылды"
+msgstr[2] "%(num)d ереже жойылды"
+
+#, python-format
+msgid "Deleted %(num)d saved query"
+msgid_plural "Deleted %(num)d saved queries"
+msgstr[0] "%(num)d сақталған сұрау жойылды"
+msgstr[1] "%(num)d сақталған сұрау жойылды"
+msgstr[2] "%(num)d сақталған сұрау жойылды"
+
+#, python-format
+msgid "Deleted %(num)d theme"
+msgid_plural "Deleted %(num)d themes"
+msgstr[0] "%(num)d тақырып жойылды"
+msgstr[1] "%(num)d тақырып жойылды"
+msgstr[2] "%(num)d тақырып жойылды"
+
+#, python-format
+msgid "Deleted %s"
+msgstr "Жойылды: %s"
+
+#, python-format
+msgid "Deleted group: %s"
+msgstr "Топ жойылды: %s"
+
+#, python-format
+msgid "Deleted groups: %s"
+msgstr "Топтар жойылды: %s"
+
+#, python-format
+msgid "Deleted role: %s"
+msgstr "Рөл жойылды: %s"
+
+#, python-format
+msgid "Deleted roles: %s"
+msgstr "Рөлдер жойылды: %s"
+
+#, python-format
+msgid "Deleted user registration for user: %s"
+msgstr "Пайдаланушы тіркелуі жойылды: %s"
+
+#, python-format
+msgid "Deleted user: %s"
+msgstr "Пайдаланушы жойылды: %s"
+
+#, python-format
+msgid "Deleted users: %s"
+msgstr "Пайдаланушылар жойылды: %s"
+
+#, python-format
+msgid "Deleted: %s"
+msgstr "Жойылды: %s"
+
+msgid ""
+"Deleting a tab will remove all content within it and will deactivate any "
+"related alerts or reports. You may still reverse this action with the"
+msgstr ""
+"Вкладканы жою оның барлық мазмұнын жояды және байланысты ескертулер мен "
+"есептерді өшіреді. Бұл әрекетті болдырмауға болады"
+
+msgid "Delimited long & lat single column"
+msgstr "Бойлық пен ендік бір бағанда"
+
+msgid "Delimiter"
+msgstr "Ажыратқыш"
+
+msgid "Delivery method"
+msgstr "Жеткізу әдісі"
+
+msgid "Density"
+msgstr "Тығыздық"
+
+msgid "Dependent on"
+msgstr "Тәуелді"
+
+msgid "Descending"
+msgstr "Кему ретімен"
+
+msgid "Description"
+msgstr "Сипаттама"
+
+msgid "Description (this can be seen in the list)"
+msgstr "Сипаттама (тізімде көрінеді)"
+
+msgid "Description Columns"
+msgstr "Сипаттама бағандары"
+
+msgid "Description text that shows up below your Big Number"
+msgstr "Үлкен санның астында көрсетілетін сипаттама мәтіні"
+
+msgid "Deselect all"
+msgstr "Барлық таңдауды алып тастау"
+
+msgid "Design with"
+msgstr "Дизайн жасау"
+
+msgid "Details"
+msgstr "Мәліметтер"
+
+msgid "Details of the certification"
+msgstr "Сертификаттау мәліметтері"
+
+msgid "Determines how whiskers and outliers are calculated."
+msgstr "\"Мұрттар\" мен ауытқулардың қалай есептелетінін анықтайды."
+
+msgid ""
+"Determines whether or not this dashboard is visible in the list of all "
+"dashboards"
+msgstr ""
+"Бұл дашбордтың барлық дашбордтар тізімінде көрінетін-көрінбейтінін анықтайды"
+
+msgid "Diamond"
+msgstr "Ромб"
+
+msgid "Did you mean:"
+msgstr "Мүмкін сіз мынаны іздедіңіз:"
+
+msgid "Difference"
+msgstr "Айырмашылық"
+
+msgid "Dim Gray"
+msgstr "Күңгірт сұр"
+
+msgid "Dimension"
+msgstr "Өлшем"
+
+msgid "Dimension is required"
+msgstr "Өлшем қажет"
+
+msgid "Dimension members"
+msgstr "Өлшем элементтері"
+
+msgid "Dimension selection"
+msgstr "Өлшемді таңдау"
+
+msgid "Dimension to use on x-axis."
+msgstr "X осінде қолданылатын өлшем."
+
+msgid "Dimension to use on y-axis."
+msgstr "Y осінде қолданылатын өлшем."
+
+msgid "Dimension values"
+msgstr "Өлшем мәндері"
+
+msgid "Dimensions"
+msgstr "Өлшемдер"
+
+msgid ""
+"Dimensions contain qualitative values such as names, dates, or geographical "
+"data. Use dimensions to categorize, segment, and reveal the details in your "
+"data. Dimensions affect the level of detail in the view."
+msgstr ""
+"Өлшемдер сапалық мәндерді қамтиды, мысалы, атаулар, күндер немесе "
+"географиялық деректер. Деректерді санаттау, сегменттеу және егжей-тегжейін "
+"ашу үшін өлшемдерді пайдаланыңыз. Өлшемдер көріністің егжей-тегжейлі "
+"деңгейіне әсер етеді."
+
+msgid "Directed Force Layout"
+msgstr "Бағытталған күш схемасы"
+
+msgid "Directional"
+msgstr "Бағытталған"
+
+msgid "Disable SQL Lab data preview queries"
+msgstr "SQL Lab деректерін алдын ала қарау сұрауларын өшіру"
+
+msgid ""
+"Disable data preview when fetching table metadata in SQL Lab.  Useful to "
+"avoid browser performance issues when using  databases with very wide "
+"tables."
+msgstr ""
+"SQL Lab-та кесте метадеректерін алу кезінде деректерді алдын ала қарауды "
+"өшіру. Өте кең кестелері бар дерекқорларды пайдалану кезінде браузер "
+"өнімділігі мәселелерін болдырмау үшін пайдалы."
+
+msgid "Disable drill to detail"
+msgstr "Егжей-тегжейге өтуді өшіру"
+
+msgid "Disable embedding?"
+msgstr "Ендіруді өшіру керек пе?"
+
+msgid "Disabled"
+msgstr "Өшірулі"
+
+msgid "Disables the drill to detail feature for this database."
+msgstr "Бұл дерекқор үшін егжей-тегжейге өту мүмкіндігін өшіреді."
+
+msgid "Discard"
+msgstr "Өзгерістерден бас тарту"
+
+msgid "Display Name"
+msgstr "Көрсетілетін атау"
+
+msgid "Display all"
+msgstr "Барлығын көрсету"
+
+msgid "Display column in the chart"
+msgstr "Бағанды диаграммада көрсету"
+
+msgid "Display column level subtotal"
+msgstr "Баған деңгейіндегі аралық қорытындыны көрсету"
+
+msgid "Display column level total"
+msgstr "Баған деңгейіндегі қорытындыны көрсету"
+
+msgid "Display column name"
+msgstr "Баған атауын көрсету"
+
+msgid "Display configuration"
+msgstr "Дисплей конфигурациясы"
+
+msgid "Display headers for each column at the top of the matrix"
+msgstr "Матрицаның жоғарғы жағында әрбір баған үшін тақырыптарды көрсету"
+
+msgid "Display labels for each row on the left side of the matrix"
+msgstr "Матрицаның сол жағында әрбір жол үшін белгілерді көрсету"
+
+msgid ""
+"Display metrics side by side within each column, as opposed to each column "
+"being displayed side by side for each metric."
+msgstr ""
+"Әрбір бағанда өлшемдерді қатар көрсету, әрбір өлшем үшін әрбір бағанды қатар"
+" көрсетуге қарама-қарсы."
+
+msgid ""
+"Display percents in the label and tooltip as the percent of the total value,"
+" from the first step of the funnel, or from the previous step in the funnel."
+msgstr ""
+"Белгіде және құралдар кеңесінде пайыздарды жалпы мәннен, шұңқырдың бірінші "
+"қадамынан немесе шұңқырдың алдыңғы қадамынан пайыз ретінде көрсету."
+
+msgid "Display row level subtotal"
+msgstr "Жол деңгейіндегі аралық қорытындыны көрсету"
+
+msgid "Display row level total"
+msgstr "Жол деңгейіндегі қорытындыны көрсету"
+
+msgid "Display type icon"
+msgstr "Түр белгішесін көрсету"
+
+msgid ""
+"Displays connections between entities in a graph structure. Useful for "
+"mapping relationships and showing which nodes are important in a network. "
+"Graph charts can be configured to be force-directed or circulate. If your "
+"data has a geospatial component, try the deck.gl Arc chart."
+msgstr ""
+"Граф құрылымындағы нысандар арасындағы байланыстарды көрсетеді. Қарым-"
+"қатынастарды картаға түсіру және желіде қай түйіндер маңызды екенін көрсету "
+"үшін пайдалы. Граф диаграммаларын күшпен бағытталған немесе айналымды етіп "
+"конфигурациялауға болады. Егер деректеріңізде геокеңістіктік компонент "
+"болса, deck.gl Arc диаграммасын қолданып көріңіз."
+
+msgid "Distribute across"
+msgstr "Бойынша тарату"
+
+msgid "Distribution"
+msgstr "Таралу"
+
+msgid "Divider"
+msgstr "Бөлгіш"
+
+msgid ""
+"Divides each category into subcategories based on the values in the "
+"dimension. It can be used to exclude intersections."
+msgstr ""
+"Өлшемдегі мәндерге негізделген әрбір санатты ішкі санаттарға бөледі. Оны "
+"қиылысуларды болдырмау үшін пайдалануға болады."
+
+msgid "Do you want a donut or a pie?"
+msgstr "Дөңгелек пе әлде шеңбер диаграмма ма?"
+
+msgid "Documentation"
+msgstr "Құжаттама"
+
+msgid "Domain"
+msgstr "Домен"
+
+msgid "Don't refresh"
+msgstr "Жаңартпау"
+
+msgid "Donut"
+msgstr "Дөңгелек диаграмма"
+
+msgid "Dotted"
+msgstr "Нүктелі"
+
+msgid "Download"
+msgstr "Жүктеу"
+
+msgid "Download as Image"
+msgstr "Сурет ретінде жүктеу"
+
+msgid "Download as image"
+msgstr "Сурет ретінде жүктеу"
+
+msgid "Download is on the way"
+msgstr "Жүктеу орындалуда"
+
+msgid "Download to CSV"
+msgstr "CSV форматында жүктеу"
+
+#, python-format
+msgid ""
+"Downloading %(rows)s rows based on the LIMIT configuration. If you want the "
+"entire result set, you need to adjust the LIMIT."
+msgstr ""
+"LIMIT конфигурациясына негізделген %(rows)s жол жүктелуде. Егер сізге толық "
+"нәтиже жиынтығы қажет болса, LIMIT параметрін реттеуіңіз керек."
+
+msgid "Draft"
+msgstr "Жоба"
+
+msgid "Drag and drop components and charts to the dashboard"
+msgstr "Компоненттер мен диаграммаларды дашбордқа сүйреп апарыңыз"
+
+msgid "Drag and drop components to this tab"
+msgstr "Компоненттерді осы қойындыға сүйреп апарыңыз"
+
+msgid ""
+"Drag columns and metrics here to customize tooltip content. Order matters - "
+"items will appear in the same order in tooltips. Click the button to "
+"manually select columns and metrics."
+msgstr ""
+"Құралдар кеңесінің мазмұнын реттеу үшін бағандар мен өлшемдерді осында "
+"сүйреңіз. Тапсырыс маңызды - элементтер құралдар кеңестерінде бірдей ретпен "
+"пайда болады. Бағандар мен өлшемдерді қолмен таңдау үшін түймені басыңыз."
+
+msgid "Draw a marker on data points. Only applicable for line types."
+msgstr ""
+"Деректер нүктелеріне маркер салыңыз. Тек сызық түрлері үшін қолданылады."
+
+msgid "Draw area under curves. Only applicable for line types."
+msgstr ""
+"Қисықтардың астындағы аймақты сызыңыз. Тек сызық түрлері үшін қолданылады."
+
+msgid "Draw line from Pie to label when labels outside?"
+msgstr "Белгілер сыртта болғанда дөңгелектен белгіге сызық сызу керек пе?"
+
+msgid "Draw split lines for minor axis ticks"
+msgstr "Кіші ось белгілері үшін бөлу сызықтарын сызу"
+
+msgid "Draw split lines for minor y-axis ticks"
+msgstr "Кіші Y осі белгілері үшін бөлу сызықтарын сызу"
+
+msgid "Drill by"
+msgstr "Бойынша егжей-тегжейлеу"
+
+msgid "Drill by is not available for this data point"
+msgstr "Бұл деректер нүктесі үшін егжей-тегжейлеу қолжетімсіз"
+
+msgid "Drill by is not yet supported for this chart type"
+msgstr "Бұл диаграмма түрі үшін егжей-тегжейлеуге әлі қолдау көрсетілмейді"
+
+#, python-format
+msgid "Drill by: %s"
+msgstr "Бойынша егжей-тегжейлеу: %s"
+
+msgid "Drill to detail"
+msgstr "Егжей-тегжейге өту"
+
+msgid "Drill to detail by"
+msgstr "Бойынша егжей-тегжейге өту"
+
+msgid "Drill to detail by value is not yet supported for this chart type."
+msgstr ""
+"Мән бойынша егжей-тегжейге өтуге бұл диаграмма түрі үшін әлі қолдау "
+"көрсетілмейді."
+
+msgid ""
+"Drill to detail is disabled because this chart does not group data by "
+"dimension value."
+msgstr ""
+"Егжей-тегжейге өту өшірілген, себебі бұл диаграмма деректерді өлшем мәні "
+"бойынша топтастырмайды."
+
+msgid ""
+"Drill to detail is disabled for this database. Change the database settings "
+"to enable it."
+msgstr ""
+"Бұл дерекқор үшін егжей-тегжейге өту өшірілген. Оны қосу үшін дерекқор "
+"параметрлерін өзгертіңіз."
+
+#, python-format
+msgid "Drill to detail: %s"
+msgstr "Егжей-тегжейге өту: %s"
+
+msgid "Drop a column here or click"
+msgid_plural "Drop columns here or click"
+msgstr[0] "Бағанды осында тастаңыз немесе басыңыз"
+msgstr[1] "Бағандарды осында тастаңыз немесе басыңыз"
+msgstr[2] "Бағандарды осында тастаңыз немесе басыңыз"
+
+msgid "Drop a column/metric here or click"
+msgid_plural "Drop columns/metrics here or click"
+msgstr[0] "Бағанды/өлшемді осында тастаңыз немесе басыңыз"
+msgstr[1] "Бағандарды/өлшемдерді осында тастаңыз немесе басыңыз"
+msgstr[2] "Бағандарды/өлшемдерді осында тастаңыз немесе басыңыз"
+
+msgid "Drop a temporal column here or click"
+msgstr "Уақытша бағанды осында тастаңыз немесе басыңыз"
+
+msgid "Drop columns/metrics here or click"
+msgstr "Бағандарды/өлшемдерді осында тастаңыз немесе басыңыз"
+
+msgid "Dttm"
+msgstr "Күні-уақыты"
+
+msgid "Duplicate"
+msgstr "Көшірмесін жасау"
+
+#, python-format
+msgid "Duplicate column name(s): %(columns)s"
+msgstr "Қайталанатын баған атау(лар)ы: %(columns)s"
+
+#, python-format
+msgid ""
+"Duplicate column/metric labels: %(labels)s. Please make sure all columns and"
+" metrics have a unique label."
+msgstr ""
+"Қайталанатын баған/өлшем белгілері: %(labels)s. Барлық бағандар мен "
+"өлшемдердің бірегей белгісі бар екеніне көз жеткізіңіз."
+
+msgid "Duplicate dataset"
+msgstr "Деректер жиынының көшірмесін жасау"
+
+msgid "Duplicate role"
+msgstr "Рөлдің көшірмесін жасау"
+
+#, python-format
+msgid "Duplicate role %(name)s"
+msgstr "%(name)s рөлінің көшірмесін жасау"
+
+msgid "Duplicate tab"
+msgstr "Қойындының көшірмесін жасау"
+
+msgid "Duration"
+msgstr "Ұзақтығы"
+
+msgid ""
+"Duration (in seconds) of the caching timeout for charts of this database. A "
+"timeout of 0 indicates that the cache never expires, and -1 bypasses the "
+"cache. Note this defaults to the global timeout if undefined."
+msgstr ""
+"Осы дерекқордың диаграммалары үшін кэштеу күту уақытының ұзақтығы "
+"(секундпен). 0 күту уақыты кэштің ешқашан аяқталмайтынын білдіреді, ал -1 "
+"кэшті айналып өтеді. Егер анықталмаған болса, бұл әдепкі бойынша жаһандық "
+"күту уақытына сәйкес келетінін ескеріңіз."
+
+msgid ""
+"Duration (in seconds) of the caching timeout for this chart. Set to -1 to "
+"bypass the cache. Note this defaults to the dataset's timeout if undefined."
+msgstr ""
+"Осы диаграмма үшін кэштеу күту уақытының ұзақтығы (секундпен). Кэшті айналып"
+" өту үшін -1 мәнін орнатыңыз. Егер анықталмаған болса, бұл әдепкі бойынша "
+"деректер жиынының күту уақытына сәйкес келетінін ескеріңіз."
+
+msgid ""
+"Duration (in seconds) of the metadata caching timeout for schemas of this "
+"database. If left unset, the cache never expires."
+msgstr ""
+"Осы дерекқордың схемалары үшін метадеректерді кэштеу күту уақытының ұзақтығы"
+" (секундпен). Егер орнатылмаса, кэш ешқашан аяқталмайды."
+
+msgid ""
+"Duration (in seconds) of the metadata caching timeout for tables of this "
+"database. If left unset, the cache never expires. "
+msgstr ""
+"Осы дерекқордың кестелері үшін метадеректерді кэштеу күту уақытының ұзақтығы"
+" (секундпен). Егер орнатылмаса, кэш ешқашан аяқталмайды."
+
+msgid "Duration Ms"
+msgstr "Ұзақтығы (мс)"
+
+msgid "Duration in ms (1.40008 => 1ms 400µs 80ns)"
+msgstr "Ұзақтығы мс (1.40008 => 1мс 400µs 80нс)"
+
+msgid "Duration in ms (100.40008 => 100ms 400µs 80ns)"
+msgstr "Ұзақтығы мс (100.40008 => 100мс 400µs 80нс)"
+
+msgid "Duration in ms (10500 => 0:10.5)"
+msgstr "Ұзақтығы мс (10500 => 0:10.5)"
+
+msgid "Duration in ms (66000 => 1m 6s)"
+msgstr "Ұзақтығы мс (66000 => 1мин 6сек)"
+
+msgid "Dynamic Aggregation Function"
+msgstr "Динамикалық агрегация функциясы"
+
+msgid "Dynamic group by"
+msgstr "Динамикалық топтау"

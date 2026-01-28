@@ -1,0 +1,497 @@
+#
+msgid ""
+msgstr ""
+
+msgid "Add new color formatter"
+msgstr "Жаңа түс пішімдегішін қосу"
+
+msgid "Add new formatter"
+msgstr "Жаңа пішімдегіш қосу"
+
+msgid "Add or edit filters"
+msgstr "Сүзгілерді қосу немесе өңдеу"
+
+msgid "Add report"
+msgstr "Есеп қосу"
+
+msgid "Add required control values to preview chart"
+msgstr "Диаграмманы алдын ала қарау үшін қажетті басқару мәндерін қосыңыз"
+
+msgid "Add required control values to save chart"
+msgstr "Диаграмманы сақтау үшін қажетті басқару мәндерін қосыңыз"
+
+msgid "Add sheet"
+msgstr "Парақ қосу"
+
+msgid "Add tag to entities"
+msgstr "Нысандарға тег қосу"
+
+msgid "Add the name of the chart"
+msgstr "Диаграмма атауын қосыңыз"
+
+msgid "Add the name of the dashboard"
+msgstr "Дашборд атауын қосыңыз"
+
+msgid "Add theme"
+msgstr "Тақырып қосу"
+
+msgid "Add to dashboard"
+msgstr "Дашбордқа қосу"
+
+msgid "Added"
+msgstr "Қосылды"
+
+#, python-format
+msgid "Added 1 new column to the virtual dataset"
+msgid_plural "Added %s new columns to the virtual dataset"
+msgstr[0] "Добавлен 1 новый столбец в виртуальный датасет"
+msgstr[1] "Добавлено %s новых столбца в виртуальный датасет"
+msgstr[2] "Добавлено %s новых столбцов в виртуальный датасет"
+
+#, python-format
+msgid "Added to 1 dashboard"
+msgid_plural "Added to %s dashboards"
+msgstr[0] "Добавлено на один дашборд"
+msgstr[1] "Добавлено на %s дашборда"
+msgstr[2] "Добавлено на %s дашбордов"
+
+msgid "Additional Parameters"
+msgstr "Қосымша параметрлер"
+
+msgid "Additional fields may be required"
+msgstr "Қосымша өрістер қажет болуы мүмкін"
+
+msgid "Additional information"
+msgstr "Қосымша ақпарат"
+
+msgid "Additional padding for legend."
+msgstr "Шартты белгілер үшін қосымша шегініс."
+
+msgid "Additional parameters"
+msgstr "Қосымша параметрлер"
+
+msgid "Additional settings."
+msgstr "Қосымша параметрлер."
+
+msgid "Additional text to add before or after the value, e.g. unit"
+msgstr ""
+"Мәннің алдына немесе артына қосылатын қосымша мәтін, мысалы, өлшем бірлігі"
+
+msgid "Additive"
+msgstr "Қосымша"
+
+msgid ""
+"Adds color to the chart symbols based on the positive or negative change "
+"from the comparison value."
+msgstr ""
+"Салыстыру мәніндегі оң немесе теріс өзгеріске негізделген диаграмма "
+"таңбаларына түс қосады."
+
+msgid "Adjust how this database will interact with SQL Lab."
+msgstr "Бұл дерекқордың SQL зертханасымен өзара әрекеттесуін реттеңіз."
+
+msgid "Adjust performance settings of this database."
+msgstr "Бұл дерекқордың өнімділік параметрлерін реттеңіз."
+
+msgid "Advanced"
+msgstr "Кеңейтілген"
+
+msgid "Advanced Analytics"
+msgstr "Кеңейтілген аналитика"
+
+msgid "Advanced Data type"
+msgstr "Кеңейтілген деректер түрі"
+
+msgid "Advanced analytics"
+msgstr "Кеңейтілген аналитика"
+
+msgid "Advanced analytics Query A"
+msgstr "Кеңейтілген аналитика Сұрау A"
+
+msgid "Advanced analytics Query B"
+msgstr "Кеңейтілген аналитика Сұрау B"
+
+msgid "Advanced analytics post processing"
+msgstr "Кеңейтілген аналитиканы кейінгі өңдеу"
+
+msgid "Advanced data type"
+msgstr "Кеңейтілген деректер түрі"
+
+msgid "Advanced settings"
+msgstr "Кеңейтілген параметрлер"
+
+msgid "Advanced-Analytics"
+msgstr "Кеңейтілген-Аналитика"
+
+msgid "Affected Charts"
+msgstr "Әсер етілген диаграммалар"
+
+msgid "Affected Dashboards"
+msgstr "Әсер етілген дашбордтар"
+
+msgid "After"
+msgstr "Кейін"
+
+msgid ""
+"After making the changes, copy the query and paste in the virtual dataset "
+"SQL snippet settings."
+msgstr ""
+"Өзгерістерді енгізгеннен кейін сұрауды көшіріп, виртуалды деректер жиынының "
+"SQL үзіндісінің параметрлеріне қойыңыз."
+
+msgid "Aggregate"
+msgstr "Агрегаттау"
+
+msgid "Aggregate Mean"
+msgstr "Агрегатталген орташа"
+
+msgid "Aggregate Sum"
+msgstr "Агрегатталған қосынды"
+
+msgid ""
+"Aggregate function applied to the list of points in each cluster to produce "
+"the cluster label."
+msgstr ""
+"Кластер белгісін жасау үшін әрбір кластердегі нүктелер тізіміне қолданылатын"
+" жиынтық функция."
+
+msgid ""
+"Aggregate function to apply when pivoting and computing the total rows and "
+"columns"
+msgstr ""
+"Жиынтық кесте құру және жалпы жолдар мен бағандарды есептеу кезінде "
+"қолданылатын жиынтық функция"
+
+msgid ""
+"Aggregates data within the boundary of grid cells and maps the aggregated "
+"values to a dynamic color scale"
+msgstr ""
+"Тор ұяшықтарының шекарасындағы деректерді біріктіреді және жинақталған "
+"мәндерді динамикалық түс шкаласымен салыстырады"
+
+msgid "Aggregation"
+msgstr "Агрегация"
+
+msgid "Aggregation Method"
+msgstr "Агрегация әдісі"
+
+msgid "Aggregation function"
+msgstr "Агрегация функциясы"
+
+msgid "Alert"
+msgstr "Ескерту"
+
+msgid "Alert Triggered, In Grace Period"
+msgstr "Ескерту іске қосылды, жеңілдік кезеңінде"
+
+msgid "Alert condition"
+msgstr "Ескерту шарты"
+
+msgid "Alert contents"
+msgstr "Ескерту мазмұны"
+
+msgid "Alert ended grace period."
+msgstr "Ескерту жеңілдік кезеңін аяқтады."
+
+msgid "Alert failed"
+msgstr "Ескерту сәтсіз аяқталды"
+
+msgid "Alert fired during grace period."
+msgstr "Ескерту жеңілдік кезеңінде іске қосылды."
+
+msgid "Alert found an error while executing a query."
+msgstr "Ескерту сұрауды орындау кезінде қате тапты."
+
+msgid "Alert is active"
+msgstr "Ескерту белсенді"
+
+msgid "Alert name"
+msgstr "Ескерту атауы"
+
+msgid "Alert on grace period"
+msgstr "Жеңілдік кезеңіндегі ескерту"
+
+msgid "Alert query returned a non-number value."
+msgstr "Ескерту сұрауы сан емес мәнді қайтарды."
+
+msgid "Alert query returned more than one column."
+msgstr "Ескерту сұрауы бірнеше баған қайтарды."
+
+#, python-format
+msgid ""
+"Alert query returned more than one column. %(num_cols)s columns returned"
+msgstr "Ескерту сұрауы бірнеше баған қайтарды. %(num_cols)s баған қайтарылды"
+
+msgid "Alert query returned more than one row."
+msgstr "Ескерту сұрауы бірнеше жол қайтарды."
+
+#, python-format
+msgid "Alert query returned more than one row. %(num_rows)s rows returned"
+msgstr "Ескерту сұрауы бірнеше жол қайтарды. %(num_rows)s жол қайтарылды"
+
+msgid "Alert running"
+msgstr "Ескерту орындалуда"
+
+msgid "Alert triggered, notification sent"
+msgstr "Ескерту іске қосылды, хабарлама жіберілді"
+
+msgid "Alert validator config error."
+msgstr "Ескерту валидаторының конфигурация қатесі."
+
+msgid "Alerts"
+msgstr "Ескертулер"
+
+msgid "Alerts & Reports"
+msgstr "Ескертулер мен есептер"
+
+msgid "Alerts & reports"
+msgstr "Ескертулер мен есептер"
+
+msgid "Align +/-"
+msgstr "+/- туралау"
+
+msgid "All"
+msgstr "Барлығы"
+
+#, python-format
+msgid "All %s hidden columns"
+msgstr "Все скрытые столбцы (%s)"
+
+msgid "All Text"
+msgstr "Барлық мәтін"
+
+msgid "All charts"
+msgstr "Барлық диаграммалар"
+
+msgid "All charts/global scoping"
+msgstr "Все диаграммы (глобальная область)"
+
+msgid "All filters"
+msgstr "Барлық сүзгілер"
+
+msgid "All panels"
+msgstr "Барлық панельдер"
+
+msgid "All records"
+msgstr "Барлық жазбалар"
+
+msgid "Allow CREATE TABLE AS"
+msgstr "CREATE TABLE AS рұқсат ету"
+
+msgid "Allow CREATE VIEW AS"
+msgstr "CREATE VIEW AS рұқсат ету"
+
+msgid "Allow DDL and DML"
+msgstr "DDL және DML рұқсат ету"
+
+msgid "Allow changing catalogs"
+msgstr "Каталогтарды өзгертуге рұқсат ету"
+
+msgid ""
+"Allow column names to be changed to case insensitive format, if supported "
+"(e.g. Oracle, Snowflake)."
+msgstr ""
+"Баған атауларын регистрді ескермейтін пішімге өзгертуге рұқсат етіңіз, егер "
+"қолдау көрсетілсе (мысалы, Oracle, Snowflake)."
+
+msgid "Allow columns to be rearranged"
+msgstr "Бағандарды қайта реттеуге рұқсат ету"
+
+msgid "Allow creation of new tables based on queries"
+msgstr "Сұраулар негізінде жаңа кестелер жасауға рұқсат ету"
+
+msgid "Allow creation of new values"
+msgstr "Жаңа мәндерді жасауға рұқсат ету"
+
+msgid "Allow creation of new views based on queries"
+msgstr "Сұраулар негізінде жаңа көріністер жасауға рұқсат ету"
+
+msgid "Allow data manipulation language"
+msgstr "Деректерді манипуляциялау тіліне рұқсат ету"
+
+msgid ""
+"Allow end user to drag-and-drop column headers to rearrange them. Note their"
+" changes won't persist for the next time they open the chart."
+msgstr ""
+"Соңғы пайдаланушыға баған тақырыптарын қайта реттеу үшін сүйреп апаруға "
+"рұқсат етіңіз. Олардың өзгертулері диаграмманы келесі жолы ашқанда "
+"сақталмайтынын ескеріңіз."
+
+msgid "Allow file uploads to database"
+msgstr "Дерекқорға файлдарды жүктеуге рұқсат ету"
+
+msgid "Allow node selections"
+msgstr "Түйіндерді таңдауға рұқсат ету"
+
+msgid ""
+"Allow the execution of DDL (Data Definition Language: CREATE, DROP, "
+"TRUNCATE, etc.) and DML (Data Modification Language: INSERT, UPDATE, DELETE,"
+" etc)"
+msgstr ""
+"DDL (Data Definition Language: CREATE, DROP, TRUNCATE және т.б.) және DML "
+"(Data Modification Language: INSERT, UPDATE, DELETE және т.б.) орындауға "
+"рұқсат етіңіз."
+
+msgid "Allow this database to be explored"
+msgstr "Бұл дерекқорды зерттеуге рұқсат ету"
+
+msgid "Allow this database to be queried in SQL Lab"
+msgstr "Бұл дерекқорға SQL зертханасында сұрау салуға рұқсат ету"
+
+msgid "Allow users to select multiple values for this filter"
+msgstr "Пайдаланушыларға осы сүзгі үшін бірнеше мән таңдауға рұқсат ету"
+
+msgid "Allowed Domains (comma separated)"
+msgstr "Рұқсат етілген домендер (үтірмен ажыратылған)"
+
+msgid "Alphabetical"
+msgstr "Алфавиттік"
+
+msgid ""
+"Also known as a box and whisker plot, this visualization compares the "
+"distributions of a related metric across multiple groups. The box in the "
+"middle emphasizes the mean, median, and inner 2 quartiles. The whiskers "
+"around each box visualize the min, max, range, and outer 2 quartiles."
+msgstr ""
+"Сондай-ақ жәшік пен мұрт сызбасы ретінде белгілі, бұл визуализация бірнеше "
+"топтар бойынша қатысты метриканың үлестірімін салыстырады. Ортасындағы жәшік"
+" орташа мәнді, медиананы және ішкі 2 квартильді баса көрсетеді. Әр жәшіктің "
+"айналасындағы мұрттар мин, макс, ауқым және сыртқы 2 квартильді бейнелейді."
+
+msgid "Altered"
+msgstr "Өзгертілді"
+
+msgid "Always filter main datetime column"
+msgstr "Негізгі уақыт бағанын әрқашан сүзу"
+
+msgid "An Error Occurred"
+msgstr "Қате орын алды"
+
+#, python-format
+msgid "An alert named \"%(name)s\" already exists"
+msgstr "\"%(name)s\" атты ескерту бұрыннан бар"
+
+msgid ""
+"An enclosed time range (both start and end) must be specified when using a "
+"Time Comparison."
+msgstr ""
+"Уақытты салыстыруды пайдаланған кезде жабық уақыт ауқымы (басталуы да, "
+"аяқталуы да) көрсетілуі керек."
+
+msgid ""
+"An engine must be specified when passing individual parameters to a "
+"database."
+msgstr ""
+"Дерекқорға жеке параметрлерді жіберген кезде қозғалтқыш көрсетілуі керек."
+
+msgid "An error has occurred"
+msgstr "Қате орын алды"
+
+msgid "An error occurred"
+msgstr "Қате орын алды"
+
+msgid "An error occurred saving dataset"
+msgstr "Деректер жиынын сақтау кезінде қате орын алды"
+
+msgid "An error occurred when running alert query"
+msgstr "Ескерту сұрауын орындау кезінде қате орын алды"
+
+msgid "An error occurred while accessing the copy link."
+msgstr "Көшіру сілтемесіне кіру кезінде қате орын алды."
+
+msgid "An error occurred while accessing the extension."
+msgstr "Кеңейтімге кіру кезінде қате орын алды."
+
+msgid "An error occurred while accessing the value."
+msgstr "Мәнге кіру кезінде қате орын алды."
+
+msgid ""
+"An error occurred while collapsing the table schema. Please contact your "
+"administrator."
+msgstr "Кесте схемасын тасалау кезінде қате орын алды. Әкімшіге хабарласыңыз."
+
+#, python-format
+msgid "An error occurred while creating %ss: %s"
+msgstr "%s жасау кезінде қате орын алды: %s"
+
+msgid "An error occurred while creating the copy link."
+msgstr "Көшіру сілтемесін жасау кезінде қате орын алды."
+
+msgid "An error occurred while creating the data source"
+msgstr "Дереккөзді жасау кезінде қате орын алды"
+
+msgid "An error occurred while creating the extension."
+msgstr "Кеңейтімді жасау кезінде қате орын алды."
+
+msgid "An error occurred while creating the value."
+msgstr "Мәнді жасау кезінде қате орын алды."
+
+msgid "An error occurred while deleting the extension."
+msgstr "Кеңейтімді жою кезінде қате орын алды."
+
+msgid "An error occurred while deleting the value."
+msgstr "Мәнді жою кезінде қате орын алды."
+
+msgid ""
+"An error occurred while expanding the table schema. Please contact your "
+"administrator."
+msgstr "Кесте схемасын кеңейту кезінде қате орын алды. Әкімшіге хабарласыңыз."
+
+#, python-format
+msgid "An error occurred while fetching %s info: %s"
+msgstr "%s ақпаратын алу кезінде қате орын алды: %s"
+
+#, python-format
+msgid "An error occurred while fetching %ss: %s"
+msgstr "%s алу кезінде қате орын алды: %s"
+
+msgid "An error occurred while fetching available CSS templates"
+msgstr "Қолжетімді CSS шаблондарын алу кезінде қате орын алды"
+
+msgid "An error occurred while fetching available themes"
+msgstr "Қолжетімді тақырыптарды алу кезінде қате орын алды"
+
+#, python-format
+msgid "An error occurred while fetching chart owners values: %s"
+msgstr "Диаграмма иелерінің мәндерін алу кезінде қате орын алды: %s"
+
+#, python-format
+msgid "An error occurred while fetching dashboard owner values: %s"
+msgstr "Дашборд иесінің мәндерін алу кезінде қате орын алды: %s"
+
+msgid "An error occurred while fetching dashboards"
+msgstr "Дашбордтарды алу кезінде қате орын алды"
+
+#, python-format
+msgid "An error occurred while fetching dashboards: %s"
+msgstr "Дашбордтарды алу кезінде қате орын алды: %s"
+
+#, python-format
+msgid "An error occurred while fetching database related data: %s"
+msgstr "Дерекқорға қатысты деректерді алу кезінде қате орын алды: %s"
+
+#, python-format
+msgid "An error occurred while fetching database values: %s"
+msgstr "Дерекқор мәндерін алу кезінде қате орын алды: %s"
+
+#, python-format
+msgid "An error occurred while fetching dataset datasource values: %s"
+msgstr "Деректер жиыны дереккөзінің мәндерін алу кезінде қате орын алды: %s"
+
+#, python-format
+msgid "An error occurred while fetching dataset owner values: %s"
+msgstr "Деректер жиыны иесінің мәндерін алу кезінде қате орын алды: %s"
+
+msgid "An error occurred while fetching dataset related data"
+msgstr "Деректер жиынына қатысты деректерді алу кезінде қате орын алды"
+
+#, python-format
+msgid "An error occurred while fetching dataset related data: %s"
+msgstr "Деректер жиынына қатысты деректерді алу кезінде қате орын алды: %s"
+
+#, python-format
+msgid "An error occurred while fetching datasets: %s"
+msgstr "Деректер жиындарын алу кезінде қате орын алды: %s"
+
+msgid "An error occurred while fetching function names."
+msgstr "Функция атауларын алу кезінде қате орын алды."

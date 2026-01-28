@@ -1,0 +1,498 @@
+#
+msgid ""
+msgstr ""
+
+msgid "Other color palettes"
+msgstr "Басқа түстер палитрасы"
+
+msgid "Outdoors"
+msgstr "Далалық режим"
+
+msgid "Outer Radius"
+msgstr "Сыртқы радиус"
+
+msgid "Outer edge of Pie chart"
+msgstr "Дөңгелек диаграмманың сыртқы жиегі"
+
+msgid "Overlap"
+msgstr "Қабаттасу"
+
+msgid ""
+"Overlay one or more timeseries from a relative time period. Expects relative"
+" time deltas in natural language (example:  24 hours, 7 days, 52 weeks, 365 "
+"days). Free text is supported."
+msgstr ""
+"Салыстырмалы уақыт кезеңіндегі бір немесе бірнеше уақыттық қатарды "
+"қабаттастыру. Табиғи тілдегі салыстырмалы уақыт айырмашылықтарын күтеді "
+"(мысалы: 24 hours, 7 days, 52 weeks, 365 days). Еркін мәтінге қолдау "
+"көрсетіледі."
+
+msgid ""
+"Overlay one or more timeseries from a relative time period. Expects relative"
+" time deltas in natural language (example: 24 hours, 7 days, 52 weeks, 365 "
+"days). Free text is supported."
+msgstr ""
+"Салыстырмалы уақыт кезеңіндегі бір немесе бірнеше уақыттық қатарды "
+"қабаттастыру. Табиғи тілдегі салыстырмалы уақыт айырмашылықтарын күтеді "
+"(мысалы: 24 hours, 7 days, 52 weeks, 365 days). Еркін мәтінге қолдау "
+"көрсетіледі."
+
+msgid ""
+"Overlay results from a relative time period. Expects relative time deltas in"
+" natural language (example:  24 hours, 7 days, 52 weeks, 365 days). Free "
+"text is supported. Use \"Inherit range from time filters\" to shift the "
+"comparison time range by the same length as your time range and use "
+"\"Custom\" to set a custom comparison range."
+msgstr ""
+"Салыстырмалы уақыт кезеңіндегі нәтижелерді қабаттастыру. Табиғи тілдегі "
+"салыстырмалы уақыт айырмашылықтарын күтеді (мысалы: 24 hours, 7 days, 52 "
+"weeks, 365 days). Еркін мәтінге қолдау көрсетіледі. Салыстыру уақыт ауқымын "
+"сіздің уақыт ауқымыңызбен бірдей ұзақтыққа жылжыту үшін \"Уақыт сүзгілерінен"
+" ауқымды мұрагерлеу\" опциясын пайдаланыңыз және пайдаланушы салыстыру "
+"ауқымын орнату үшін \"Пайдаланушы\" опциясын пайдаланыңыз."
+
+msgid ""
+"Overlays a hexagonal grid on a map, and aggregates data within the boundary "
+"of each cell."
+msgstr ""
+"Картада алтыбұрышты торды қабаттастырады және әр ұяшық шекарасында "
+"деректерді агрегаттайды."
+
+msgid "Override time grain"
+msgstr "Уақыт қадамын қайта анықтау"
+
+msgid "Override time range"
+msgstr "Уақыт аралығын қайта анықтау"
+
+msgid "Overwrite"
+msgstr "Үстінен жазу"
+
+msgid "Overwrite & Explore"
+msgstr "Үстінен жазу және Зерттеу"
+
+#, python-format
+msgid "Overwrite Dashboard [%s]"
+msgstr "Дашбордтың үстінен жазу [%s]"
+
+msgid "Overwrite existing"
+msgstr "Бардың үстінен жазу"
+
+msgid "Overwrite text in the editor with a query on this table"
+msgstr "Осы кесте бойынша сұраумен редактордағы мәтіннің үстінен жазу"
+
+msgid "Owned Created or Favored"
+msgstr "Меншікті, Жасалған немесе Таңдаулы"
+
+msgid "Owner"
+msgstr "Иесі"
+
+msgid "Owners"
+msgstr "Иелері"
+
+msgid "Owners are invalid"
+msgstr "Иелері жарамсыз"
+
+msgid "Owners is a list of users who can alter the dashboard."
+msgstr "Иелері - дашбордты өзгерте алатын пайдаланушылар тізімі."
+
+msgid ""
+"Owners is a list of users who can alter the dashboard. Searchable by name or"
+" username."
+msgstr ""
+"Иелері - дашбордты өзгерте алатын пайдаланушылар тізімі. Аты немесе "
+"пайдаланушы аты бойынша іздеуге болады."
+
+msgid "PDF download failed, please refresh and try again."
+msgstr "PDF жүктеп алу сәтсіз аяқталды, парақты жаңартып, қайталап көріңіз."
+
+msgid "Page"
+msgstr "Бет"
+
+msgid "Page Size:"
+msgstr "Бет өлшемі:"
+
+msgid "Page length"
+msgstr "Бет ұзындығы"
+
+msgid "Paired t-test Table"
+msgstr "Жұптық t-тест кестесі"
+
+msgid "Pandas resample method"
+msgstr "Pandas деректерді қайта іріктеу әдісі"
+
+msgid "Pandas resample rule"
+msgstr "Pandas деректерді қайта іріктеу ережесі"
+
+msgid "Parallel Coordinates"
+msgstr "Параллель координаттар"
+
+msgid "Parameter error"
+msgstr "Параметр қатесі"
+
+msgid "Parameters"
+msgstr "Параметрлер"
+
+msgid "Parameters "
+msgstr "Параметрлер "
+
+msgid "Parameters related to the view and perspective on the map"
+msgstr "Картадағы көрініс пен перспективаға қатысты параметрлер"
+
+msgid "Parent"
+msgstr "Ата-аналық"
+
+#, python-format
+msgid "Parsing error: %(error)s"
+msgstr "Талдау қатесі: %(error)s"
+
+msgid "Part of a Whole"
+msgstr "Бүтіннің бөлігі"
+
+msgid "Partition Chart"
+msgstr "Бөлу диаграммасы"
+
+msgid "Partition Diagram"
+msgstr "Бөлу диаграммасы"
+
+msgid "Partition Limit"
+msgstr "Бөлу шегі"
+
+msgid "Partition Threshold"
+msgstr "Бөлу табалдырығы"
+
+msgid ""
+"Partitions whose height to parent height proportions are below this value "
+"are pruned"
+msgstr ""
+"Биіктігінің ата-аналық биіктігіне қатынасы осы мәннен төмен бөлімдер қиылады"
+
+msgid "Password"
+msgstr "Құпия сөз"
+
+msgid "Password is required"
+msgstr "Құпия сөз қажет"
+
+msgid "Password:"
+msgstr "Құпия сөз:"
+
+msgid "Passwords do not match!"
+msgstr "Құпия сөздер сәйкес келмейді!"
+
+msgid "Paste"
+msgstr "Қою"
+
+msgid "Paste Private Key here"
+msgstr "Жеке кілтті осында қойыңыз"
+
+msgid "Paste content of service credentials JSON file here"
+msgstr "Сервистік тіркелгі деректерінің JSON файл мазмұнын осында қойыңыз"
+
+msgid "Paste the shareable Google Sheet URL here"
+msgstr "Google Кестеге сілтемені осында қойыңыз"
+
+msgid "Paste your access token here"
+msgstr "Қолжетімділік токенін осында қойыңыз"
+
+msgid "Pattern"
+msgstr "Үлгі"
+
+msgid "Per user caching"
+msgstr "Әр пайдаланушы үшін кэштеу"
+
+msgid "Percent Change"
+msgstr "Пайыздық өзгеріс"
+
+msgid "Percent Difference format"
+msgstr "Пайыздық айырмашылық пішімі"
+
+msgid "Percent of total"
+msgstr "Жалпыдан пайыз"
+
+msgid "Percentage"
+msgstr "Пайыз"
+
+msgid "Percentage change"
+msgstr "Пайыздық өзгеріс"
+
+msgid "Percentage difference between the time periods"
+msgstr "Уақыт кезеңдері арасындағы пайыздық айырмашылық"
+
+msgid "Percentage metric calculation"
+msgstr "Пайыздық өлшемді есептеу"
+
+msgid "Percentage metrics"
+msgstr "Пайыздық өлшемдер"
+
+msgid "Percentage threshold"
+msgstr "Пайыздық табалдырық"
+
+msgid "Percentages"
+msgstr "Пайыздар"
+
+msgid "Performance"
+msgstr "Өнімділік"
+
+msgid "Period average"
+msgstr "Кезеңнің орташа мәні"
+
+msgid "Periods"
+msgstr "Кезеңдер"
+
+msgid "Periods must be a whole number"
+msgstr "Кезеңдер бүтін сан болуы керек"
+
+msgid "Permissions"
+msgstr "Рұқсаттар"
+
+#, python-format
+msgid "Permissions successfully synced for %s"
+msgstr "%s үшін рұқсаттар сәтті синхрондалды"
+
+msgid "Person or group that has certified this chart."
+msgstr "Бұл диаграмманы куәландырған тұлға немесе топ."
+
+msgid "Person or group that has certified this dashboard."
+msgstr "Бұл дашбордты куәландырған тұлға немесе топ."
+
+msgid "Person or group that has certified this metric"
+msgstr "Бұл өлшемді куәландырған тұлға немесе топ"
+
+msgid "Physical"
+msgstr "Физикалық"
+
+msgid "Physical (table or view)"
+msgstr "Физикалық (кесте немесе көрініс)"
+
+msgid "Pick a dimension from which categorical colors are defined"
+msgstr "Категориялық түстер анықталатын өлшемді таңдаңыз"
+
+msgid "Pick a metric for x, y and size"
+msgstr "X, Y және өлшем үшін метриканы таңдаңыз"
+
+msgid "Pick a metric to display"
+msgstr "Көрсетілетін өлшемді таңдаңыз"
+
+msgid "Pick a name to help you identify this database."
+msgstr "Бұл дерекқорды анықтауға көмектесетін атауды таңдаңыз."
+
+msgid "Pick a nickname for how the database will display in Superset."
+msgstr ""
+"Дерекқордың Superset-те қалай көрсетілетіні үшін бүркеншік ат таңдаңыз."
+
+msgid "Pick a set of deck.gl charts to layer on top of one another"
+msgstr ""
+"Бір-бірінің үстіне қабаттау үшін deck.gl диаграммаларының жиынтығын таңдаңыз"
+
+msgid "Pick a title for you annotation."
+msgstr "Аннотацияңызға тақырып таңдаңыз."
+
+msgid "Pick at least one metric"
+msgstr "Ең болмағанда бір өлшем таңдаңыз"
+
+msgid ""
+"Pick one or more columns that should be shown in the annotation. If you "
+"don't select a column all of them will be shown."
+msgstr ""
+"Аннотацияда көрсетілуі тиіс бір немесе бірнеше бағанды таңдаңыз. Егер баған "
+"таңдалмаса, барлығы көрсетіледі."
+
+msgid "Pick your favorite markup language"
+msgstr "Таңдаулы белгілеу тілін таңдаңыз"
+
+msgid "Pie Chart"
+msgstr "Дөңгелек диаграмма"
+
+msgid "Pie charts on a map"
+msgstr "Картадағы дөңгелек диаграммалар"
+
+msgid "Pie shape"
+msgstr "Дөңгелек диаграмма пішіні"
+
+msgid "Piecewise"
+msgstr "Бөлік бойынша"
+
+msgid "Pin"
+msgstr "Бекіту"
+
+msgid "Pin Column"
+msgstr "Бағанды бекіту"
+
+msgid "Pin Left"
+msgstr "Сол жаққа бекіту"
+
+msgid "Pin Right"
+msgstr "Оң жаққа бекіту"
+
+msgid "Pivot Mode"
+msgstr "Жиынтық кесте режимі"
+
+msgid "Pivot Table"
+msgstr "Жиынтық кесте"
+
+msgid "Pivot operation must include at least one aggregate"
+msgstr "Жиынтық операция кемінде бір агрегатты қамтуы керек"
+
+msgid "Pivot operation requires at least one index"
+msgstr "Жиынтық операция кемінде бір индексті талап етеді"
+
+msgid "Pivoted"
+msgstr "Жинақталған"
+
+msgid "Pivots"
+msgstr "Жиынтықтар"
+
+msgid "Pixel height of each series"
+msgstr "Әр серияның пиксельдегі биіктігі"
+
+msgid "Pixels"
+msgstr "Пиксельдер"
+
+msgid "Plain"
+msgstr "Қарапайым"
+
+msgid ""
+"Please check your query and confirm that all template parameters are "
+"surround by double braces, for example, \"{{ ds }}\". Then, try running your"
+" query again."
+msgstr ""
+"Сұрауыңызды тексеріп, барлық шаблон параметрлерінің қос фигуралы жақшаға "
+"алынғанын растаңыз, мысалы, \"{{ ds }}\". Содан кейін сұрауыңызды қайта іске"
+" қосып көріңіз."
+
+#, python-format
+msgid ""
+"Please check your query for syntax errors at or near \"%(syntax_error)s\". "
+"Then, try running your query again."
+msgstr ""
+"Сұрауыңызды \"%(syntax_error)s\" жанындағы синтаксистік қателерге "
+"тексеріңіз. Содан кейін сұрауыңызды қайта іске қосып көріңіз."
+
+#, python-format
+msgid ""
+"Please check your query for syntax errors near \"%(server_error)s\". Then, "
+"try running your query again."
+msgstr ""
+"Сұрауыңызды \"%(server_error)s\" жанындағы синтаксистік қателерге "
+"тексеріңіз. Содан кейін сұрауыңызды қайта іске қосып көріңіз."
+
+msgid ""
+"Please check your template parameters for syntax errors and make sure they "
+"match across your SQL query and Set Parameters. Then, try running your query"
+" again."
+msgstr ""
+"Шаблон параметрлеріңізді синтаксистік қателерге тексеріп, олардың SQL "
+"сұрауыңыз бен Параметрлерді орнату арасында сәйкес келетініне көз "
+"жеткізіңіз. Содан кейін сұрауыңызды қайта іске қосып көріңіз."
+
+msgid "Please choose a valid value"
+msgstr "Жарамды мәнді таңдаңыз"
+
+msgid "Please choose at least one groupby"
+msgstr "[Топтау] өрісінде кемінде біреуін таңдаңыз"
+
+msgid "Please confirm"
+msgstr "Растаңыз"
+
+msgid "Please confirm the overwrite values."
+msgstr "Қайта жазылатын мәндерді растаңыз."
+
+msgid "Please confirm your password"
+msgstr "Құпия сөзді растаңыз"
+
+msgid "Please enter a SQLAlchemy URI to test"
+msgstr "Тексеру үшін SQLAlchemy URI енгізіңіз"
+
+msgid "Please enter a name"
+msgstr "Атау енгізіңіз"
+
+msgid "Please enter a valid email"
+msgstr "Жарамды email енгізіңіз"
+
+msgid "Please enter a valid email address"
+msgstr "Жарамды электрондық пошта мекенжайын енгізіңіз"
+
+msgid "Please enter valid text. Spaces alone are not permitted."
+msgstr "Жарамды мәтін енгізіңіз. Тек бос орындарға рұқсат етілмейді."
+
+msgid "Please enter your email"
+msgstr "Email-іңізді енгізіңіз"
+
+msgid "Please enter your first name"
+msgstr "Атыңызды енгізіңіз"
+
+msgid "Please enter your last name"
+msgstr "Тегіңізді енгізіңіз"
+
+msgid "Please enter your password"
+msgstr "Құпия сөзіңізді енгізіңіз"
+
+msgid "Please enter your username"
+msgstr "Пайдаланушы атын енгізіңіз"
+
+msgid "Please fix the following errors"
+msgstr "Келесі қателерді түзетіңіз"
+
+msgid "Please provide a valid min or max value"
+msgstr "Жарамды min немесе max мәнін көрсетіңіз"
+
+msgid "Please re-enter the password."
+msgstr "Құпия сөзді қайта енгізіңіз."
+
+msgid "Please re-export your file and try importing again"
+msgstr "Файлды қайта экспорттап, импорттауды қайталап көріңіз"
+
+msgid "Please reach out to the Chart Owner for assistance."
+msgid_plural "Please reach out to the Chart Owners for assistance."
+msgstr[0] "Көмек алу үшін диаграмма иесіне хабарласыңыз."
+msgstr[1] "Көмек алу үшін диаграмма иелеріне хабарласыңыз."
+msgstr[2] "Көмек алу үшін диаграмма иелеріне хабарласыңыз."
+
+msgid "Please save your chart first, then try creating a new email report."
+msgstr "Жаңа email есебін жасамас бұрын диаграмманы сақтаңыз."
+
+msgid ""
+"Please save your dashboard first, then try creating a new email report."
+msgstr "Жаңа email есебін жасамас бұрын дашбордты сақтаңыз."
+
+msgid "Please select a column"
+msgstr "Бағанды таңдаңыз"
+
+msgid "Please select a dataset"
+msgstr "Датасетті таңдаңыз"
+
+msgid "Please select at least one role or group"
+msgstr "Кемінде бір рөл немесе топ таңдаңыз"
+
+msgid "Please select both a Dataset and a Chart type to proceed"
+msgstr "Жалғастыру үшін Датасетті және Диаграмма түрін таңдаңыз"
+
+#, python-format
+msgid ""
+"Please specify the Dataset ID for the ``%(name)s`` metric in the Jinja "
+"macro."
+msgstr "Jinja макросындағы ``%(name)s`` өлшемі үшін Датасет ID көрсетіңіз."
+
+msgid "Please use 3 different metric labels"
+msgstr "3 түрлі өлшем белгісін қолданыңыз"
+
+msgid "Plot the distance (like flight paths) between origin and destination."
+msgstr ""
+"Шығу және баратын жер арасындағы қашықтықты (ұшу жолдары сияқты) сызу."
+
+msgid ""
+"Plots the individual metrics for each row in the data vertically and links "
+"them together as a line. This chart is useful for comparing multiple metrics"
+" across all of the samples or rows in the data."
+msgstr ""
+"Деректердің әр жолы үшін жеке өлшемдерді тігінен салады және оларды сызық "
+"ретінде біріктіреді. Бұл диаграмма деректердегі барлық үлгілер немесе жолдар"
+" бойынша бірнеше өлшемдерді салыстыру үшін пайдалы."
+
+msgid "Plugins"
+msgstr "Плагиндер"
+
+msgid "Point Color"
+msgstr "Нүкте түсі"
+
+msgid "Point Radius"
+msgstr "Нүкте радиусы"

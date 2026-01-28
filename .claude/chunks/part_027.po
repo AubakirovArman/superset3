@@ -1,0 +1,509 @@
+#
+msgid ""
+msgstr ""
+
+msgid "This is custom error message for a"
+msgstr ""
+
+msgid "This is custom error message for b"
+msgstr ""
+
+msgid ""
+"This is the condition that will be added to the WHERE clause. For example, "
+"to only return rows for a particular client, you might define a regular "
+"filter with the clause `client_id = 9`. To display no rows unless a user "
+"belongs to a RLS filter role, a base filter can be created with the clause "
+"`1 = 0` (always false)."
+msgstr ""
+"Бұл WHERE сөйлеміне қосылатын шарт. Мысалы, белгілі бір клиент үшін жолдарды"
+" қайтару үшін `client_id = 9` сөйлемімен қалыпты сүзгіні анықтауға болады. "
+"Пайдаланушы RLS сүзгі рөліне жатпайынша жолдарды көрсетпеу үшін `1 = 0` "
+"(әрқашан жалған) сөйлемімен негізгі сүзгіні жасауға болады."
+
+msgid "This is the system dark theme"
+msgstr "Бұл жүйелік күңгірт тақырып"
+
+msgid "This is the system default theme"
+msgstr "Бұл жүйелік әдепкі тақырып"
+
+msgid ""
+"This json object describes the positioning of the widgets in the dashboard. "
+"It is dynamically generated when adjusting the widgets size and positions by"
+" using drag & drop in the dashboard view"
+msgstr ""
+"Бұл JSON нысаны дашбордтағы виджеттердің орналасуын сипаттайды. Ол дашборд "
+"көрінісінде сүйреп апару арқылы виджеттердің өлшемі мен орындарын реттеген "
+"кезде динамикалық түрде жасалады."
+
+msgid "This markdown component has an error."
+msgstr "Бұл markdown компонентінде қате бар."
+
+msgid ""
+"This markdown component has an error. Please revert your recent changes."
+msgstr ""
+"Бұл markdown компонентінде қате бар. Соңғы өзгерістеріңізді қайтарыңыз."
+
+msgid ""
+"This may be due to the extension not being activated or the content not "
+"being available."
+msgstr ""
+"Бұл кеңейтімнің іске қосылмағанына немесе мазмұнның қолжетімсіздігіне "
+"байланысты болуы мүмкін."
+
+msgid "This may be triggered by:"
+msgstr "Мүмкін себептер:"
+
+msgid "This metric might be incompatible with current dataset"
+msgstr "Бұл метрика ағымдағы датасетпен үйлесімсіз болуы мүмкін"
+
+msgid "This name is already taken. Please choose another one."
+msgstr "Бұл атау бос емес. Басқасын таңдаңыз."
+
+msgid "This option has been disabled by the administrator."
+msgstr "Бұл опцияны әкімші өшірген."
+
+msgid ""
+"This page is intended to be embedded in an iframe, but it looks like that is"
+" not the case."
+msgstr "Бұл бет iframe ішіне ендірілуге арналған, бірақ олай емес сияқты."
+
+msgid ""
+"This section allows you to configure how to use the slice\n"
+"              to generate annotations."
+msgstr ""
+"Бұл бөлім аннотацияларды жасау үшін кесінді қалай пайдалану керектігін "
+"конфигурациялауға мүмкіндік береді."
+
+msgid ""
+"This section contains options that allow for advanced analytical post "
+"processing of query results"
+msgstr ""
+"Бұл бөлімде сұрау нәтижелерін кеңейтілген аналитикалық өңдеуге мүмкіндік "
+"беретін опциялар бар"
+
+msgid "This section contains validation errors"
+msgstr "Бұл бөлімде тексеру қателері бар"
+
+msgid ""
+"This session has encountered an interruption, and some controls may not work"
+" as intended. If you are the developer of this app, please check that the "
+"guest token is being generated correctly."
+msgstr ""
+"Бұл сеанс үзіліске ұшырады және кейбір басқару элементтері күтілгендей жұмыс"
+" істемеуі мүмкін. Егер сіз осы қолданбаның әзірлеушісі болсаңыз, қонақ "
+"токенінің дұрыс жасалғанын тексеріңіз."
+
+msgid "This table already has a dataset"
+msgstr "Бұл кестеде датасет бар"
+
+msgid ""
+"This table already has a dataset associated with it. You can only associate "
+"one dataset with a table.\n"
+msgstr ""
+"Бұл кестеде онымен байланысты датасет бар. Кестемен тек бір датасетті "
+"байланыстыра аласыз.\n"
+
+msgid "This theme is set locally"
+msgstr "Бұл тақырып жергілікті түрде орнатылған"
+
+msgid "This theme is set locally for your session"
+msgstr "Бұл тақырып сеансыңыз үшін жергілікті түрде орнатылған"
+
+msgid "This username is already taken. Please choose another one."
+msgstr "Бұл пайдаланушы аты бос емес. Басқасын таңдаңыз."
+
+msgid "This value should be greater than the left target value"
+msgstr "Бұл мән сол жақ мақсатты мәннен үлкен болуы керек"
+
+msgid "This value should be smaller than the right target value"
+msgstr "Бұл мән оң жақ мақсатты мәннен кіші болуы керек"
+
+msgid "This visualization type does not support cross-filtering."
+msgstr "Бұл визуализация түрі кросс-сүзгілеуді қолдамайды."
+
+msgid "This visualization type is not supported."
+msgstr "Бұл визуализация түріне қолдау көрсетілмейді."
+
+msgid "This was triggered by:"
+msgid_plural "This may be triggered by:"
+msgstr[0] "Себебі:"
+msgstr[1] "Себебі:"
+msgstr[2] "Себебі:"
+
+msgid ""
+"This will be applied to the whole table. Arrows (↑ and ↓) will be added to "
+"main columns for increase and decrease. Basic conditional formatting can be "
+"overwritten by conditional formatting below."
+msgstr ""
+"Бұл бүкіл кестеге қолданылады. Көбейту және азайту үшін негізгі бағандарға "
+"көрсеткілер (↑ және ↓) қосылады. Негізгі шартты пішімдеуді төмендегі шартты "
+"пішімдеу арқылы қайта жазуға болады."
+
+msgid "This will remove your current embed configuration."
+msgstr "Бұл сіздің ағымдағы ендіру конфигурацияңызды жояды."
+
+msgid "Threshold"
+msgstr "Табалдырық"
+
+msgid "Threshold alpha level for determining significance"
+msgstr "Маңыздылықты анықтау үшін альфа деңгейінің табалдырығы"
+
+msgid "Threshold for Other"
+msgstr "\"Басқа\" санаты үшін табалдырық"
+
+msgid "Threshold: "
+msgstr "Табалдырық: "
+
+msgid "Thumbnails"
+msgstr "Миниатюралар"
+
+msgid "Thursday"
+msgstr "Бейсенбі"
+
+msgid "Time"
+msgstr "Уақыт"
+
+msgid "Time Column"
+msgstr "Уақыт бағаны"
+
+msgid "Time Comparison"
+msgstr "Уақытты салыстыру"
+
+msgid "Time Format"
+msgstr "Уақыт пішімі"
+
+msgid "Time Grain"
+msgstr "Уақыт түйірі"
+
+msgid "Time Grain must be specified when using Time Shift."
+msgstr "Уақыт ауысуын пайдаланған кезде уақыт түйірі көрсетілуі керек."
+
+msgid "Time Granularity"
+msgstr "Уақыт түйіршіктілігі"
+
+msgid "Time Lag"
+msgstr "Уақыт кідірісі"
+
+msgid "Time Range"
+msgstr "Уақыт ауқымы"
+
+msgid "Time Ratio"
+msgstr "Уақыт қатынасы"
+
+msgid "Time Series"
+msgstr "Уақыт қатары"
+
+msgid "Time Series - Line Chart"
+msgstr "Уақыт қатары - Сызықтық диаграмма"
+
+msgid "Time Series - Nightingale Rose Chart"
+msgstr "Уақыт қатары - Nightingale Rose диаграммасы"
+
+msgid "Time Series - Paired t-test"
+msgstr "Уақыт қатары - Жұпталған t-сынағы"
+
+msgid "Time Series - Percent Change"
+msgstr "Уақыт қатары - Пайыздық өзгеріс"
+
+msgid "Time Series - Period Pivot"
+msgstr "Уақыт қатары - Кезеңді жиынтықтау"
+
+msgid "Time Series Options"
+msgstr "Уақыт қатарының опциялары"
+
+msgid "Time Shift"
+msgstr "Уақыт ауысуы"
+
+msgid "Time Table View"
+msgstr "Уақыт кестесінің көрінісі"
+
+msgid "Time column"
+msgstr "Уақыт бағаны"
+
+#, python-format
+msgid "Time column \"%(col)s\" does not exist in dataset"
+msgstr "\"%(col)s\" уақыт бағаны датасетте жоқ"
+
+msgid "Time column filter plugin"
+msgstr "Уақыт бағаны сүзгісінің плагині"
+
+msgid "Time column to apply dependent temporal filter to"
+msgstr "Тәуелді уақытша сүзгіні қолдану үшін уақыт бағаны"
+
+msgid "Time column to apply time range to"
+msgstr "Уақыт ауқымын қолдану үшін уақыт бағаны"
+
+msgid "Time comparison"
+msgstr "Уақытты салыстыру"
+
+msgid ""
+"Time delta in natural language\n"
+"                  (example:  24 hours, 7 days, 56 weeks, 365 days)"
+msgstr ""
+"Табиғи тілдегі уақыт айырмашылығы (мысалы: 24 hours, 7 days, 56 weeks, 365 "
+"days)"
+
+#, python-format
+msgid ""
+"Time delta is ambiguous. Please specify [%(human_readable)s ago] or "
+"[%(human_readable)s later]."
+msgstr ""
+"Уақыт айырмашылығы екіұшты. [%(human_readable)s бұрын] немесе "
+"[%(human_readable)s кейін] көрсетіңіз."
+
+msgid "Time filter"
+msgstr "Уақыт сүзгісі"
+
+msgid "Time format"
+msgstr "Уақыт пішімі"
+
+msgid "Time grain"
+msgstr "Уақыт түйірі"
+
+msgid "Time grain filter plugin"
+msgstr "Уақыт түйірі сүзгісінің плагині"
+
+msgid "Time grain missing"
+msgstr "Уақыт түйірі жоқ"
+
+msgid "Time granularity"
+msgstr "Уақыт түйіршіктілігі"
+
+msgid "Time in seconds"
+msgstr "Секундтағы уақыт"
+
+msgid "Time lag"
+msgstr "Уақыт кідірісі"
+
+msgid "Time range"
+msgstr "Уақыт ауқымы"
+
+msgid "Time ratio"
+msgstr "Уақыт қатынасы"
+
+msgid "Time related form attributes"
+msgstr "Уақытқа қатысты пішін атрибуттары"
+
+msgid "Time series"
+msgstr "Уақыт қатары"
+
+msgid "Time series columns"
+msgstr "Уақыт қатарының бағандары"
+
+msgid "Time shift"
+msgstr "Уақыт ауысуы"
+
+#, python-format
+msgid ""
+"Time string is ambiguous. Please specify [%(human_readable)s ago] or "
+"[%(human_readable)s later]."
+msgstr ""
+"Уақыт жолы екіұшты. [%(human_readable)s бұрын] немесе [%(human_readable)s "
+"кейін] көрсетіңіз."
+
+msgid "Time-series Percent Change"
+msgstr "Уақыт қатары - Пайыздық өзгеріс"
+
+msgid "Time-series Period Pivot"
+msgstr "Уақыт қатары - Кезеңді жиынтықтау"
+
+msgid "Time-series Table"
+msgstr "Уақыт қатары кестесі"
+
+msgid "Timeline"
+msgstr "Уақыт шкаласы"
+
+msgid "Timeout error"
+msgstr "Тайм-аут қатесі"
+
+msgid "Timestamp format"
+msgstr "Уақыт белгісінің пішімі"
+
+msgid "Timezone"
+msgstr "Уақыт белдеуі"
+
+msgid "Timezone selector"
+msgstr "Уақыт белдеуін таңдау"
+
+msgid "Tiny"
+msgstr "Кішкентай"
+
+msgid "Title"
+msgstr "Тақырып"
+
+msgid "Title Column"
+msgstr "Тақырып бағаны"
+
+msgid "Title is required"
+msgstr "Тақырып қажет"
+
+msgid "Title or Slug"
+msgstr "Тақырып немесе Slug"
+
+msgid ""
+"To enable multiple column sorting, hold down the ⇧ Shift key while clicking "
+"the column header."
+msgstr ""
+"Бірнеше бағанды сұрыптауды қосу үшін баған тақырыбын басқан кезде ⇧ Shift "
+"пернесін басып тұрыңыз."
+
+msgid "To filter on a metric, use Custom SQL tab."
+msgstr "Метрика бойынша сүзу үшін Custom SQL қойындысын пайдаланыңыз."
+
+msgid "To get a readable URL for your dashboard"
+msgstr "Дашбордыңызда оқылатын URL алу үшін"
+
+msgid "Tool Panel"
+msgstr "Құралдар тақтасы"
+
+msgid "Tooltip"
+msgstr "Көмекші мәтін"
+
+msgid "Tooltip (columns)"
+msgstr "Көмекші мәтін (бағандар)"
+
+msgid "Tooltip (metrics)"
+msgstr "Көмекші мәтін (метрикалар)"
+
+msgid "Tooltip Contents"
+msgstr "Көмекші мәтін мазмұны"
+
+msgid "Tooltip contents"
+msgstr "Көмекші мәтін мазмұны"
+
+msgid "Tooltip sort by metric"
+msgstr "Көмекші мәтінді метрика бойынша сұрыптау"
+
+msgid "Tooltip time format"
+msgstr "Көмекші мәтін уақыт пішімі"
+
+msgid "Top"
+msgstr "Жоғарғы"
+
+msgid "Top left"
+msgstr "Жоғарғы сол жақ"
+
+msgid "Top n"
+msgstr "Топ n"
+
+msgid "Top right"
+msgstr "Жоғарғы оң жақ"
+
+msgid "Top to Bottom"
+msgstr "Жоғарыдан төменге"
+
+msgid "Total"
+msgstr "Барлығы"
+
+#, python-format
+msgid "Total (%(aggfunc)s)"
+msgstr "Барлығы (%(aggfunc)s)"
+
+#, python-format
+msgid "Total (%(aggregatorName)s)"
+msgstr "Барлығы (%(aggregatorName)s)"
+
+msgid "Total color"
+msgstr "Жалпы түс"
+
+msgid "Total label"
+msgstr "Жалпы белгі"
+
+msgid "Total value"
+msgstr "Жалпы мән"
+
+#, python-format
+msgid "Total: %s"
+msgstr "Барлығы: %s"
+
+msgid "Track job"
+msgstr "Жұмысты бақылау"
+
+msgid "Transformable"
+msgstr "Түрлендірілетін"
+
+msgid "Transparent"
+msgstr "Мөлдір"
+
+msgid "Transpose pivot"
+msgstr "Жиынтықты ауыстыру"
+
+msgid "Treat values as categorical."
+msgstr "Мәндерді категориялық ретінде қарастыру."
+
+msgid "Tree Chart"
+msgstr "Ағаш диаграммасы"
+
+msgid "Tree layout"
+msgstr "Ағаш схемасы"
+
+msgid "Tree orientation"
+msgstr "Ағаш бағдары"
+
+msgid "Treemap"
+msgstr "Ағаш картасы"
+
+msgid "Trend"
+msgstr "Тренд"
+
+msgid "Triangle"
+msgstr "Үшбұрыш"
+
+msgid "Trigger Alert If..."
+msgstr "Егер ... ескертуді іске қосу"
+
+msgid "True"
+msgstr "Шын"
+
+msgid "Truncate Axis"
+msgstr "Осьті қысқарту"
+
+msgid "Truncate Cells"
+msgstr "Ұяшықтарды қысқарту"
+
+msgid "Truncate Metric"
+msgstr "Метриканы қысқарту"
+
+msgid "Truncate X Axis"
+msgstr "X осін қысқарту"
+
+msgid ""
+"Truncate X Axis. Can be overridden by specifying a min or max bound. Only "
+"applicable for numerical X axis."
+msgstr ""
+"X осін қысқарту. Мин немесе макс шекараны көрсету арқылы қайта анықтауға "
+"болады. Тек сандық X осі үшін қолданылады."
+
+msgid "Truncate Y Axis"
+msgstr "Y осін қысқарту"
+
+msgid "Truncate Y Axis. Can be overridden by specifying a min or max bound."
+msgstr ""
+"Y осін қысқарту. Мин немесе макс шекараны көрсету арқылы қайта анықтауға "
+"болады."
+
+msgid "Truncate long cells to the \"min width\" set above"
+msgstr "Ұзын ұяшықтарды жоғарыда орнатылған \"мин енге\" дейін қысқарту"
+
+msgid ""
+"Truncates the specified date to the accuracy specified by the date unit."
+msgstr ""
+"Көрсетілген күнді күн бірлігінде көрсетілген дәлдікке дейін қысқартады."
+
+msgid "Try applying different filters or ensuring your datasource has data"
+msgstr ""
+"Басқа сүзгілерді қолданып көріңіз немесе дереккөзіңізде деректер бар екеніне"
+" көз жеткізіңіз"
+
+msgid "Try different criteria to display results."
+msgstr "Нәтижелерді көрсету үшін басқа критерийлерді қолданып көріңіз."
+
+msgid "Tuesday"
+msgstr "Сейсенбі"
+
+# Это не ошибка перевода. Джон Тьюки - математик из США.
+msgid "Tukey"
+msgstr "Тьюки"
+
+msgid "Type"
+msgstr "Түрі"

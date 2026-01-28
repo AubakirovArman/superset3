@@ -1,0 +1,505 @@
+#
+msgid ""
+msgstr ""
+
+#, python-format
+msgid "The hostname \"%(hostname)s\" cannot be resolved."
+msgstr "\"%(hostname)s\" хост атауы шешілмеді."
+
+msgid "The hostname provided can't be resolved."
+msgstr "Ұсынылған хост атауы шешілмеді."
+
+msgid "The id of the active chart"
+msgstr "Белсенді диаграмма идентификаторы"
+
+msgid "The layer attribution"
+msgstr "Қабат атрибуциясы"
+
+msgid "The lower limit of the threshold range of the Isoband"
+msgstr "Изожолақ шегі ауқымының төменгі шегі"
+
+msgid ""
+"The maximum number of subdivisions of each group; lower values are pruned "
+"first"
+msgstr ""
+"Әр топтың бөлімшелерінің максималды саны; төменгі мәндер бірінші болып "
+"қысқартылады"
+
+msgid "The maximum value of metrics. It is an optional configuration"
+msgstr "Метрикалардың максималды мәні. Бұл қосымша конфигурация"
+
+#, python-format
+msgid ""
+"The metadata_params in Extra field is not configured correctly. The key "
+"%(key)s is invalid."
+msgstr ""
+"Extra өрісіндегі metadata_params дұрыс конфигурацияланбаған. %(key)s кілті "
+"жарамсыз."
+
+#, python-brace-format
+msgid ""
+"The metadata_params in Extra field is not configured correctly. The key "
+"%{key}s is invalid."
+msgstr ""
+"Extra өрісіндегі metadata_params дұрыс конфигурацияланбаған. %{key}s кілті "
+"жарамсыз."
+
+msgid ""
+"The metadata_params object gets unpacked into the sqlalchemy.MetaData call."
+msgstr "metadata_params нысаны sqlalchemy.MetaData шақыруына ашылады."
+
+msgid ""
+"The minimum number of rolling periods required to show a value. For instance"
+" if you do a cumulative sum on 7 days you may want your \"Min Period\" to be"
+" 7, so that all data points shown are the total of 7 periods. This will hide"
+" the \"ramp up\" taking place over the first 7 periods"
+msgstr ""
+"Мәнді көрсету үшін қажетті жылжымалы кезеңдердің ең аз саны. Мысалы, егер "
+"сіз 7 күн бойынша жиынтық қосынды жасасаңыз, \"Ең аз кезең\" параметрін 7-ге"
+" қойғыңыз келуі мүмкін, осылайша көрсетілген барлық деректер нүктелері 7 "
+"кезеңнің жиынтығы болады. Бұл алғашқы 7 кезеңде орын алатын \"үдеуді\" "
+"жасырады"
+
+msgid ""
+"The minimum value of metrics. It is an optional configuration. If not set, "
+"it will be the minimum value of the data"
+msgstr ""
+"Метрикалардың минималды мәні. Бұл қосымша конфигурация. Егер орнатылмаса, ол"
+" деректердің минималды мәні болады"
+
+msgid "The name of the geometry column"
+msgstr "Геометрия бағанының атауы"
+
+msgid "The name of the layer as described in GetCapabilities"
+msgstr "GetCapabilities ішінде сипатталған қабат атауы"
+
+msgid "The name of the rule must be unique"
+msgstr "Ереже атауы бірегей болуы керек"
+
+msgid "The number color \"steps\""
+msgstr "Түс \"қадамдарының\" саны"
+
+msgid "The number of bins for the histogram"
+msgstr "Гистограмма үшін себеттер саны"
+
+msgid ""
+"The number of hours, negative or positive, to shift the time column. This "
+"can be used to move UTC time to local time."
+msgstr ""
+"Уақыт бағанын жылжыту үшін сағат саны (оң немесе теріс). Бұл UTC уақытын "
+"жергілікті уақытқа ауыстыру үшін қолданылуы мүмкін."
+
+#, python-format
+msgid ""
+"The number of results displayed is limited to %(rows)d by the configuration "
+"DISPLAY_MAX_ROW. Please add additional limits/filters or download to csv to "
+"see more rows up to the %(limit)d limit."
+msgstr ""
+"Көрсетілетін нәтижелер саны DISPLAY_MAX_ROW конфигурациясы бойынша "
+"%(rows)d-мен шектелген. %(limit)d шегіне дейін көбірек жолдарды көру үшін "
+"қосымша шектеулер/сүзгілер қосыңыз немесе csv-ге жүктеп алыңыз."
+
+#, python-format
+msgid ""
+"The number of results displayed is limited to %(rows)d. Please add "
+"additional limits/filters, download to csv, or contact an admin to see more "
+"rows up to the %(limit)d limit."
+msgstr ""
+"Көрсетілетін нәтижелер саны %(rows)d-мен шектелген. %(limit)d шегіне дейін "
+"көбірек жолдарды көру үшін қосымша шектеулер/сүзгілер қосыңыз, csv-ге жүктеп"
+" алыңыз немесе әкімшіге хабарласыңыз."
+
+#, python-format
+msgid "The number of rows displayed is limited to %(rows)d by the dropdown."
+msgstr ""
+"Көрсетілетін жолдар саны ашылмалы тізім арқылы %(rows)d-мен шектелген."
+
+#, python-format
+msgid ""
+"The number of rows displayed is limited to %(rows)d by the limit dropdown."
+msgstr ""
+"Көрсетілетін жолдар саны шектеу ашылмалы тізімі арқылы %(rows)d-мен "
+"шектелген."
+
+#, python-format
+msgid "The number of rows displayed is limited to %(rows)d by the query"
+msgstr "Көрсетілетін жолдар саны сұрау арқылы %(rows)d-мен шектелген"
+
+#, python-format
+msgid ""
+"The number of rows displayed is limited to %(rows)d by the query and limit "
+"dropdown."
+msgstr ""
+"Көрсетілетін жолдар саны сұрау және шектеу ашылмалы тізімі арқылы "
+"%(rows)d-мен шектелген."
+
+msgid "The number of seconds before expiring the cache"
+msgstr "Кэштің мерзімі аяқталғанға дейінгі секундтар саны"
+
+msgid "The object does not exist in the given database."
+msgstr "Объект берілген дерекқорда жоқ."
+
+#, python-format
+msgid "The parameter %(parameters)s in your query is undefined."
+msgid_plural ""
+"The following parameters in your query are undefined: %(parameters)s."
+msgstr[0] "Сіздің сұрауыңыздағы %(parameters)s параметрі анықталмаған."
+msgstr[1] ""
+"Сіздің сұрауыңыздағы келесі параметрлер анықталмаған: %(parameters)s."
+msgstr[2] ""
+"Сіздің сұрауыңыздағы келесі параметрлер анықталмаған: %(parameters)s."
+
+#, python-format
+msgid "The password provided for username \"%(username)s\" is incorrect."
+msgstr "\"%(username)s\" пайдаланушы аты үшін берілген құпия сөз дұрыс емес."
+
+msgid "The password provided when connecting to a database is not valid."
+msgstr "Дерекқорға қосылу кезінде берілген құпия сөз жарамсыз."
+
+msgid "The password reset was successful"
+msgstr "Құпия сөз сәтті қалпына келтірілді"
+
+msgid ""
+"The passwords for the databases below are needed in order to import them "
+"together with the charts. Please note that the \"Secure Extra\" and "
+"\"Certificate\" sections of the database configuration are not present in "
+"export files, and should be added manually after the import if they are "
+"needed."
+msgstr ""
+"Төмендегі дерекқорлардың құпия сөздері оларды диаграммалармен бірге "
+"импорттау үшін қажет. Дерекқор конфигурациясының \"Secure Extra\" және "
+"\"Certificate\" бөлімдері экспорттық файлдарда жоқ екенін және қажет болса, "
+"импорттаудан кейін қолмен қосылуы керек екенін ескеріңіз."
+
+msgid ""
+"The passwords for the databases below are needed in order to import them "
+"together with the dashboards. Please note that the \"Secure Extra\" and "
+"\"Certificate\" sections of the database configuration are not present in "
+"export files, and should be added manually after the import if they are "
+"needed."
+msgstr ""
+"Төмендегі дерекқорлардың құпия сөздері оларды дашбордтармен бірге импорттау "
+"үшін қажет. Дерекқор конфигурациясының \"Secure Extra\" және \"Certificate\""
+" бөлімдері экспорттық файлдарда жоқ екенін және қажет болса, импорттаудан "
+"кейін қолмен қосылуы керек екенін ескеріңіз."
+
+msgid ""
+"The passwords for the databases below are needed in order to import them "
+"together with the datasets. Please note that the \"Secure Extra\" and "
+"\"Certificate\" sections of the database configuration are not present in "
+"export files, and should be added manually after the import if they are "
+"needed."
+msgstr ""
+"Төмендегі дерекқорлардың құпия сөздері оларды датасеттермен бірге импорттау "
+"үшін қажет. Дерекқор конфигурациясының \"Secure Extra\" және \"Certificate\""
+" бөлімдері экспорттық файлдарда жоқ екенін және қажет болса, импорттаудан "
+"кейін қолмен қосылуы керек екенін ескеріңіз."
+
+msgid ""
+"The passwords for the databases below are needed in order to import them "
+"together with the saved queries. Please note that the \"Secure Extra\" and "
+"\"Certificate\" sections of the database configuration are not present in "
+"export files, and should be added manually after the import if they are "
+"needed."
+msgstr ""
+"Төмендегі дерекқорлардың құпия сөздері оларды сақталған сұраулармен бірге "
+"импорттау үшін қажет. Дерекқор конфигурациясының \"Secure Extra\" және "
+"\"Certificate\" бөлімдері экспорттық файлдарда жоқ екенін және қажет болса, "
+"импорттаудан кейін қолмен қосылуы керек екенін ескеріңіз."
+
+msgid ""
+"The passwords for the databases below are needed in order to import them. "
+"Please note that the \"Secure Extra\" and \"Certificate\" sections of the "
+"database configuration are not present in explore files and should be added "
+"manually after the import if they are needed."
+msgstr ""
+"Төмендегі дерекқорларды импорттау үшін олардың құпия сөздері қажет. Дерекқор"
+" конфигурациясының \"Secure Extra\" және \"Certificate\" бөлімдері explore "
+"файлдарында жоқ екенін және қажет болса, импорттаудан кейін қолмен қосылуы "
+"керек екенін ескеріңіз."
+
+msgid "The pattern of timestamp format. For strings use "
+msgstr "Уақыт белгісі пішімінің үлгісі. Жолдар үшін пайдаланыңыз "
+
+msgid ""
+"The periodicity over which to pivot time. Users can provide\n"
+"            \"Pandas\" offset alias.\n"
+"            Click on the info bubble for more details on accepted \"freq\" expressions."
+msgstr ""
+"Уақытты жиынтықтау кезеңділігі. Пайдаланушылар \"Pandas\" ығысу бүркеншік "
+"атын ұсына алады. Қабылданған \"freq\" өрнектері туралы толығырақ ақпарат "
+"алу үшін ақпарат көпіршігін басыңыз."
+
+msgid "The pixel radius"
+msgstr "Пиксель радиусы"
+
+msgid ""
+"The pointer to a physical table (or view). Keep in mind that the chart is "
+"associated to this Superset logical table, and this logical table points the"
+" physical table referenced here."
+msgstr ""
+"Физикалық кестеге (немесе көрініске) сілтеме. Диаграмма осы Superset "
+"логикалық кестесімен байланысты екенін және бұл логикалық кесте осында "
+"сілтеме жасалған физикалық кестені көрсететінін ескеріңіз."
+
+msgid "The port is closed."
+msgstr "Порт жабық."
+
+msgid "The port number is invalid."
+msgstr "Порт нөмірі жарамсыз."
+
+msgid "The primary metric is used to define the arc segment sizes"
+msgstr "Негізгі метрика доға сегментінің өлшемдерін анықтау үшін қолданылады"
+
+msgid "The provided table was not found in the provided database"
+msgstr "Ұсынылған кесте берілген дерекқордан табылмады"
+
+msgid "The query associated with the results was deleted."
+msgstr "Нәтижелермен байланысты сұрау жойылды."
+
+msgid ""
+"The query associated with these results could not be found. You need to re-"
+"run the original query."
+msgstr ""
+"Бұл нәтижелермен байланысты сұрау табылмады. Түпнұсқа сұрауды қайта іске "
+"қосуыңыз керек."
+
+msgid "The query contains one or more malformed template parameters."
+msgstr "Сұрауда бір немесе бірнеше қате пішімделген шаблон параметрлері бар."
+
+msgid "The query couldn't be loaded"
+msgstr "Сұрауды жүктеу мүмкін болмады"
+
+#, python-format
+msgid ""
+"The query estimation was killed after %(sqllab_timeout)s seconds. It might "
+"be too complex, or the database might be under heavy load."
+msgstr ""
+"Сұрауды бағалау %(sqllab_timeout)s секундтан кейін тоқтатылды. Ол тым "
+"күрделі болуы мүмкін немесе дерекқор ауыр жүктеме астында болуы мүмкін."
+
+msgid "The query has a syntax error."
+msgstr "Сұрауда синтаксистік қате бар."
+
+msgid "The query returned no data"
+msgstr "Сұрау деректер қайтармады"
+
+#, python-format
+msgid ""
+"The query was killed after %(sqllab_timeout)s seconds. It might be too "
+"complex, or the database might be under heavy load."
+msgstr ""
+"Сұрау %(sqllab_timeout)s секундтан кейін тоқтатылды. Ол тым күрделі болуы "
+"мүмкін немесе дерекқор ауыр жүктеме астында болуы мүмкін."
+
+msgid ""
+"The radius (in pixels) the algorithm uses to define a cluster. Choose 0 to "
+"turn off clustering, but beware that a large number of points (>1000) will "
+"cause lag."
+msgstr ""
+"Алгоритм кластерді анықтау үшін қолданатын радиус (пиксельмен). Кластерлеуді"
+" өшіру үшін 0-ді таңдаңыз, бірақ нүктелердің көп саны (>1000) кешігуге "
+"әкелетінін ескеріңіз."
+
+msgid ""
+"The radius of individual points (ones that are not in a cluster). Either a "
+"numerical column or `Auto`, which scales the point based on the largest "
+"cluster"
+msgstr ""
+"Жеке нүктелердің радиусы (кластерде жоқтар). Сандық баған немесе `Auto`, ол "
+"нүктені ең үлкен кластерге негіздеп масштабтайды"
+
+msgid "The report has been created"
+msgstr "Есеп жасалды"
+
+msgid "The report will be sent to your email at"
+msgstr "Есеп сіздің электрондық поштаңызға жіберіледі"
+
+msgid ""
+"The result of this query must be a value capable of numeric interpretation "
+"e.g. 1, 1.0, or \"1\" (compatible with Python's float() function)."
+msgstr ""
+"Бұл сұраудың нәтижесі сандық интерпретацияға қабілетті мән болуы керек, "
+"мысалы, 1, 1.0 немесе \"1\" (Python-ның float() функциясымен үйлесімді)."
+
+msgid "The result size exceeds the allowed limit."
+msgstr "Нәтиже өлшемі рұқсат етілген шектен асады."
+
+msgid "The results backend no longer has the data from the query."
+msgstr "Нәтижелер бэкендінде сұрау деректері енді жоқ."
+
+msgid ""
+"The results stored in the backend were stored in a different format, and no "
+"longer can be deserialized."
+msgstr ""
+"Бэкендте сақталған нәтижелер басқа форматта сақталған және енді десериялау "
+"мүмкін емес."
+
+msgid "The rich tooltip shows a list of all series for that point in time"
+msgstr ""
+"Бай құралдар тақтасы сол уақыт нүктесі үшін барлық сериялардың тізімін "
+"көрсетеді"
+
+msgid "The role has been created successfully."
+msgstr "Рөл сәтті жасалды."
+
+msgid "The role has been duplicated successfully."
+msgstr "Рөл сәтті көшірілді."
+
+msgid "The role has been updated successfully."
+msgstr "Рөл сәтті жаңартылды."
+
+msgid ""
+"The row limit set for the chart was reached. The chart may show partial "
+"data."
+msgstr ""
+"Диаграмма үшін орнатылған жол шегіне жетті. Диаграмма жартылай деректерді "
+"көрсетуі мүмкін."
+
+#, python-format
+msgid ""
+"The schema \"%(schema)s\" does not exist. A valid schema must be used to run"
+" this query."
+msgstr ""
+"\"%(schema)s\" схемасы жоқ. Бұл сұрауды орындау үшін жарамды схема "
+"пайдаланылуы керек."
+
+#, python-format
+msgid ""
+"The schema \"%(schema_name)s\" does not exist. A valid schema must be used "
+"to run this query."
+msgstr ""
+"\"%(schema_name)s\" схемасы жоқ. Бұл сұрауды орындау үшін жарамды схема "
+"пайдаланылуы керек."
+
+msgid "The schema of the submitted payload is invalid."
+msgstr "Жіберілген пайдалы жүктің схемасы жарамсыз."
+
+msgid "The schema was deleted or renamed in the database."
+msgstr "Схема дерекқорда жойылған немесе аты өзгертілген."
+
+msgid "The screenshot could not be downloaded. Please, try again later."
+msgstr "Скриншотты жүктеп алу мүмкін болмады. Кейінірек қайталап көріңіз."
+
+msgid "The screenshot has been downloaded."
+msgstr "Скриншот жүктеп алынды."
+
+msgid "The screenshot is being generated. Please, do not leave the page."
+msgstr "Скриншот жасалуда. Парақтан шықпаңыз."
+
+msgid "The service url of the layer"
+msgstr "Қабаттың қызметтік URL мекенжайы"
+
+msgid "The size of each cell in meters"
+msgstr "Әр ұяшықтың өлшемі метрмен"
+
+msgid "The size of the square cell, in pixels"
+msgstr "Шаршы ұяшықтың өлшемі, пиксельмен"
+
+msgid "The slope to compute all sizes from. \"LINEAR\" only"
+msgstr "Барлық өлшемдерді есептеу үшін еңіс. Тек \"LINEAR\""
+
+msgid "The submitted payload failed validation."
+msgstr "Жіберілген пайдалы жүк тексеруден өтпеді."
+
+msgid "The submitted payload has the incorrect format."
+msgstr "Жіберілген пайдалы жүктің пішімі дұрыс емес."
+
+msgid "The submitted payload has the incorrect schema."
+msgstr "Жіберілген пайдалы жүктің схемасы дұрыс емес."
+
+#, python-format
+msgid ""
+"The table \"%(table)s\" does not exist. A valid table must be used to run "
+"this query."
+msgstr ""
+"\"%(table)s\" кестесі жоқ. Бұл сұрауды орындау үшін жарамды кесте "
+"пайдаланылуы керек."
+
+#, python-format
+msgid ""
+"The table \"%(table_name)s\" does not exist. A valid table must be used to "
+"run this query."
+msgstr ""
+"\"%(table_name)s\" кестесі жоқ. Бұл сұрауды орындау үшін жарамды кесте "
+"пайдаланылуы керек."
+
+msgid "The table was deleted or renamed in the database."
+msgstr "Кесте дерекқорда жойылған немесе аты өзгертілген."
+
+msgid ""
+"The time column for the visualization. Note that you can define arbitrary "
+"expression that return a DATETIME column in the table. Also note that the "
+"filter below is applied against this column or expression"
+msgstr ""
+"Визуализация үшін уақыт бағаны. Кестеде DATETIME бағанын қайтаратын кез "
+"келген өрнекті анықтауға болатынын ескеріңіз. Сондай-ақ, төмендегі сүзгі осы"
+" бағанға немесе өрнекке қолданылатынын ескеріңіз"
+
+msgid ""
+"The time granularity for the visualization. Note that you can type and use "
+"simple natural language as in `10 seconds`, `1 day` or `56 weeks`"
+msgstr ""
+"Визуализация үшін уақыт түйіршіктілігі. `10 seconds`, `1 day` немесе `56 "
+"weeks` сияқты қарапайым табиғи тілді теріп, пайдалана алатыныңызды ескеріңіз"
+
+msgid ""
+"The time granularity for the visualization. Note that you can type and use "
+"simple natural language as in `10 seconds`,`1 day` or `56 weeks`"
+msgstr ""
+"Визуализация үшін уақыт түйіршіктілігі. `10 seconds`, `1 day` немесе `56 "
+"weeks` сияқты қарапайым табиғи тілді теріп, пайдалана алатыныңызды ескеріңіз"
+
+msgid ""
+"The time granularity for the visualization. This applies a date "
+"transformation to alter your time column and defines a new time granularity."
+" The options here are defined on a per database engine basis in the Superset"
+" source code."
+msgstr ""
+"Визуализация үшін уақыт түйіршіктілігі. Бұл уақыт бағанын өзгерту үшін күн "
+"түрлендіруін қолданады және жаңа уақыт түйіршіктілігін анықтайды. Мұндағы "
+"опциялар Superset бастапқы кодында әр дерекқор қозғалтқышы негізінде "
+"анықталған."
+
+msgid ""
+"The time range for the visualization. All relative times, e.g. \"Last "
+"month\", \"Last 7 days\", \"now\", etc. are evaluated on the server using "
+"the server's local time (sans timezone). All tooltips and placeholder times "
+"are expressed in UTC (sans timezone). The timestamps are then evaluated by "
+"the database using the engine's local timezone. Note one can explicitly set "
+"the timezone per the ISO 8601 format if specifying either the start and/or "
+"end time."
+msgstr ""
+"Визуализация үшін уақыт ауқымы. Барлық салыстырмалы уақыттар, мысалы, "
+"\"Өткен ай\", \"Соңғы 7 күн\", \"қазір\" және т.б. сервердің жергілікті "
+"уақыты (сағат белдеуінсіз) арқылы серверде бағаланады. Барлық құралдар "
+"кеңестері мен толтырғыш уақыттары UTC (сағат белдеуінсіз) түрінде "
+"көрсетіледі. Содан кейін уақыт белгілері қозғалтқыштың жергілікті уақыт "
+"белдеуін пайдаланып дерекқор арқылы бағаланады. Егер басталу және/немесе "
+"аяқталу уақытын көрсетсеңіз, ISO 8601 пішімі бойынша сағат белдеуін нақты "
+"орнатуға болатынын ескеріңіз."
+
+msgid ""
+"The time unit for each block. Should be a smaller unit than "
+"domain_granularity. Should be larger or equal to Time Grain"
+msgstr ""
+"Әр блок үшін уақыт бірлігі. domain_granularity-ден кішірек бірлік болуы "
+"керек. Уақыт түйірінен үлкен немесе тең болуы керек"
+
+msgid "The time unit used for the grouping of blocks"
+msgstr "Блоктарды топтастыру үшін қолданылатын уақыт бірлігі"
+
+msgid "The two passwords that you entered do not match!"
+msgstr "Сіз енгізген екі құпия сөз сәйкес келмейді!"
+
+msgid "The type of the layer"
+msgstr "Қабат түрі"
+
+msgid "The type of visualization to display"
+msgstr "Көрсетілетін визуализация түрі"
+
+msgid "The unit of measure for the specified point radius"
+msgstr "Көрсетілген нүкте радиусының өлшем бірлігі"
+
+msgid "The upper limit of the threshold range of the Isoband"
+msgstr "Изожолақ шегі ауқымының жоғарғы шегі"

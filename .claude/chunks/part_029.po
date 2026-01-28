@@ -1,0 +1,510 @@
+#
+msgid ""
+msgstr ""
+
+msgid "Value greater than"
+msgstr "Мән үлкен"
+
+msgid "Value is required"
+msgstr "Мән қажет"
+
+msgid "Value less than"
+msgstr "Мән кіші"
+
+msgid "Value must be 0 or greater"
+msgstr "Мән 0 немесе одан үлкен болуы керек"
+
+msgid "Value must be greater than 0"
+msgstr "Мән 0-ден үлкен болуы керек"
+
+msgid "Values"
+msgstr "Мәндер"
+
+msgid "Values are dependent on other filters"
+msgstr "Мәндер басқа сүзгілерге тәуелді"
+
+msgid "Values dependent on"
+msgstr "Тәуелді мәндер"
+
+msgid ""
+"Values less than this percentage will be grouped into the Other category."
+msgstr "Осы пайыздан аз мәндер Басқа санатына топтастырылады."
+
+msgid ""
+"Values selected in other filters will affect the filter options to only show"
+" relevant values"
+msgstr ""
+"Басқа сүзгілерде таңдалған мәндер сүзгі опцияларына әсер етіп, тек сәйкес "
+"мәндерді көрсетеді"
+
+msgid "Version"
+msgstr "Нұсқа"
+
+msgid "Version number"
+msgstr "Нұсқа нөмірі"
+
+msgid "Vertical"
+msgstr "Тік"
+
+msgid "Vertical (Left)"
+msgstr "Тік (Сол)"
+
+msgid "Vertical layout (rows)"
+msgstr "Тік орналасу (жолдар)"
+
+msgid "View"
+msgstr "Көру"
+
+msgid "View All »"
+msgstr "Барлығын көру »"
+
+msgid "View Dataset"
+msgstr "Датасетті көру"
+
+msgid "View all charts"
+msgstr "Барлық диаграммаларды көру"
+
+msgid "View as table"
+msgstr "Кесте ретінде көру"
+
+msgid "View in SQL Lab"
+msgstr "SQL Lab-та көру"
+
+#, python-format
+msgid "View keys & indexes (%s)"
+msgstr "Кілттер мен индекстерді көру (%s)"
+
+msgid "View query"
+msgstr "Сұрауды көру"
+
+msgid "View theme"
+msgstr "Тақырыпты көру"
+
+msgid "View theme properties"
+msgstr "Тақырып сипаттарын көру"
+
+msgid "Viewed"
+msgstr "Қаралды"
+
+#, python-format
+msgid "Viewed %s"
+msgstr "Қаралды %s"
+
+msgid "Viewport"
+msgstr "Көру аймағы"
+
+msgid "Virtual"
+msgstr "Виртуалды"
+
+msgid "Virtual (SQL)"
+msgstr "Виртуалды (SQL)"
+
+msgid "Virtual dataset query cannot be empty"
+msgstr "Виртуалды датасет сұрауы бос болмауы керек"
+
+msgid "Virtual dataset query cannot consist of multiple statements"
+msgstr "Виртуалды датасет сұрауы бірнеше мәлімдемеден тұрмауы керек"
+
+msgid "Virtual dataset query must be read-only"
+msgstr "Виртуалды датасет сұрауы тек оқуға арналған болуы керек"
+
+msgid "Visual Tweaks"
+msgstr "Визуалды түзетулер"
+
+msgid "Visual formatting"
+msgstr "Визуалды пішімдеу"
+
+msgid "Visualization Type"
+msgstr "Визуализация түрі"
+
+msgid ""
+"Visualize a parallel set of metrics across multiple groups. Each group is "
+"visualized using its own line of points and each metric is represented as an"
+" edge in the chart."
+msgstr ""
+"Бірнеше топтар бойынша параллель метрикалар жиынын визуализациялаңыз. Әр топ"
+" өз нүктелер сызығымен визуализацияланады және әр метрика диаграммадағы қыр "
+"ретінде көрсетіледі."
+
+msgid ""
+"Visualize a related metric across pairs of groups. Heatmaps excel at "
+"showcasing the correlation or strength between two groups. Color is used to "
+"emphasize the strength of the link between each pair of groups."
+msgstr ""
+"Топтар жұбы бойынша байланысты метриканы визуализациялаңыз. Жылу карталары "
+"екі топ арасындағы корреляцияны немесе күшті көрсетуде ерекшеленеді. Түс әр "
+"топ жұбы арасындағы байланыстың күшін ерекшелеу үшін қолданылады."
+
+msgid ""
+"Visualize geospatial data like 3D buildings, landscapes, or objects in grid "
+"view."
+msgstr ""
+"3D ғимараттар, ландшафттар немесе тор көрінісіндегі нысандар сияқты "
+"геокеңістіктік деректерді визуализациялаңыз."
+
+msgid ""
+"Visualize multiple levels of hierarchy using a familiar tree-like structure."
+msgstr ""
+"Таныс ағаш тәрізді құрылымды пайдаланып иерархияның бірнеше деңгейін "
+"визуализациялаңыз."
+
+msgid ""
+"Visualize two different series using the same x-axis. Note that both series "
+"can be visualized with a different chart type (e.g. 1 using bars and 1 using"
+" a line)."
+msgstr ""
+"Бірдей x осін пайдаланып екі түрлі серияны визуализациялаңыз. Екі серия да "
+"әртүрлі диаграмма түрімен визуализациялануы мүмкін екенін ескеріңіз (мысалы,"
+" 1 жолақтарды және 1 сызықты пайдаланып)."
+
+msgid ""
+"Visualizes a metric across three dimensions of data in a single chart (X "
+"axis, Y axis, and bubble size). Bubbles from the same group can be showcased"
+" using bubble color."
+msgstr ""
+"Бір диаграммада деректердің үш өлшемі бойынша метриканы визуализациялайды (X"
+" осі, Y осі және көпіршік өлшемі). Бір топтағы көпіршіктерді көпіршік түсін "
+"пайдаланып көрсетуге болады."
+
+msgid "Visualizes connected points, which form a path, on a map."
+msgstr "Картада жолды құрайтын қосылған нүктелерді визуализациялайды."
+
+msgid ""
+"Visualizes geographic areas from your data as polygons on a Mapbox rendered "
+"map. Polygons can be colored using a metric."
+msgstr ""
+"Mapbox көрсетілген картасында деректеріңізден географиялық аймақтарды "
+"көпбұрыштар ретінде визуализациялайды. Көпбұрыштарды метрика көмегімен "
+"бояуға болады."
+
+msgid ""
+"Visualizes how a metric has changed over a time using a color scale and a "
+"calendar view. Gray values are used to indicate missing values and the "
+"linear color scheme is used to encode the magnitude of each day's value."
+msgstr ""
+"Түс шкаласы мен күнтізбе көрінісін пайдаланып уақыт өте келе метриканың "
+"қалай өзгергенін визуализациялайды. Сұр мәндер жетіспейтін мәндерді көрсету "
+"үшін, ал сызықтық түс схемасы әр күннің мәнін кодтау үшін қолданылады."
+
+msgid ""
+"Visualizes how a single metric varies across a country's principal "
+"subdivisions (states, provinces, etc) on a choropleth map. Each "
+"subdivision's value is elevated when you hover over the corresponding "
+"geographic boundary."
+msgstr ""
+"Елдің негізгі бөлімшелері (штаттар, провинциялар және т.б.) бойынша бір "
+"метриканың қалай өзгеретінін хороплет картасында визуализациялайды. Сәйкес "
+"географиялық шекараның үстіне апарғанда әр бөлімшенің мәні көтеріледі."
+
+msgid ""
+"Visualizes many different time-series objects in a single chart. This chart "
+"is being deprecated and we recommend using the Time-series Chart instead."
+msgstr ""
+"Бір диаграммада көптеген түрлі уақыт қатары нысандарын визуализациялайды. "
+"Бұл диаграмма ескіруде және оның орнына Уақыт қатары диаграммасын "
+"пайдалануды ұсынамыз."
+
+msgid ""
+"Visualizes the words in a column that appear the most often. Bigger font "
+"corresponds to higher frequency."
+msgstr ""
+"Бағанда ең жиі кездесетін сөздерді визуализациялайды. Үлкенірек қаріп жоғары"
+" жиілікке сәйкес келеді."
+
+msgid "Viz is missing a datasource"
+msgstr "Визуализацияда дереккөз жоқ"
+
+msgid "Viz type"
+msgstr "Визуализация түрі"
+
+msgid "WED"
+msgstr "СӘР"
+
+# Не переводить
+msgid "WFS"
+msgstr ""
+
+# Не переводить
+msgid "WMS"
+msgstr ""
+
+#, python-format
+msgid "Waiting on %s"
+msgstr "%s күтілуде"
+
+msgid "Waiting on database..."
+msgstr "Дерекқор күтілуде..."
+
+msgid "Want to add a new database?"
+msgstr "Жаңа дерекқор қосқыңыз келе ме?"
+
+msgid "Warning"
+msgstr "Ескерту"
+
+msgid "Warning!"
+msgstr "Ескерту!"
+
+msgid ""
+"Warning! Changing the dataset may break the chart if the metadata does not "
+"exist."
+msgstr ""
+"Ескерту! Метадеректер жоқ болса, датасетті өзгерту диаграмманы бұзуы мүмкін."
+
+msgid "Was unable to check your query"
+msgstr "Сұрауыңызды тексеру мүмкін болмады"
+
+msgid "Waterfall Chart"
+msgstr "Сарқырама диаграммасы"
+
+msgid "We are unable to connect to your database."
+msgstr "Дерекқорыңызға қосылу мүмкін емес."
+
+msgid "We are working on your query"
+msgstr "Біз сіздің сұрауыңызбен жұмыс істеп жатырмыз"
+
+#, python-format
+msgid "We can't seem to resolve column \"%(column)s\" at line %(location)s."
+msgstr "%(location)s жолындағы \"%(column)s\" бағанын шешу мүмкін емес сияқты."
+
+#, python-format
+msgid "We can't seem to resolve the column \"%(column_name)s\""
+msgstr "\"%(column_name)s\" бағанын шешу мүмкін емес сияқты"
+
+#, python-format
+msgid ""
+"We can't seem to resolve the column \"%(column_name)s\" at line "
+"%(location)s."
+msgstr ""
+"%(location)s жолындағы \"%(column_name)s\" бағанын шешу мүмкін емес сияқты."
+
+#, python-format
+msgid "We have the following keys: %s"
+msgstr "Бізде келесі кілттер бар: %s"
+
+msgid "We were unable to active or deactivate this report."
+msgstr "Бұл есепті қосу немесе өшіру мүмкін болмады."
+
+msgid ""
+"We were unable to carry over any controls when switching to this new "
+"dataset."
+msgstr ""
+"Осы жаңа датасетке ауысқан кезде ешқандай басқару элементтерін тасымалдау "
+"мүмкін болмады."
+
+#, python-format
+msgid ""
+"We were unable to connect to your database named \"%(database)s\". Please "
+"verify your database name and try again."
+msgstr ""
+"\"%(database)s\" атты дерекқорыңызға қосылу мүмкін болмады. Дерекқор атын "
+"тексеріп, қайталап көріңіз."
+
+msgid "Web"
+msgstr "Веб"
+
+msgid "Wednesday"
+msgstr "Сәрсенбі"
+
+msgid "Week"
+msgstr "Апта"
+
+msgid "Week ending Saturday"
+msgstr "Сенбіде аяқталатын апта"
+
+msgid "Week ending Sunday"
+msgstr "Жексенбіде аяқталатын апта"
+
+msgid "Week starting Monday"
+msgstr "Дүйсенбіде басталатын апта"
+
+msgid "Week starting Sunday"
+msgstr "Жексенбіде басталатын апта"
+
+msgid "Weekly Report"
+msgstr "Апталық есеп"
+
+#, python-format
+msgid "Weekly Report for %s"
+msgstr "%s үшін апталық есеп"
+
+msgid "Weekly seasonality"
+msgstr "Апталық маусымдылық"
+
+#, python-format
+msgid "Weeks %s"
+msgstr "%s апта"
+
+msgid "Weight"
+msgstr "Салмақ"
+
+#, python-format
+msgid ""
+"We’re having trouble loading these results. Queries are set to timeout after"
+" %s second."
+msgid_plural ""
+"We’re having trouble loading these results. Queries are set to timeout after"
+" %s seconds."
+msgstr[0] ""
+"Бұл нәтижелерді жүктеуде қиындықтар туындады. Сұраулар %s секундтан кейін "
+"аяқталады."
+msgstr[1] ""
+"Бұл нәтижелерді жүктеуде қиындықтар туындады. Сұраулар %s секундтан кейін "
+"аяқталады."
+msgstr[2] ""
+"Бұл нәтижелерді жүктеуде қиындықтар туындады. Сұраулар %s секундтан кейін "
+"аяқталады."
+
+#, python-format
+msgid ""
+"We’re having trouble loading this visualization. Queries are set to timeout "
+"after %s second."
+msgid_plural ""
+"We’re having trouble loading this visualization. Queries are set to timeout "
+"after %s seconds."
+msgstr[0] ""
+"Бұл визуализацияны жүктеуде қиындықтар туындады. Сұраулар %s секундтан кейін"
+" аяқталады."
+msgstr[1] ""
+"Бұл визуализацияны жүктеуде қиындықтар туындады. Сұраулар %s секундтан кейін"
+" аяқталады."
+msgstr[2] ""
+"Бұл визуализацияны жүктеуде қиындықтар туындады. Сұраулар %s секундтан кейін"
+" аяқталады."
+
+msgid "What should be shown as the label"
+msgstr "Белгі ретінде не көрсетілуі керек"
+
+msgid "What should be shown as the tooltip label"
+msgstr "Құралдар кеңесінің белгісі ретінде не көрсетілуі керек"
+
+msgid "What should be shown on the label?"
+msgstr "Белгіде не көрсетілуі керек?"
+
+msgid "What should happen if the table already exists"
+msgstr "Кесте бар болса не болуы керек"
+
+msgid ""
+"When `Calculation type` is set to \"Percentage change\", the Y Axis Format "
+"is forced to `.1%`"
+msgstr ""
+"`Есептеу түрі` \"Пайыздық өзгеріс\" мәніне қойылғанда, Y осінің пішімі `.1%`"
+" мәніне мәжбүрленеді"
+
+msgid "When a secondary metric is provided, a linear color scale is used."
+msgstr "Қосымша метрика берілгенде, сызықтық түс шкаласы қолданылады."
+
+msgid "When checked, the map will zoom to your data after each query"
+msgstr "Таңдалған кезде, карта әр сұраудан кейін деректеріңізге масштабталады"
+
+msgid ""
+"When enabled, the axis will display labels for the minimum and maximum "
+"values of your data"
+msgstr ""
+"Қосулы кезде, ось деректеріңіздің минималды және максималды мәндері үшін "
+"белгілерді көрсетеді"
+
+msgid "When enabled, users are able to visualize SQL Lab results in Explore."
+msgstr ""
+"Қосулы кезде, пайдаланушылар Explore бөлімінде SQL Lab нәтижелерін "
+"визуализациялай алады."
+
+msgid ""
+"When only a primary metric is provided, a categorical color scale is used."
+msgstr "Тек негізгі метрика берілгенде, категориялық түс шкаласы қолданылады."
+
+msgid ""
+"When specifying SQL, the datasource acts as a view. Superset will use this "
+"statement as a subquery while grouping and filtering on the generated parent"
+" queries.If changes are made to your SQL query, columns in your dataset will"
+" be synced when saving the dataset."
+msgstr ""
+"SQL көрсеткенде, дереккөз көрініс ретінде әрекет етеді. Superset бұл "
+"мәлімдемені жасалған ата-аналық сұрауларда топтастыру және сүзу кезінде ішкі"
+" сұрау ретінде пайдаланады. Егер SQL сұрауыңызға өзгерістер енгізілсе, "
+"датасетті сақтаған кезде датасетіңіздегі бағандар синхрондалады."
+
+msgid ""
+"When the secondary temporal columns are filtered, apply the same filter to "
+"the main datetime column."
+msgstr ""
+"Қосымша уақытша бағандар сүзілгенде, негізгі datetime бағанына дәл сол "
+"сүзгіні қолданыңыз."
+
+msgid ""
+"When unchecked, colors from the selected color scheme will be used for time "
+"shifted series"
+msgstr ""
+"Таңдалмаған кезде, уақыт ауысқан сериялар үшін таңдалған түс схемасынан "
+"түстер пайдаланылады"
+
+msgid ""
+"When using \"Autocomplete filters\", this can be used to improve performance"
+" of the query fetching the values. Use this option to apply a predicate "
+"(WHERE clause) to the query selecting the distinct values from the table. "
+"Typically the intent would be to limit the scan by applying a relative time "
+"filter on a partitioned or indexed time-related field."
+msgstr ""
+"\"Автотолтыру сүзгілерін\" пайдаланған кезде, бұл мәндерді алатын сұраудың "
+"өнімділігін жақсарту үшін пайдаланылуы мүмкін. Бұл опцияны кестеден бірегей "
+"мәндерді таңдайтын сұрауға предикатты (WHERE сөйлемі) қолдану үшін "
+"пайдаланыңыз. Әдетте мақсат бөлінген немесе индекстелген уақытқа қатысты "
+"өріске салыстырмалы уақыт сүзгісін қолдану арқылы сканерлеуді шектеу болып "
+"табылады."
+
+msgid "When using 'Group By' you are limited to use a single metric"
+msgstr ""
+"'Group By' пайдаланған кезде сіз бір метриканы пайдаланумен шектелесіз"
+
+msgid "When using other than adaptive formatting, labels may overlap"
+msgstr ""
+"Бейімделгіш пішімдеуден басқасын пайдаланған кезде белгілер қабаттасуы "
+"мүмкін"
+
+msgid ""
+"When using this option, default value can't be set. Using this option may "
+"impact the load times for your dashboard."
+msgstr ""
+"Бұл опцияны пайдаланған кезде әдепкі мәнді орнату мүмкін емес. Бұл опцияны "
+"пайдалану дашбордыңыздағы жүктеу уақытына әсер етуі мүмкін."
+
+msgid ""
+"When using this option, default value can’t be set. Using this option may "
+"impact the load times for your dashboard."
+msgstr ""
+"Бұл опцияны пайдаланған кезде әдепкі мәнді орнату мүмкін емес. Бұл опцияны "
+"пайдалану дашбордыңыздағы жүктеу уақытына әсер етуі мүмкін."
+
+msgid ""
+"Whether the progress bar overlaps when there are multiple groups of data"
+msgstr "Деректердің бірнеше тобы болған кезде орындалу жолағы қабаттаса ма"
+
+msgid ""
+"Whether to align background charts with both positive and negative values at"
+" 0"
+msgstr "Оң және теріс мәндері бар фондық диаграммаларды 0-де туралау керек пе"
+
+msgid "Whether to align positive and negative values in cell bar chart at 0"
+msgstr ""
+"Ұяшық бағандық диаграммасында оң және теріс мәндерді 0-де туралау керек пе"
+
+msgid "Whether to always show the annotation label"
+msgstr "Аннотация белгісін әрқашан көрсету керек пе"
+
+msgid "Whether to animate the progress and the value or just display them"
+msgstr ""
+"Прогресс пен мәнді анимациялау керек пе әлде жай ғана көрсету керек пе"
+
+msgid ""
+"Whether to apply a normal distribution based on rank on the color scale"
+msgstr ""
+"Түс шкаласындағы дәрежеге негізделген қалыпты үлестірімді қолдану керек пе"
+
+msgid "Whether to colorize numeric values by if they are positive or negative"
+msgstr "Сандық мәндерді олардың оң немесе теріс болуына қарай бояу керек пе"
+
+msgid ""
+"Whether to colorize numeric values by whether they are positive or negative"
+msgstr "Сандық мәндерді олардың оң немесе теріс болуына қарай бояу керек пе"
+
+msgid "Whether to display a bar chart background in table columns"
+msgstr "Кесте бағандарында бағандық диаграмма фонын көрсету керек пе"

@@ -1,0 +1,428 @@
+#
+msgid ""
+msgstr ""
+
+msgid "function type icon"
+msgstr "`function` түрі белгішесі"
+
+msgid "geohash (square)"
+msgstr "geohash (шаршы аймақтар)"
+
+msgid "heatmap"
+msgstr "жылу картасы"
+
+msgid "heatmap: values are normalized across the entire heatmap"
+msgstr "жылу картасы: мәндер бүкіл карта бойынша қалыпқа келтірілген"
+
+msgid "here"
+msgstr "мұнда"
+
+msgid "hour"
+msgstr "сағат"
+
+msgid "in"
+msgstr "ішінде"
+
+msgid "in modal"
+msgstr "модальды терезеде"
+
+msgid "invalid email"
+msgstr "жарамсыз электрондық пошта"
+
+msgid "is"
+msgstr "бар"
+
+msgid ""
+"is expected to be a Mapbox/OSM URL (eg. mapbox://styles/...) or a tile "
+"server URL (eg. tile://http...)"
+msgstr ""
+"Mapbox/OSM URL (мысалы, mapbox://styles/...) немесе тақта серверінің URL "
+"мекенжайы (мысалы, tile://http...) болуы күтіледі"
+
+msgid "is expected to be a number"
+msgstr "сан болуы күтіледі"
+
+msgid "is expected to be an integer"
+msgstr "бүтін сан болуы күтіледі"
+
+#, python-format
+msgid ""
+"is linked to %s charts that appear on %s dashboards and users have %s SQL "
+"Lab tabs using this database open. Are you sure you want to continue? "
+"Deleting the database will break those objects."
+msgstr ""
+"%s дашбордта пайда болатын %s диаграммаға байланысты және пайдаланушыларда "
+"осы дерекқорды пайдаланатын %s SQL Lab қойындысы ашық. Жалғастырғыңыз "
+"келетініне сенімдісіз бе? Дерекқорды жою бұл нысандарды бұзады."
+
+#, python-format
+msgid ""
+"is linked to %s charts that appear on %s dashboards. Are you sure you want "
+"to continue? Deleting the dataset will break those objects."
+msgstr ""
+"%s дашбордта пайда болатын %s диаграммаға байланысты. Жалғастырғыңыз "
+"келетініне сенімдісіз бе? Датасетті жою бұл нысандарды бұзады."
+
+msgid "is not"
+msgstr "жоқ"
+
+msgid "key a-z"
+msgstr "a-z кілті"
+
+msgid "key z-a"
+msgstr "z-a кілті"
+
+msgid "label"
+msgstr "белгі"
+
+msgid "latest partition:"
+msgstr "соңғы бөлім:"
+
+msgid "left"
+msgstr "сол жақ"
+
+#, python-brace-format
+msgid "less than {min} {name}"
+msgstr "{min} {name}-ден аз"
+
+msgid "linear"
+msgstr "сызықтық"
+
+msgid "log"
+msgstr "лог"
+
+msgid ""
+"lower percentile must be greater than 0 and less than 100. Must be lower "
+"than upper percentile."
+msgstr ""
+"төменгі пайыздық 0-ден үлкен және 100-ден кіші болуы керек. Жоғарғы "
+"пайыздықтан төмен болуы керек."
+
+msgid "max"
+msgstr "макс"
+
+msgid "mean"
+msgstr "орташа"
+
+msgid "median"
+msgstr "медиана"
+
+msgid "meters"
+msgstr "метр"
+
+msgid "metric"
+msgstr "метрика"
+
+msgid "min"
+msgstr "мин"
+
+msgid "minute"
+msgstr "минут"
+
+msgid "minute(s)"
+msgstr "минут"
+
+msgid "monotone"
+msgstr "монотонды"
+
+msgid "month"
+msgstr "ай"
+
+#, python-brace-format
+msgid "more than {max} {name}"
+msgstr "{max} {name}-ден көп"
+
+msgid "must have a value"
+msgstr "мәні болуы керек"
+
+msgid "name"
+msgstr "аты"
+
+msgid "no SQL validator is configured"
+msgstr "SQL валидаторы конфигурацияланбаған"
+
+#, python-format
+msgid "no SQL validator is configured for %(engine_spec)s"
+msgstr "%(engine_spec)s үшін SQL валидаторы конфигурацияланбаған"
+
+msgid "not containing"
+msgstr "құрамында жоқ"
+
+msgid "numeric type icon"
+msgstr "`numeric` түрі белгішесі"
+
+msgid "nvd3"
+msgstr "nvd3"
+
+msgid "of"
+msgstr "ішінен"
+
+msgid "offline"
+msgstr "офлайн"
+
+msgid "on"
+msgstr "қосулы"
+
+msgid "or"
+msgstr "немесе"
+
+msgid "or use existing ones from the panel on the right"
+msgstr "немесе оң жақтағы панельден барларын пайдаланыңыз"
+
+msgid "orderby column must be populated"
+msgstr "сұрыптау бағаны толтырылуы керек"
+
+msgid "original"
+msgstr "түпнұсқа"
+
+msgid "overall"
+msgstr "жалпы"
+
+msgid "owners"
+msgstr "иелері"
+
+msgid "p-value precision"
+msgstr "p-мән дәлдігі"
+
+msgid "p1"
+msgstr "p1"
+
+msgid "p5"
+msgstr "p5"
+
+msgid "p95"
+msgstr "p95"
+
+msgid "p99"
+msgstr "p99"
+
+msgid "pending"
+msgstr "күтуде"
+
+msgid ""
+"percentiles must be a list or tuple with two numeric values, of which the "
+"first is lower than the second value"
+msgstr ""
+"пайыздар екі сандық мәні бар тізім немесе кортеж болуы керек, олардың "
+"біріншісі екінші мәннен төмен"
+
+msgid "permalink state not found"
+msgstr "тұрақты сілтеме күйі табылмады"
+
+# Не переводить
+msgid "pivoted_xlsx"
+msgstr "pivoted_xlsx"
+
+msgid "pixels"
+msgstr "пиксельдер"
+
+msgid "previous calendar month"
+msgstr "алдыңғы күнтізбелік ай"
+
+msgid "previous calendar quarter"
+msgstr "алдыңғы күнтізбелік тоқсан"
+
+msgid "previous calendar week"
+msgstr "алдыңғы күнтізбелік апта"
+
+msgid "previous calendar year"
+msgstr "алдыңғы күнтізбелік жыл"
+
+msgid "quarter"
+msgstr "тоқсан"
+
+msgid "queries"
+msgstr "сұраулар"
+
+msgid "query"
+msgstr "сұрау"
+
+msgid "random"
+msgstr "кездейсоқ"
+
+msgid "reboot"
+msgstr "қайта жүктеу"
+
+msgid "recent"
+msgstr "соңғы"
+
+msgid "recipients"
+msgstr "алушылар"
+
+msgid "report"
+msgstr "есеп"
+
+msgid "reports"
+msgstr "есептер"
+
+msgid "restore zoom"
+msgstr "масштабты қалпына келтіру"
+
+msgid "right"
+msgstr "оң жақ"
+
+msgid "rowlevelsecurity"
+msgstr "жол деңгейіндегі қауіпсіздік"
+
+msgid "running"
+msgstr "орындалуда"
+
+msgid "save"
+msgstr "сақтау"
+
+msgid "seconds"
+msgstr "секунд"
+
+msgid "series"
+msgstr "сериялар"
+
+msgid ""
+"series: Treat each series independently; overall: All series use the same "
+"scale; change: Show changes compared to the first data point in each series"
+msgstr ""
+"сериялар: Әр серияны тәуелсіз қарастырыңыз; жалпы: Барлық сериялар бірдей "
+"масштабты пайдаланады; өзгеріс: Әр сериядағы бірінші деректер нүктесімен "
+"салыстырғандағы өзгерістерді көрсету"
+
+# Не переводить
+msgid "sql"
+msgstr "sql"
+
+msgid "square"
+msgstr "шаршы"
+
+msgid "stack"
+msgstr "жинақтау"
+
+msgid "staggered"
+msgstr "шашыраңқы"
+
+msgid "std"
+msgstr "std"
+
+# Не переводить
+msgid "step-after"
+msgstr "step-after"
+
+# Не переводить
+msgid "step-before"
+msgstr "step-before"
+
+msgid "stopped"
+msgstr "тоқтатылды"
+
+msgid "stream"
+msgstr "ағын"
+
+msgid "string type icon"
+msgstr "`string` түрі белгішесі"
+
+msgid "success"
+msgstr "сәтті"
+
+msgid "sum"
+msgstr "қосынды"
+
+msgid "syntax."
+msgstr "синтаксис."
+
+msgid "tag"
+msgstr "тег"
+
+msgid "tags"
+msgstr "тегтер"
+
+msgid "temporal type icon"
+msgstr "`temporal` түрі белгішесі"
+
+msgid "textarea"
+msgstr "мәтін аймағы"
+
+msgid "theme"
+msgstr "тақырып"
+
+msgid "to"
+msgstr "дейін"
+
+msgid "top"
+msgstr "жоғарғы"
+
+msgid "undo"
+msgstr "қайтару"
+
+msgid "unknown type icon"
+msgstr "`unknown` түрі белгішесі"
+
+# Если переводить дословно "не установлено", то поедет верстка
+msgid "unset"
+msgstr "орнатылмаған"
+
+msgid "updated"
+msgstr "жаңартылған"
+
+msgid ""
+"upper percentile must be greater than 0 and less than 100. Must be higher "
+"than lower percentile."
+msgstr ""
+"жоғарғы пайыздық 0-ден үлкен және 100-ден кіші болуы керек. Төменгі "
+"пайыздықтан жоғары болуы керек."
+
+msgid "use latest_partition template"
+msgstr "latest_partition шаблонын пайдалану"
+
+msgid "value ascending"
+msgstr "мән өсу ретімен"
+
+msgid "value descending"
+msgstr "мән кему ретімен"
+
+msgid "valuename"
+msgstr "valuename"
+
+msgid "var"
+msgstr "var"
+
+msgid "variance"
+msgstr "дисперсия"
+
+msgid "view instructions"
+msgstr "нұсқауларды көру"
+
+msgid "viz type"
+msgstr "viz түрі"
+
+msgid "was created"
+msgstr "жасалды"
+
+msgid "week"
+msgstr "апта"
+
+msgid "week ending Saturday"
+msgstr "сенбіде аяқталатын апта"
+
+msgid "week starting Sunday"
+msgstr "жексенбіде басталатын апта"
+
+msgid "working timeout"
+msgstr "жұмыс күту уақыты"
+
+msgid "x"
+msgstr "x"
+
+msgid "x: values are normalized within each column"
+msgstr "x: мәндер әр баған ішінде қалыпқа келтірілген"
+
+msgid "y"
+msgstr "y"
+
+msgid "y: values are normalized within each row"
+msgstr "y: мәндер әр жол ішінде қалыпқа келтірілген"
+
+msgid "year"
+msgstr "жыл"
+
+msgid "zoom area"
+msgstr "масштабтау аймағы"
+
+msgid "© Layer attribution"
+msgstr "© Қабат атрибуциясы"

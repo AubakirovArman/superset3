@@ -1,0 +1,514 @@
+#
+msgid ""
+msgstr ""
+
+msgid "Tab title"
+msgstr "Қойынды тақырыбы"
+
+msgid "Table"
+msgstr "Кесте"
+
+#, python-format
+msgid "Table %(table)s wasn't found in the database %(db)s"
+msgstr "%(table)s кестесі %(db)s дерекқорында табылмады"
+
+msgid "Table Name"
+msgstr "Кесте атауы"
+
+msgid "Table V2"
+msgstr "Кесте V2"
+
+#, python-format
+msgid ""
+"Table [%(table)s] could not be found, please double check your database "
+"connection, schema, and table name"
+msgstr ""
+"[%(table)s] кестесі табылмады, дерекқор қосылымын, схеманы және кесте атауын"
+" тексеріңіз"
+
+msgid "Table actions"
+msgstr "Кесте әрекеттері"
+
+msgid ""
+"Table already exists. You can change your 'if table already exists' strategy"
+" to append or replace or provide a different Table Name to use."
+msgstr ""
+"Кесте бар. Сіз 'егер кесте бар болса' стратегиясын қосу немесе ауыстыру деп "
+"өзгерте аласыз немесе басқа Кесте Атауын ұсына аласыз."
+
+msgid "Table cache timeout"
+msgstr "Кесте кэшінің уақыты"
+
+msgid "Table columns"
+msgstr "Кесте бағандары"
+
+msgid "Table name"
+msgstr "Кесте атауы"
+
+msgid "Table name undefined"
+msgstr "Кесте атауы анықталмаған"
+
+#, python-format
+msgid "Table or View \"%(table)s\" does not exist."
+msgstr "\"%(table)s\" кестесі немесе көрінісі жоқ."
+
+msgid ""
+"Table that visualizes paired t-tests, which are used to understand "
+"statistical differences between groups."
+msgstr ""
+"Жұпталған t-тесттерді визуализациялайтын кесте, топтар арасындағы "
+"статистикалық айырмашылықтарды түсіну үшін қолданылады."
+
+msgid "Tables"
+msgstr "Кестелер"
+
+msgid "Tabs"
+msgstr "Қойындылар"
+
+msgid "Tabular"
+msgstr "Кестелік"
+
+msgid "Tag"
+msgstr "Тег"
+
+msgid "Tag could not be created."
+msgstr "Тег жасалмады."
+
+msgid "Tag could not be deleted."
+msgstr "Тег жойылмады."
+
+msgid "Tag could not be found."
+msgstr "Тег табылмады."
+
+msgid "Tag could not be updated."
+msgstr "Тег жаңартылмады."
+
+msgid "Tag created"
+msgstr "Тег жасалды"
+
+msgid "Tag name"
+msgstr "Тег аты"
+
+msgid "Tag name is invalid (cannot contain ':')"
+msgstr "Тег аты жарамсыз (':' болмауы керек)"
+
+msgid "Tag parameters are invalid."
+msgstr "Тег параметрлері жарамсыз."
+
+msgid "Tag updated"
+msgstr "Тег жаңартылды"
+
+#, python-format
+msgid "Tagged %s %ss"
+msgstr "%s %ss тегтелді"
+
+msgid "Tagged Object could not be deleted."
+msgstr "Тегтелген нысан жойылмады."
+
+msgid "Tags"
+msgstr "Тегтер"
+
+msgid "Target"
+msgstr "Мақсат"
+
+msgid "Target Color"
+msgstr "Мақсатты түс"
+
+msgid "Target category"
+msgstr "Мақсатты санат"
+
+msgid "Target value"
+msgstr "Мақсатты мән"
+
+msgid "Template"
+msgstr "Шаблон"
+
+msgid ""
+"Template for cell titles. Use Handlebars templating syntax (a popular "
+"templating library that uses double curly brackets for variable "
+"substitution): {{row}}, {{column}}, {{rowLabel}}, {{columnLabel}}"
+msgstr ""
+"Ұяшық тақырыптарына арналған шаблон. Handlebars шаблон синтаксисін "
+"қолданыңыз (айнымалыны ауыстыру үшін қос бұйра жақшаларды қолданатын танымал"
+" шаблон кітапханасы): {{row}}, {{column}}, {{rowLabel}}, {{columnLabel}}"
+
+msgid "Template parameters"
+msgstr "Шаблон параметрлері"
+
+#, python-format
+msgid "Template processing error: %(error)s"
+msgstr "Шаблонды өңдеу қатесі: %(error)s"
+
+msgid ""
+"Templated link, it's possible to include {{ metric }} or other values coming"
+" from the controls."
+msgstr ""
+"Шаблондық сілтеме, {{ metric }} немесе басқару элементтерінен келетін басқа "
+"мәндерді қосуға болады."
+
+msgid "Temporal X-Axis"
+msgstr "Уақыттық X осі"
+
+msgid ""
+"Terminate running queries when browser window closed or navigated to another"
+" page. Available for Presto, Hive, MySQL, Postgres and Snowflake databases."
+msgstr ""
+"Браузер терезесі жабылғанда немесе басқа бетке өткенде орындалып жатқан "
+"сұрауларды тоқтату. Presto, Hive, MySQL, Postgres және Snowflake "
+"дерекқорлары үшін қолжетімді."
+
+msgid "Test connection"
+msgstr "Қосылымды тексеру"
+
+msgid "Text"
+msgstr "Мәтін"
+
+msgid "Text / Markdown"
+msgstr "Мәтін / Markdown"
+
+msgid "Text align"
+msgstr "Мәтінді туралау"
+
+msgid "Text embedded in email"
+msgstr "Email-ге кірістірілген мәтін"
+
+#, python-format
+msgid "The API response from %s does not match the IDatabaseTable interface."
+msgstr "%s API жауабы IDatabaseTable интерфейсіне сәйкес келмейді."
+
+msgid ""
+"The CSS for individual dashboards can be altered here, or in the dashboard "
+"view where changes are immediately visible"
+msgstr ""
+"Жеке дашбордтарға арналған CSS-ті осында немесе дашборд көрінісінде "
+"өзгертуге болады, онда өзгерістер бірден көрінеді"
+
+msgid ""
+"The CTAS (create table as select) doesn't have a SELECT statement at the "
+"end. Please make sure your query has a SELECT as its last statement. Then, "
+"try running your query again."
+msgstr ""
+"CTAS (create table as select) соңында SELECT операторы жоқ. Сұрауыңыздың "
+"соңғы операторы SELECT екеніне көз жеткізіңіз. Содан кейін сұрауыңызды қайта"
+" іске қосып көріңіз."
+
+msgid ""
+"The GeoJsonLayer takes in GeoJSON formatted data and renders it as "
+"interactive polygons, lines and points (circles, icons and/or texts)."
+msgstr ""
+"GeoJsonLayer GeoJSON пішіміндегі деректерді қабылдайды және оны интерактивті"
+" полигондар, сызықтар және нүктелер (шеңберлер, белгішелер және/немесе "
+"мәтіндер) ретінде көрсетеді."
+
+msgid ""
+"The Sankey chart visually tracks the movement and transformation of values across\n"
+"          system stages. Nodes represent stages, connected by links depicting value flow. Node\n"
+"          height corresponds to the visualized metric, providing a clear representation of\n"
+"          value distribution and transformation."
+msgstr ""
+"Sankey диаграммасы жүйе кезеңдеріндегі мәндердің қозғалысы мен "
+"трансформациясын визуалды түрде бақылайды. Түйіндер кезеңдерді білдіреді, "
+"мән ағынын бейнелейтін сілтемелермен байланысқан. Түйін биіктігі "
+"визуализацияланған көрсеткішке сәйкес келеді, бұл мәндердің таралуы мен "
+"трансформациясының анық көрінісін береді."
+
+msgid "The URL is missing the dataset_id or slice_id parameters."
+msgstr "URL мекенжайында dataset_id немесе slice_id параметрлері жоқ."
+
+msgid "The X-axis is not on the filters list"
+msgstr "X осі сүзгілер тізімінде жоқ"
+
+msgid ""
+"The X-axis is not on the filters list which will prevent it from being used "
+"in time range filters in dashboards. Would you like to add it to the filters"
+" list?"
+msgstr ""
+"X осі сүзгілер тізімінде жоқ, бұл оны дашбордтардағы уақыт ауқымы "
+"сүзгілерінде пайдалануға кедергі жасайды. Оны сүзгілер тізіміне қосқыңыз "
+"келе ме?"
+
+msgid "The annotation has been saved"
+msgstr "Аннотация сақталды"
+
+msgid "The annotation has been updated"
+msgstr "Аннотация жаңартылды"
+
+msgid "The background color of the charts."
+msgstr "Диаграммалардың өң түсі."
+
+msgid ""
+"The category of source nodes used to assign colors. If a node is associated "
+"with more than one category, only the first will be used."
+msgstr ""
+"Түстерді тағайындау үшін қолданылатын бастапқы түйіндер санаты. Егер түйін "
+"бірнеше санатпен байланысты болса, тек біріншісі қолданылады."
+
+msgid ""
+"The classic. Great for showing how much of a company each investor gets, what demographics follow your blog, or what portion of the budget goes to the military industrial complex.\n"
+"\n"
+"        Pie charts can be difficult to interpret precisely. If clarity of relative proportion is important, consider using a bar or other chart type instead."
+msgstr ""
+"Классикалық. Әр инвестордың компаниядан қанша алатынын, блогыңызды қандай "
+"демографиялық топтар оқитынын немесе бюджеттің қандай бөлігі әскери "
+"өнеркәсіп кешеніне кететінін көрсету үшін тамаша. Дөңгелек диаграммаларды "
+"дәл түсіндіру қиын болуы мүмкін. Егер салыстырмалы пропорцияның анықтығы "
+"маңызды болса, оның орнына бағандық немесе басқа диаграмма түрін пайдалануды"
+" қарастырыңыз."
+
+msgid "The color for points and clusters in RGB"
+msgstr "Нүктелер мен кластерлерге арналған RGB түсі"
+
+msgid "The color of the elements border"
+msgstr "Элементтер шекарасының түсі"
+
+msgid "The color of the isoband"
+msgstr "Изожолақ түсі"
+
+msgid "The color of the isoline"
+msgstr "Изосызық түсі"
+
+msgid "The color scheme for rendering chart"
+msgstr "Диаграмманы көрсетуге арналған түс схемасы"
+
+msgid ""
+"The color scheme is determined by the related dashboard.\n"
+"        Edit the color scheme in the dashboard properties."
+msgstr ""
+"Түс схемасы тиісті дашбордпен анықталады. Түс схемасын дашборд сипаттарында "
+"өңдеңіз."
+
+msgid "The color used when a value doesn't match any defined breakpoints."
+msgstr ""
+"Мән ешқандай анықталған үзіліс нүктелеріне сәйкес келмегенде қолданылатын "
+"түс."
+
+msgid ""
+"The colors of this chart might be overridden by custom label colors of the related dashboard.\n"
+"    Check the JSON metadata in the Advanced settings."
+msgstr ""
+"Бұл диаграмманың түстері тиісті дашбордтың реттелетін белгі түстерімен "
+"ауыстырылуы мүмкін. Кеңейтілген параметрлердегі JSON метадеректерін "
+"тексеріңіз."
+
+msgid "The column header label"
+msgstr "Баған тақырыбының белгісі"
+
+msgid "The column to be used as the source of the edge."
+msgstr "Жиектің көзі ретінде пайдаланылатын баған."
+
+msgid "The column to be used as the target of the edge."
+msgstr "Жиектің мақсаты ретінде пайдаланылатын баған."
+
+msgid "The column was deleted or renamed in the database."
+msgstr "Баған дерекқорда жойылды немесе аты өзгертілді."
+
+msgid "The configuration for the map layers"
+msgstr "Карта қабаттарының конфигурациясы"
+
+msgid "The corner radius of the chart background"
+msgstr "Диаграмма фонының бұрыштық радиусы"
+
+msgid ""
+"The country code standard that Superset should expect to find in the "
+"[country] column"
+msgstr "Superset [country] бағанында табуы керек ел кодының стандарты"
+
+msgid "The dashboard has been saved"
+msgstr "Дашборд сақталды"
+
+msgid "The data source seems to have been deleted"
+msgstr "Дереккөз жойылған сияқты"
+
+msgid "The database"
+msgstr "Дерекқор"
+
+msgid "The database columns that contains lines information"
+msgstr "Сызықтар ақпаратын қамтитын дерекқор бағандары"
+
+msgid "The database could not be found"
+msgstr "Дерекқор табылмады"
+
+msgid "The database is currently running too many queries."
+msgstr "Дерекқор қазіргі уақытта тым көп сұрауларды орындауда."
+
+msgid "The database is under an unusual load."
+msgstr "Дерекқор әдеттен тыс жүктемеде."
+
+msgid ""
+"The database referenced in this query was not found. Please contact an "
+"administrator for further assistance or try again."
+msgstr ""
+"Осы сұрауда көрсетілген дерекқор табылмады. Қосымша көмек алу үшін әкімшіге "
+"хабарласыңыз немесе әрекетті қайталаңыз."
+
+msgid "The database returned an unexpected error."
+msgstr "Дерекқор күтпеген қатені қайтарды."
+
+msgid "The database that was used to generate this query could not be found"
+msgstr "Осы сұрауды жасау үшін пайдаланылған дерекқор табылмады"
+
+msgid "The database was deleted."
+msgstr "Дерекқор жойылды."
+
+msgid "The database was not found."
+msgstr "Дерекқор табылмады."
+
+msgid "The dataset"
+msgstr "Деректер жиыны"
+
+msgid "The dataset associated with this chart no longer exists"
+msgstr "Бұл диаграммамен байланысты деректер жиыны енді жоқ"
+
+msgid ""
+"The dataset column/metric that returns the values on your chart's x-axis."
+msgstr ""
+"Диаграмманың x осіндегі мәндерді қайтаратын деректер жиынының бағаны/өлшемі."
+
+msgid ""
+"The dataset column/metric that returns the values on your chart's y-axis."
+msgstr ""
+"Диаграмманың y осіндегі мәндерді қайтаратын деректер жиынының бағаны/өлшемі."
+
+msgid ""
+"The dataset columns will be automatically synced\n"
+"              based on the changes in your SQL query. If your changes don't\n"
+"              impact the column definitions, you might want to skip this step."
+msgstr ""
+"Деректер жиынының бағандары SQL сұрауыңыздағы өзгерістерге байланысты "
+"автоматты түрде синхрондалады. Егер өзгерістеріңіз баған анықтамаларына әсер"
+" етпесе, бұл қадамды өткізіп жіберуіңізге болады."
+
+msgid ""
+"The dataset configuration exposed here\n"
+"                affects all the charts using this dataset.\n"
+"                Be mindful that changing settings\n"
+"                here may affect other charts\n"
+"                in undesirable ways."
+msgstr ""
+"Мұнда көрсетілген деректер жиынының конфигурациясы осы деректер жиынын "
+"пайдаланатын барлық диаграммаларға әсер етеді. Мұндағы параметрлерді өзгерту"
+" басқа диаграммаларға қажетсіз жолдармен әсер етуі мүмкін екенін ескеріңіз."
+
+msgid "The dataset has been saved"
+msgstr "Деректер жиыны сақталды"
+
+msgid "The dataset linked to this chart may have been deleted."
+msgstr "Бұл диаграммаға сілтенген деректер жиыны жойылған болуы мүмкін."
+
+msgid "The datasource couldn't be loaded"
+msgstr "Дереккөз жүктелмеді"
+
+msgid "The datasource is too large to query."
+msgstr "Дереккөз сұрау үшін тым үлкен."
+
+msgid "The default catalog that should be used for the connection."
+msgstr "Қосылым үшін пайдаланылуы тиіс әдепкі каталог."
+
+msgid "The default schema that should be used for the connection."
+msgstr "Қосылым үшін пайдаланылуы тиіс әдепкі схема."
+
+msgid ""
+"The description can be displayed as widget headers in the dashboard view. "
+"Supports markdown."
+msgstr ""
+"Сипаттама дашборд көрінісінде виджет тақырыптары ретінде көрсетілуі мүмкін. "
+"Markdown қолдайды."
+
+msgid "The display name of your dashboard"
+msgstr "Дашбордың көрсетілетін аты"
+
+msgid "The distance between cells, in pixels"
+msgstr "Ұяшықтар арасындағы қашықтық, пиксельмен"
+
+msgid ""
+"The duration of time in seconds before the cache is invalidated. Set to -1 "
+"to bypass the cache."
+msgstr ""
+"Кэш жарамсыз деп танылғанға дейінгі уақыт ұзақтығы (секундпен). Кэшті "
+"айналып өту үшін -1 мәнін орнатыңыз."
+
+msgid "The encoding format of the lines"
+msgstr "Сызықтардың кодтау пішімі"
+
+msgid ""
+"The engine_params object gets unpacked into the sqlalchemy.create_engine "
+"call."
+msgstr "engine_params нысаны sqlalchemy.create_engine қоңырауына ашылады."
+
+msgid "The exponent to compute all sizes from. \"EXP\" only"
+msgstr "Барлық өлшемдерді есептеуге арналған дәреже көрсеткіші. Тек \"EXP\""
+
+#, python-format
+msgid "The extension %(id)s could not be loaded."
+msgstr "%(id)s кеңейтімі жүктелмеді."
+
+msgid ""
+"The extent of the map on application start. FIT DATA automatically sets the "
+"extent so that all data points are included in the viewport. CUSTOM allows "
+"users to define the extent manually."
+msgstr ""
+"Қолданба іске қосылғанда картаның ауқымы. FIT DATA барлық деректер нүктелері"
+" көру аймағына кіретіндей етіп ауқымды автоматты түрде орнатады. CUSTOM "
+"пайдаланушыларға ауқымды қолмен анықтауға мүмкіндік береді."
+
+#, python-format
+msgid ""
+"The following entries in `series_columns` are missing in `columns`: "
+"%(columns)s. "
+msgstr ""
+"`series_columns` ішіндегі келесі жазбалар `columns` ішінде жоқ: %(columns)s."
+" "
+
+#, python-format
+msgid ""
+"The following filters have the 'Select first filter value by default'\n"
+"                    option checked and could not be loaded, which is preventing the dashboard\n"
+"                    from rendering: %s"
+msgstr ""
+"Келесі сүзгілерде 'Әдепкі бойынша бірінші сүзгі мәнін таңдау' опциясы "
+"белгіленген және жүктелмеді, бұл дашбордтың көрсетілуіне кедергі келтіруде: "
+"%s"
+
+msgid "The function to use when aggregating points into groups"
+msgstr "Нүктелерді топтарға біріктіру кезінде қолданылатын функция"
+
+msgid "The group has been created successfully."
+msgstr "Топ сәтті құрылды."
+
+msgid "The group has been updated successfully."
+msgstr "Топ сәтті жаңартылды."
+
+msgid "The height of the current zoom level to compute all heights from"
+msgstr ""
+"Барлық биіктіктерді есептеу үшін ағымдағы масштабтау деңгейінің биіктігі"
+
+msgid ""
+"The histogram chart displays the distribution of a dataset by\n"
+"          representing the frequency or count of values within different ranges or bins.\n"
+"          It helps visualize patterns, clusters, and outliers in the data and provides\n"
+"          insights into its shape, central tendency, and spread."
+msgstr ""
+"Гистограмма диаграммасы әртүрлі диапазондардағы немесе себеттердегі "
+"мәндердің жиілігін немесе санын көрсету арқылы деректер жиынының таралуын "
+"көрсетеді. Ол деректердегі үлгілерді, кластерлерді және ауытқуларды "
+"визуализациялауға көмектеседі және оның пішіні, орталық тенденциясы және "
+"таралуы туралы түсінік береді."
+
+#, python-format
+msgid "The host \"%(hostname)s\" might be down and can't be reached."
+msgstr ""
+"\"%(hostname)s\" хосты істен шыққан болуы мүмкін және оған қол жеткізу "
+"мүмкін емес."
+
+#, python-format
+msgid ""
+"The host \"%(hostname)s\" might be down, and can't be reached on port "
+"%(port)s."
+msgstr ""
+"\"%(hostname)s\" хосты істен шыққан болуы мүмкін және %(port)s портында оған"
+" қол жеткізу мүмкін емес."
+
+msgid "The host might be down, and can't be reached on the provided port."
+msgstr ""
+"Хост істен шыққан болуы мүмкін және берілген портта оған қол жеткізу мүмкін "
+"емес."

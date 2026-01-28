@@ -1,0 +1,505 @@
+#
+msgid ""
+msgstr ""
+
+#, python-format
+msgid "Could not connect to database: \"%(database)s\""
+msgstr "Дерекқорға қосылу мүмкін болмады: \"%(database)s\""
+
+msgid "Could not determine datasource type"
+msgstr "Дереккөз түрін анықтау мүмкін болмады"
+
+msgid "Could not fetch all saved charts"
+msgstr "Барлық сақталған диаграммаларды алу мүмкін болмады"
+
+msgid "Could not find viz object"
+msgstr "Визуализация объектісі табылмады"
+
+msgid "Could not load database driver"
+msgstr "Дерекқор драйверін жүктеу мүмкін болмады"
+
+#, python-brace-format
+msgid "Could not load database driver: {}"
+msgstr "Дерекқор драйверін жүктеу мүмкін болмады: {}"
+
+#, python-format
+msgid "Could not resolve hostname: \"%(host)s\"."
+msgstr "\"%(host)s\" хост атауын анықтау мүмкін болмады."
+
+msgid "Could not validate the user in the current session."
+msgstr "Ағымдағы сеанста пайдаланушыны тексеру мүмкін болмады."
+
+msgid "Count"
+msgstr "Саны"
+
+msgid "Count Unique Values"
+msgstr "Бірегей мәндер саны"
+
+msgid "Count as Fraction of Columns"
+msgstr "Бағандардың үлесі ретіндегі сан"
+
+msgid "Count as Fraction of Rows"
+msgstr "Жолдардың үлесі ретіндегі сан"
+
+msgid "Count as Fraction of Total"
+msgstr "Жалпы санның үлесі ретіндегі сан"
+
+msgid "Country"
+msgstr "Ел"
+
+msgid "Country Color Scheme"
+msgstr "Елдің түс схемасы"
+
+msgid "Country Column"
+msgstr "Ел бағаны"
+
+msgid "Country Field Type"
+msgstr "Ел өрісінің түрі"
+
+msgid "Country Map"
+msgstr "Ел картасы"
+
+msgid "Create"
+msgstr "Жасау"
+
+msgid "Create Tag"
+msgstr "Тег жасау"
+
+msgid "Create a dataset"
+msgstr "Деректер жиынын жасау"
+
+msgid ""
+"Create a dataset to begin visualizing your data as a chart or go to\n"
+"          SQL Lab to query your data."
+msgstr ""
+"Деректеріңізді диаграмма ретінде визуализациялауды бастау үшін деректер жиынын жасаңыз немесе\n"
+"          деректеріңізді сұрау үшін SQL Lab-қа өтіңіз."
+
+msgid "Create a new Tag"
+msgstr "Жаңа тег жасау"
+
+msgid "Create a new chart"
+msgstr "Жаңа диаграмма жасау"
+
+msgid "Create and explore dataset"
+msgstr "Деректер жиынын жасау және зерттеу"
+
+msgid "Create chart"
+msgstr "Диаграмма жасау"
+
+msgid "Create dataframe index"
+msgstr "Деректер жиынының индексін жасау"
+
+msgid "Create dataset"
+msgstr "Деректер жиынын жасау"
+
+msgid "Create matrix columns by placing charts side-by-side"
+msgstr "Диаграммаларды қатар орналастыру арқылы матрица бағандарын жасаңыз"
+
+msgid "Create matrix rows by stacking charts vertically"
+msgstr "Диаграммаларды тігінен орналастыру арқылы матрица жолдарын жасаңыз"
+
+msgid "Create new chart"
+msgstr "Жаңа диаграмма жасау"
+
+msgid "Create or select schema..."
+msgstr "Схеманы жасаңыз немесе таңдаңыз..."
+
+msgid "Created"
+msgstr "Жасалды"
+
+msgid "Created by"
+msgstr "Жасаған"
+
+msgid "Created by me"
+msgstr "Мен жасағанмын"
+
+msgid "Created on"
+msgstr "Жасалған күні"
+
+msgid "Creating SSH Tunnel failed for an unknown reason"
+msgstr "SSH туннелін құру белгісіз себеппен сәтсіз аяқталды"
+
+msgid "Creating a data source and creating a new tab"
+msgstr "Дереккөзді жасау және жаңа қойынды жасау"
+
+msgid "Creator"
+msgstr "Жасаушы"
+
+msgid "Crimson"
+msgstr "Таңқурай түсті"
+
+msgid ""
+"Cross-filter will be applied to all of the charts that use this dataset."
+msgstr ""
+"Кросс-сүзгі осы деректер жиынын пайдаланатын барлық диаграммаларға "
+"қолданылады."
+
+msgid "Cross-filtering is not enabled for this dashboard."
+msgstr "Бұл дашборд үшін кросс-сүзгілеу қосылмаған."
+
+msgid "Cross-filtering is not enabled in this dashboard"
+msgstr "Бұл дашбордта кросс-сүзгілеу қосылмаған"
+
+msgid "Cross-filtering scoping"
+msgstr "Кросс-сүзгілеу ауқымы"
+
+msgid "Cross-filters"
+msgstr "Кросс-сүзгілер"
+
+msgid "Cumulative"
+msgstr "Жинақталған"
+
+msgid "Currency"
+msgstr "Валюта"
+
+msgid "Currency format"
+msgstr "Валюта пішімі"
+
+msgid "Currency prefix or suffix"
+msgstr "Валюта префиксі немесе суффиксі"
+
+msgid "Currency symbol"
+msgstr "Валюта таңбасы"
+
+msgid "Current"
+msgstr "Ағымдағы"
+
+msgid "Current day"
+msgstr "Ағымдағы күн"
+
+msgid "Current month"
+msgstr "Ағымдағы ай"
+
+msgid "Current quarter"
+msgstr "Ағымдағы тоқсан"
+
+msgid "Current week"
+msgstr "Ағымдағы апта"
+
+msgid "Current year"
+msgstr "Ағымдағы жыл"
+
+#, python-format
+msgid "Currently rendered: %s"
+msgstr "Қазір көрсетілуде: %s"
+
+msgid "Custom"
+msgstr "Арнайы"
+
+msgid "Custom Plugin"
+msgstr "Арнайы плагин"
+
+msgid "Custom Plugins"
+msgstr "Арнайы плагиндер"
+
+msgid "Custom SQL"
+msgstr "Арнайы SQL"
+
+msgid "Custom SQL ad-hoc metrics are not enabled for this dataset"
+msgstr "Бұл деректер жиыны үшін арнайы SQL ad-hoc өлшемдері қосылмаған"
+
+msgid "Custom SQL fields cannot contain sub-queries."
+msgstr "Арнайы SQL өрістері ішкі сұрауларды қамти алмайды."
+
+msgid "Custom color palettes"
+msgstr "Арнайы түс палитралары"
+
+msgid "Custom column name (leave blank for default)"
+msgstr "Арнайы баған атауы (әдепкі үшін бос қалдырыңыз)"
+
+msgid "Custom conditional formatting"
+msgstr "Арнайы шартты пішімдеу"
+
+msgid "Custom date"
+msgstr "Арнайы күн"
+
+msgid "Custom fields not available in aggregated heatmap cells"
+msgstr "Агрегатталған жылу картасы ұяшықтарында арнайы өрістер қолжетімсіз"
+
+msgid "Custom time filter plugin"
+msgstr "Арнайы уақыт сүзгісінің плагині"
+
+msgid "Custom width of the screenshot in pixels"
+msgstr "Скриншоттың пиксельдегі арнайы ені"
+
+#, fuzzy
+msgid "Customization settings"
+msgstr "Баптау параметрлері"
+
+msgid "Customize"
+msgstr "Баптау"
+
+msgid "Customize Metrics"
+msgstr "Өлшемдерді баптау"
+
+msgid ""
+"Customize cell titles using Handlebars template syntax. Available variables:"
+" {{rowLabel}}, {{colLabel}}"
+msgstr ""
+"Handlebars үлгі синтаксисін пайдаланып ұяшық тақырыптарын баптаңыз. "
+"Қолжетімді айнымалылар: {{rowLabel}}, {{colLabel}}"
+
+msgid ""
+"Customize chart metrics or columns with currency symbols as prefixes or "
+"suffixes. Choose a symbol from dropdown or type your own."
+msgstr ""
+"Диаграмма өлшемдерін немесе бағандарын валюта таңбаларымен префикс немесе "
+"суффикс ретінде баптаңыз. Ашылмалы тізімнен таңбаны таңдаңыз немесе "
+"өзіңіздікін енгізіңіз."
+
+msgid "Customize columns"
+msgstr "Бағандарды баптау"
+
+msgid "Customize data source, filters, and layout."
+msgstr "Дереккөзді, сүзгілерді және орналасуды баптаңыз."
+
+msgid ""
+"Customize the label displayed for decreasing values in the chart tooltips "
+"and legend."
+msgstr ""
+"Диаграмма кеңестерінде және шартты белгілерде кему мәндері үшін көрсетілетін"
+" белгіні баптаңыз."
+
+msgid ""
+"Customize the label displayed for increasing values in the chart tooltips "
+"and legend."
+msgstr ""
+"Диаграмма кеңестерінде және шартты белгілерде өсу мәндері үшін көрсетілетін "
+"белгіні баптаңыз."
+
+msgid ""
+"Customize the label displayed for total values in the chart tooltips, "
+"legend, and chart axis."
+msgstr ""
+"Диаграмма кеңестерінде, шартты белгілерде және диаграмма осінде жалпы мәндер"
+" үшін көрсетілетін белгіні баптаңыз."
+
+msgid "Customize tooltips template"
+msgstr "Кеңестер үлгісін баптау"
+
+msgid "Cyclic dependency detected"
+msgstr "Циклдік тәуелділік анықталды"
+
+msgid "D3 format"
+msgstr "D3 пішімі"
+
+msgid "D3 format syntax: https://github.com/d3/d3-format"
+msgstr "D3 пішімі синтаксисі: https://github.com/d3/d3-format"
+
+msgid ""
+"D3 number format for numbers between -1.0 and 1.0, useful when you want to "
+"have different significant digits for small and large numbers"
+msgstr ""
+"-1.0 және 1.0 арасындағы сандарға арналған D3 сандық пішімі, кіші және үлкен"
+" сандар үшін әртүрлі маңызды цифрлар болғыңыз келгенде пайдалы"
+
+msgid "D3 time format for datetime columns"
+msgstr "Күн-уақыт бағандары үшін D3 уақыт пішімі"
+
+msgid "D3 time format syntax: https://github.com/d3/d3-time-format"
+msgstr "D3 уақыт пішімі синтаксисі: https://github.com/d3/d3-time-format"
+
+msgid "DATETIME"
+msgstr "КҮН-УАҚЫТ"
+
+#, python-format
+msgid "DB column %(col_name)s has unknown type: %(value_type)s"
+msgstr "%(col_name)s дерекқор бағанының түрі белгісіз: %(value_type)s"
+
+msgid "DD/MM format dates, international and European format"
+msgstr "DD/MM күн пішімі, халықаралық және еуропалық пішім"
+
+msgid "DEC"
+msgstr "ЖЕЛ"
+
+# Не переводить
+msgid "DELETE"
+msgstr ""
+
+msgid "DML"
+msgstr "DML"
+
+msgid "Daily seasonality"
+msgstr "Күнделікті маусымдылық"
+
+msgid "Dark"
+msgstr "Күңгірт"
+
+msgid "Dark Cyan"
+msgstr "Күңгірт көгілдір"
+
+msgid "Dark mode"
+msgstr "Күңгірт режим"
+
+msgid "Dashboard"
+msgstr "Дашборд"
+
+msgid "Dashboard Filter"
+msgstr "Дашборд сүзгісі"
+
+msgid "Dashboard Id"
+msgstr "Дашборд ID"
+
+#, python-format
+msgid "Dashboard [%s] just got created and chart [%s] was added to it"
+msgstr "Дашборд [%s] жаңа ғана жасалды және оған диаграмма [%s] қосылды"
+
+msgid "Dashboard cannot be copied due to invalid parameters."
+msgstr "Жарамсыз параметрлерге байланысты дашбордты көшіру мүмкін емес."
+
+msgid "Dashboard cannot be favorited."
+msgstr "Дашбордты таңдаулыларға қосу мүмкін емес."
+
+msgid "Dashboard cannot be unfavorited."
+msgstr "Дашбордты таңдаулылардан алу мүмкін емес."
+
+msgid "Dashboard color configuration could not be updated."
+msgstr "Дашборд түс конфигурациясын жаңарту мүмкін болмады."
+
+msgid "Dashboard could not be deleted."
+msgstr "Дашбордты жою мүмкін болмады."
+
+msgid "Dashboard could not be updated."
+msgstr "Дашбордты жаңарту мүмкін болмады."
+
+msgid "Dashboard does not exist"
+msgstr "Дашборд жоқ"
+
+msgid "Dashboard imported"
+msgstr "Дашборд импортталды"
+
+msgid "Dashboard name and URL configuration"
+msgstr "Дашборд атауы және URL конфигурациясы"
+
+msgid "Dashboard name is required"
+msgstr "Дашборд атауы қажет"
+
+msgid "Dashboard native filters could not be patched."
+msgstr "Дашбордтың жергілікті сүзгілерін жаңарту мүмкін болмады."
+
+msgid "Dashboard parameters are invalid."
+msgstr "Дашборд параметрлері жарамсыз."
+
+msgid "Dashboard properties"
+msgstr "Дашборд қасиеттері"
+
+msgid "Dashboard properties updated"
+msgstr "Дашборд қасиеттері жаңартылды"
+
+msgid "Dashboard scheme"
+msgstr "Дашборд схемасы"
+
+msgid ""
+"Dashboard time range filters apply to temporal columns defined in\n"
+"          the filter section of each chart. Add temporal columns to the chart\n"
+"          filters to have this dashboard filter impact those charts."
+msgstr ""
+"Дашборд уақыт ауқымы сүзгілері әр диаграмманың сүзгі бөлімінде анықталған "
+"уақытша бағандарға қолданылады. Бұл дашборд сүзгісінің сол диаграммаларға "
+"әсер етуі үшін диаграмма сүзгілеріне уақытша бағандарды қосыңыз."
+
+msgid "Dashboard title"
+msgstr "Дашборд тақырыбы"
+
+msgid "Dashboard usage"
+msgstr "Дашбордты пайдалану"
+
+msgid "Dashboards"
+msgstr "Дашбордтар"
+
+msgid "Dashboards could not be created."
+msgstr "Дашбордтар жасалмады."
+
+msgid "Dashboards do not exist"
+msgstr "Дашбордтар жоқ"
+
+msgid "Dashed"
+msgstr "Үзік сызықты"
+
+msgid "Data"
+msgstr "Деректер"
+
+msgid "Data Table"
+msgstr "Деректер кестесі"
+
+msgid "Data URI is not allowed."
+msgstr "Деректер URI рұқсат етілмейді."
+
+msgid "Data Zoom"
+msgstr "Деректерді масштабтау"
+
+msgid ""
+"Data could not be deserialized from the results backend. The storage format "
+"might have changed, rendering the old data stake. You need to re-run the "
+"original query."
+msgstr ""
+"Нәтижелер бэкендінен деректерді сериядан шығару мүмкін болмады. Сақтау "
+"пішімі өзгерген болуы мүмкін, бұл ескі деректерді жарамсыз етеді. Бастапқы "
+"сұрауды қайта іске қосу керек."
+
+msgid ""
+"Data could not be retrieved from the results backend. You need to re-run the"
+" original query."
+msgstr ""
+"Нәтижелер бэкендінен деректерді алу мүмкін болмады. Бастапқы сұрауды қайта "
+"іске қосу керек."
+
+#, python-format
+msgid "Data for %s"
+msgstr "%s деректері"
+
+msgid "Data imported"
+msgstr "Деректер импортталды"
+
+msgid "Data preview"
+msgstr "Деректерді алдын ала қарау"
+
+msgid "Data refreshed"
+msgstr "Деректер жаңартылды"
+
+msgid "Data type"
+msgstr "Деректер түрі"
+
+msgid "DataFrame include at least one series"
+msgstr "DataFrame кем дегенде бір қатарды қамтуы керек"
+
+msgid "DataFrame must include temporal column"
+msgstr "DataFrame уақытша бағанды қамтуы керек"
+
+msgid "Database"
+msgstr "Дерекқор"
+
+msgid "Database Connections"
+msgstr "Дерекқор қосылымдары"
+
+msgid "Database Creation Error"
+msgstr "Дерекқор құру қатесі"
+
+msgid "Database connected"
+msgstr "Дерекқор қосылды"
+
+msgid "Database could not be created."
+msgstr "Дерекқор жасалмады."
+
+msgid "Database could not be deleted."
+msgstr "Дерекқор жойылмады."
+
+msgid "Database could not be updated."
+msgstr "Дерекқор жаңартылмады."
+
+msgid "Database does not allow data manipulation."
+msgstr "Дерекқор деректерді манипуляциялауға рұқсат бермейді."
+
+msgid "Database does not exist"
+msgstr "Дерекқор жоқ"
+
+msgid "Database does not support subqueries"
+msgstr "Дерекқор ішкі сұрауларды қолдамайды"
+
+msgid ""
+"Database driver for importing maybe not installed. Visit the Superset "
+"documentation page for installation instructions: "
+msgstr ""
+"Импорттауға арналған дерекқор драйвері орнатылмаған болуы мүмкін. Орнату "
+"нұсқауларын алу үшін Superset құжаттама бетіне кіріңіз: "

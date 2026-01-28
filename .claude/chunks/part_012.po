@@ -1,0 +1,511 @@
+#
+msgid ""
+msgstr ""
+
+msgid "Event flow"
+msgstr "Оқиғалар ағыны"
+
+msgid "Event time column"
+msgstr "Оқиға уақыты бағаны"
+
+msgid "Every"
+msgstr "Әрбір"
+
+msgid "Evolution"
+msgstr "Эволюция"
+
+msgid "Exact"
+msgstr "Дәл"
+
+msgid "Example"
+msgstr "Мысал"
+
+msgid "Examples"
+msgstr "Мысалдар"
+
+msgid "Excel Export"
+msgstr "Excel-ге экспорттау"
+
+msgid "Excel XML Export"
+msgstr "Excel XML-ге экспорттау"
+
+msgid "Excel file format cannot be determined"
+msgstr "Excel файл пішімін анықтау мүмкін емес"
+
+msgid "Excel upload"
+msgstr "Excel жүктеп салу"
+
+msgid "Exclude selected values"
+msgstr "Таңдалған мәндерді алып тастау"
+
+msgid "Excluded roles"
+msgstr "Алынған рөлдер"
+
+msgid "Executed SQL"
+msgstr "Орындалған SQL"
+
+msgid "Executed query"
+msgstr "Орындалған сұрау"
+
+msgid "Execution ID"
+msgstr "Орындау ID"
+
+msgid "Execution log"
+msgstr "Орындау журналы"
+
+msgid "Existing dataset"
+msgstr "Бар деректер жиыны"
+
+msgid "Exit fullscreen"
+msgstr "Толық экраннан шығу"
+
+msgid "Expand"
+msgstr "Кеңейту"
+
+msgid "Expand All"
+msgstr "Барлығын кеңейту"
+
+msgid "Expand all"
+msgstr "Барлығын кеңейту"
+
+msgid "Expand data panel"
+msgstr "Деректер тақтасын кеңейту"
+
+msgid "Expand row"
+msgstr "Жолды кеңейту"
+
+msgid "Expand tool bar"
+msgstr "Құралдар тақтасын кеңейту"
+
+msgid ""
+"Expects a formula with depending time parameter 'x'\n"
+"        in milliseconds since epoch. mathjs is used to evaluate the formulas.\n"
+"        Example: '2x+5'"
+msgstr ""
+"'x' уақыт параметріне тәуелді формула күтіледі\n"
+"        (дәуірден бергі миллисекундтармен). Формулаларды бағалау үшін mathjs қолданылады.\n"
+"        Мысалы: '2x+5'"
+
+msgid "Experimental"
+msgstr "Эксперименталды"
+
+msgid "Explore"
+msgstr "Зерттеу"
+
+#, python-format
+msgid "Explore - %(table)s"
+msgstr "Зерттеу - %(table)s"
+
+msgid "Explore the result set in the data exploration view"
+msgstr "Деректерді зерттеу көрінісінде нәтижелер жиынын зерттеу"
+
+msgid "Export"
+msgstr "Экспорттау"
+
+msgid "Export dashboards?"
+msgstr "Дашбордтарды экспорттау керек пе?"
+
+msgid "Export query"
+msgstr "Сұрауды экспорттау"
+
+msgid "Export theme"
+msgstr "Тақырыпты экспорттау"
+
+msgid "Export to .CSV"
+msgstr ".CSV файлына экспорттау"
+
+msgid "Export to .JSON"
+msgstr ".JSON файлына экспорттау"
+
+msgid "Export to Excel"
+msgstr "Excel-ге экспорттау"
+
+msgid "Export to PDF"
+msgstr "PDF-ке экспорттау"
+
+msgid "Export to Pivoted .CSV"
+msgstr "Жиынтық .CSV файлына экспорттау"
+
+msgid "Export to Pivoted Excel"
+msgstr "Жиынтық Excel-ге экспорттау"
+
+msgid "Export to full .CSV"
+msgstr "Толық .CSV файлына экспорттау"
+
+msgid "Export to full Excel"
+msgstr "Толық Excel-ге экспорттау"
+
+msgid "Export to original .CSV"
+msgstr "Түпнұсқа .CSV файлына экспорттау"
+
+msgid "Export to pivoted .CSV"
+msgstr "Жиынтық .CSV файлына экспорттау"
+
+msgid "Expose database in SQL Lab"
+msgstr "Дерекқорды SQL Lab-та көрсету"
+
+msgid "Expose in SQL Lab"
+msgstr "SQL Lab-та көрсету"
+
+msgid "Expression cannot be empty"
+msgstr "Өрнек бос болмауы керек"
+
+msgid "Extensions"
+msgstr "Кеңейтімдер"
+
+msgid "Extent"
+msgstr "Көлем"
+
+msgid "Extra"
+msgstr "Қосымша"
+
+msgid "Extra Controls"
+msgstr "Қосымша басқару элементтері"
+
+msgid "Extra Parameters"
+msgstr "Қосымша параметрлер"
+
+msgid "Extra data for JS"
+msgstr "JS үшін қосымша деректер"
+
+#, python-brace-format
+msgid ""
+"Extra data to specify table metadata. Currently supports metadata of the "
+"format: `{ \"certification\": { \"certified_by\": \"Data Platform Team\", "
+"\"details\": \"This table is the source of truth.\" }, \"warning_markdown\":"
+" \"This is a warning.\" }`."
+msgstr ""
+"Кесте метадеректерін көрсету үшін қосымша деректер. Қазіргі уақытта мына "
+"форматтағы метадеректерге қолдау көрсетіледі: `{ \"certification\": { "
+"\"certified_by\": \"Data Platform Team\", \"details\": \"This table is the "
+"source of truth.\" }, \"warning_markdown\": \"This is a warning.\" }`."
+
+msgid "Extra parameters for use in jinja templated queries"
+msgstr "Jinja үлгісіндегі сұрауларда пайдалануға арналған қосымша параметрлер"
+
+msgid ""
+"Extra parameters that any plugins can choose to set for use in Jinja "
+"templated queries"
+msgstr ""
+"Кез келген плагиндер Jinja үлгісіндегі сұрауларда пайдалану үшін орнатуды "
+"таңдай алатын қосымша параметрлер"
+
+msgid "Extra url parameters for use in Jinja templated queries"
+msgstr ""
+"Jinja үлгісіндегі сұрауларда пайдалануға арналған қосымша URL параметрлері"
+
+msgid "Extruded"
+msgstr "Экструдталған"
+
+msgid "FEB"
+msgstr "АҚП"
+
+msgid "FIT DATA"
+msgstr "ДЕРЕКТЕРДІ СӘЙКЕСТЕНДІРУ"
+
+msgid "FRI"
+msgstr "ЖМ"
+
+msgid "Factor"
+msgstr "Коэффициент"
+
+msgid "Factor to multiply the metric by"
+msgstr "Өлшемді көбейту коэффициенті"
+
+msgid "Fail login count"
+msgstr "Сәтсіз кіру саны"
+
+msgid "Failed"
+msgstr "Сәтсіз"
+
+msgid "Failed at retrieving results"
+msgstr "Нәтижелерді алу сәтсіз аяқталды"
+
+msgid "Failed to apply theme: Invalid JSON"
+msgstr "Тақырыпты қолдану сәтсіз аяқталды: Жарамсыз JSON"
+
+msgid "Failed to create report"
+msgstr "Есепті жасау сәтсіз аяқталды"
+
+#, python-format
+msgid "Failed to execute %(query)s"
+msgstr "%(query)s орындау сәтсіз аяқталды"
+
+msgid "Failed to generate chart edit URL"
+msgstr "Диаграмманы өңдеу URL мекенжайын жасау сәтсіз аяқталды"
+
+msgid "Failed to load chart data"
+msgstr "Диаграмма деректерін жүктеу сәтсіз аяқталды"
+
+msgid "Failed to load chart data."
+msgstr "Диаграмма деректерін жүктеу сәтсіз аяқталды."
+
+msgid "Failed to load top values"
+msgstr "Ең жақсы мәндерді жүктеу сәтсіз аяқталды"
+
+#, python-format
+msgid "Failed to remove system dark theme: %s"
+msgstr "Жүйелік қараңғы тақырыпты жою сәтсіз аяқталды: %s"
+
+#, python-format
+msgid "Failed to remove system default theme: %s"
+msgstr "Жүйелік әдепкі тақырыпты жою сәтсіз аяқталды: %s"
+
+msgid "Failed to retrieve advanced type"
+msgstr "Кеңейтілген түрді алу сәтсіз аяқталды"
+
+msgid "Failed to save chart customization"
+msgstr "Диаграмма баптауларын сақтау сәтсіз аяқталды"
+
+msgid "Failed to save cross-filter scoping"
+msgstr "Кросс-сүзгі ауқымын сақтау сәтсіз аяқталды"
+
+msgid "Failed to save cross-filters setting"
+msgstr "Кросс-сүзгілер параметрін сақтау сәтсіз аяқталды"
+
+msgid "Failed to set local theme: Invalid JSON configuration"
+msgstr ""
+"Жергілікті тақырыпты орнату сәтсіз аяқталды: Жарамсыз JSON конфигурациясы"
+
+#, python-format
+msgid "Failed to set system dark theme: %s"
+msgstr "Жүйелік қараңғы тақырыпты орнату сәтсіз аяқталды: %s"
+
+#, python-format
+msgid "Failed to set system default theme: %s"
+msgstr "Жүйелік әдепкі тақырыпты орнату сәтсіз аяқталды: %s"
+
+msgid "Failed to start remote query on a worker."
+msgstr "Жұмысшыда қашықтағы сұрауды бастау сәтсіз аяқталды."
+
+msgid "Failed to stop query."
+msgstr "Сұрауды тоқтату сәтсіз аяқталды."
+
+msgid "Failed to tag items"
+msgstr "Элементтерді белгілеу сәтсіз аяқталды"
+
+msgid "Failed to update report"
+msgstr "Есепті жаңарту сәтсіз аяқталды"
+
+msgid "Failed to validate expression. Please try again."
+msgstr "Өрнекті тексеру сәтсіз аяқталды. Қайталап көріңіз."
+
+#, python-format
+msgid "Failed to verify select options: %s"
+msgstr "Таңдау опцияларын тексеру сәтсіз аяқталды: %s"
+
+msgid "False"
+msgstr "Жалған"
+
+msgid "Favorite"
+msgstr "Таңдаулы"
+
+msgid "Featured"
+msgstr "Таңдаулы"
+
+msgid "Featured color palettes"
+msgstr "Таңдаулы түстер палитрасы"
+
+msgid "February"
+msgstr "Ақпан"
+
+msgid "Fetch data preview"
+msgstr "Деректерді алдын ала қарауды алу"
+
+#, python-format
+msgid "Fetched %s"
+msgstr "%s алынды"
+
+msgid "Fetching"
+msgstr "Алынуда"
+
+#, python-format
+msgid "Field cannot be decoded by JSON. %(json_error)s"
+msgstr "Өрісті JSON арқылы декодтау мүмкін емес. %(json_error)s"
+
+#, python-format
+msgid "Field cannot be decoded by JSON. %(msg)s"
+msgstr "Өрісті JSON арқылы декодтау мүмкін емес. %(msg)s"
+
+msgid "Field is required"
+msgstr "Өріс қажет"
+
+msgid "File extension is not allowed."
+msgstr "Файл кеңейтіміне рұқсат етілмейді."
+
+msgid "File settings"
+msgstr "Файл параметрлері"
+
+msgid "File upload"
+msgstr "Файлды жүктеп салу"
+
+msgid "Fill Color"
+msgstr "Толтыру түсі"
+
+msgid "Fill all required fields to enable \"Default Value\""
+msgstr "\"Әдепкі мәнді\" қосу үшін барлық қажетті өрістерді толтырыңыз"
+
+msgid "Fill method"
+msgstr "Толтыру әдісі"
+
+msgid "Fill out the registration form"
+msgstr "Тіркеу формасын толтырыңыз"
+
+msgid "Filled"
+msgstr "Толтырылған"
+
+msgid "Filter"
+msgstr "Сүзгі"
+
+msgid "Filter Configuration"
+msgstr "Сүзгі конфигурациясы"
+
+msgid "Filter Settings"
+msgstr "Сүзгі параметрлері"
+
+msgid "Filter Type"
+msgstr "Сүзгі түрі"
+
+msgid "Filter charts"
+msgstr "Диаграммаларды сүзу"
+
+msgid "Filter has default value"
+msgstr "Сүзгінің әдепкі мәні бар"
+
+msgid "Filter menu"
+msgstr "Сүзгі мәзірі"
+
+msgid "Filter name"
+msgstr "Сүзгі атауы"
+
+msgid ""
+"Filter only displays values relevant to selections made in other filters."
+msgstr ""
+"Сүзгі тек басқа сүзгілерде жасалған таңдауларға қатысты мәндерді көрсетеді."
+
+msgid "Filter results"
+msgstr "Нәтижелерді сүзу"
+
+msgid "Filter type"
+msgstr "Сүзгі түрі"
+
+msgid "Filter value (case sensitive)"
+msgstr "Сүзгі мәні (регистрге сезімтал)"
+
+msgid "Filter value is required"
+msgstr "Сүзгі мәні қажет"
+
+msgid "Filter value list cannot be empty"
+msgstr "Сүзгі мәндерінің тізімі бос болмауы керек"
+
+msgid "Filter your charts"
+msgstr "Диаграммаларды сүзу"
+
+msgid "Filters"
+msgstr "Сүзгілер"
+
+msgid "Filters by columns"
+msgstr "Бағандар бойынша сүзгілер"
+
+msgid "Filters by metrics"
+msgstr "Өлшемдер бойынша сүзгілер"
+
+msgid "Filters for comparison must have a value"
+msgstr "Салыстыру сүзгілерінде мән болуы керек"
+
+msgid "Filters for values equal to this exact value."
+msgstr "Осы нақты мәнге тең мәндерді сүзеді."
+
+msgid "Filters for values greater than or equal."
+msgstr "Үлкен немесе тең мәндерді сүзеді."
+
+msgid "Filters for values less than or equal."
+msgstr "Кіші немесе тең мәндерді сүзеді."
+
+#, python-format
+msgid "Filters out of scope (%d)"
+msgstr "Ауқымнан тыс сүзгілер (%d)"
+
+msgid ""
+"Filters with the same group key will be ORed together within the group, "
+"while different filter groups will be ANDed together. Undefined group keys "
+"are treated as unique groups, i.e. are not grouped together. For example, if"
+" a table has three filters, of which two are for departments Finance and "
+"Marketing (group key = 'department'), and one refers to the region Europe "
+"(group key = 'region'), the filter clause would apply the filter (department"
+" = 'Finance' OR department = 'Marketing') AND (region = 'Europe')."
+msgstr ""
+"Бірдей топ кілті бар сүзгілер топ ішінде НЕМЕСЕ арқылы біріктіріледі, ал "
+"әртүрлі сүзгі топтары ЖӘНЕ арқылы біріктіріледі. Анықталмаған топ кілттері "
+"бірегей топтар ретінде қарастырылады, яғни бірге топтастырылмайды. Мысалы, "
+"егер кестеде үш сүзгі болса, оның екеуі Қаржы және Маркетинг бөлімдеріне "
+"арналған (топ кілті = 'department'), ал біреуі Еуропа аймағына қатысты болса"
+" (топ кілті = 'region'), сүзгі шарты сүзгіні қолданады (department = "
+"'Finance' OR department = 'Marketing') AND (region = 'Europe')."
+
+msgid "Find"
+msgstr "Табу"
+
+msgid "Finish"
+msgstr "Аяқтау"
+
+msgid "First"
+msgstr "Бірінші"
+
+msgid "First Name"
+msgstr "Аты"
+
+msgid "First name"
+msgstr "Аты"
+
+msgid "First name is required"
+msgstr "Аты қажет"
+
+msgid "Fit columns dynamically"
+msgstr "Бағандарды динамикалық түрде сәйкестендіру"
+
+msgid ""
+"Fix the trend line to the full time range specified in case filtered results"
+" do not include the start or end dates"
+msgstr ""
+"Сүзілген нәтижелер басталу немесе аяқталу күндерін қамтымаған жағдайда, "
+"тренд сызығын көрсетілген толық уақыт ауқымына бекітіңіз"
+
+msgid "Fix to selected Time Range"
+msgstr "Таңдалған уақыт ауқымына бекіту"
+
+msgid "Fixed"
+msgstr "Бекітілген"
+
+msgid "Fixed Color"
+msgstr "Бекітілген түс"
+
+msgid "Fixed color"
+msgstr "Бекітілген түс"
+
+msgid "Fixed point radius"
+msgstr "Бекітілген нүкте радиусы"
+
+msgid "Flow"
+msgstr "Ағын"
+
+msgid "Font size"
+msgstr "Қаріп өлшемі"
+
+msgid "Font size for axis labels, detail value and other text elements"
+msgstr ""
+"Ось белгілері, егжей-тегжейлі мән және басқа мәтін элементтері үшін қаріп "
+"өлшемі"
+
+msgid "Font size for the biggest value in the list"
+msgstr "Тізімдегі ең үлкен мән үшін қаріп өлшемі"
+
+msgid "Font size for the smallest value in the list"
+msgstr "Тізімдегі ең кіші мән үшін қаріп өлшемі"
+
+msgid ""
+"For Bigquery, Presto and Postgres, shows a button to compute cost before "
+"running a query."
+msgstr ""
+"Bigquery, Presto және Postgres үшін сұрауды орындамас бұрын құнды есептеу "
+"түймесін көрсетеді."

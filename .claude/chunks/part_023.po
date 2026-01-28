@@ -1,0 +1,501 @@
+#
+msgid ""
+msgstr ""
+
+msgid "Small number format"
+msgstr "Кіші сандар пішімі"
+
+msgid "Smooth Line"
+msgstr "Тегіс сызық"
+
+msgid ""
+"Smooth-line is a variation of the line chart. Without angles and hard edges,"
+" Smooth-line sometimes looks smarter and more professional."
+msgstr ""
+"Тегіс сызық - бұл сызықтық диаграмманың бір нұсқасы. Бұрыштары мен қатты "
+"жиектері жоқ болғандықтан, тегіс сызық кейде кәсібирек көрінеді."
+
+msgid "Solid"
+msgstr "Тұтас"
+
+msgid "Some roles do not exist"
+msgstr "Кейбір рөлдер жоқ"
+
+msgid "Something went wrong while saving the user info"
+msgstr "Пайдаланушы ақпаратын сақтау кезінде қате орын алды"
+
+msgid ""
+"Something went wrong with embedded authentication. Check the dev console for"
+" details."
+msgstr ""
+"Кірістірілген аутентификацияда қате орын алды. Толығырақ ақпарат алу үшін "
+"әзірлеуші консолін тексеріңіз."
+
+msgid "Something went wrong."
+msgstr "Бірдеңе дұрыс болмады."
+
+#, python-format
+msgid "Sorry there was an error fetching database information: %s"
+msgstr "Кешіріңіз, дерекқор ақпаратын алу кезінде қате орын алды: %s"
+
+msgid "Sorry there was an error fetching saved charts: "
+msgstr "Кешіріңіз, сақталған диаграммаларды алу кезінде қате орын алды: "
+
+msgid "Sorry, An error occurred"
+msgstr "Кешіріңіз, қате орын алды"
+
+msgid "Sorry, an error occurred"
+msgstr "Кешіріңіз, қате орын алды"
+
+msgid "Sorry, an unknown error occurred"
+msgstr "Кешіріңіз, белгісіз қате орын алды"
+
+msgid "Sorry, an unknown error occurred."
+msgstr "Кешіріңіз, белгісіз қате орын алды."
+
+msgid "Sorry, something went wrong. Embedding could not be deactivated."
+msgstr "Кешіріңіз, бірдеңе дұрыс болмады. Кірістіруді өшіру мүмкін болмады."
+
+msgid "Sorry, something went wrong. Please try again."
+msgstr "Кешіріңіз, бірдеңе дұрыс болмады. Қайталап көріңіз."
+
+msgid "Sorry, something went wrong. Try again later."
+msgstr "Кешіріңіз, бірдеңе дұрыс болмады. Кейінірек қайталап көріңіз."
+
+#, python-format
+msgid "Sorry, there was an error saving this %s: %s"
+msgstr "Кешіріңіз, осы %s сақтау кезінде қате орын алды: %s"
+
+#, python-format
+msgid "Sorry, there was an error saving this dashboard: %s"
+msgstr "Кешіріңіз, осы дашбордты сақтау кезінде қате орын алды: %s"
+
+msgid "Sorry, your browser does not support copying."
+msgstr "Кешіріңіз, браузеріңіз көшіруді қолдамайды."
+
+msgid "Sorry, your browser does not support copying. Use Ctrl / Cmd + C!"
+msgstr ""
+"Кешіріңіз, браузеріңіз көшіруді қолдамайды. Ctrl / Cmd + C қолданыңыз!"
+
+msgid "Sort"
+msgstr "Сұрыптау"
+
+msgid "Sort Ascending"
+msgstr "Өсу ретімен сұрыптау"
+
+msgid "Sort Descending"
+msgstr "Кему ретімен сұрыптау"
+
+msgid "Sort Metric"
+msgstr "Өлшемді сұрыптау"
+
+msgid "Sort Series Ascending"
+msgstr "Серияларды өсу ретімен сұрыптау"
+
+msgid "Sort Series By"
+msgstr "Серияларды сұрыптау"
+
+msgid "Sort X Axis"
+msgstr "X осін сұрыптау"
+
+msgid "Sort Y Axis"
+msgstr "Y осін сұрыптау"
+
+msgid "Sort ascending"
+msgstr "Өсу ретімен сұрыптау"
+
+msgid "Sort by"
+msgstr "Сұрыптау"
+
+#, python-format
+msgid "Sort by %s"
+msgstr "%s бойынша сұрыптау"
+
+msgid "Sort by data"
+msgstr "Деректер бойынша сұрыптау"
+
+msgid "Sort by metric"
+msgstr "Өлшем бойынша сұрыптау"
+
+msgid "Sort columns alphabetically"
+msgstr "Бағандарды әліпби бойынша сұрыптау"
+
+msgid "Sort columns by"
+msgstr "Бағандарды сұрыптау"
+
+msgid "Sort descending"
+msgstr "Кему ретімен сұрыптау"
+
+msgid "Sort filter values"
+msgstr "Сүзгі мәндерін сұрыптау"
+
+msgid "Sort legend"
+msgstr "Легенданы сұрыптау"
+
+msgid "Sort metric"
+msgstr "Сұрыптау өлшемі"
+
+msgid "Sort order"
+msgstr "Сұрыптау реті"
+
+msgid "Sort query by"
+msgstr "Сұрауды сұрыптау"
+
+msgid "Sort rows by"
+msgstr "Жолдарды сұрыптау"
+
+msgid "Sort series in ascending order"
+msgstr "Серияларды өсу ретімен сұрыптау"
+
+msgid "Sort type"
+msgstr "Сұрыптау түрі"
+
+msgid "Source"
+msgstr "Дереккөз"
+
+msgid "Source Color"
+msgstr "Бастапқы түс"
+
+msgid "Source SQL"
+msgstr "Бастапқы SQL"
+
+msgid "Source category"
+msgstr "Бастапқы санат"
+
+msgid "Sparkline"
+msgstr "Спарклайн"
+
+msgid "Spatial"
+msgstr "Кеңістіктік"
+
+msgid "Specific Date/Time"
+msgstr "Нақты Күн/Уақыт"
+
+msgid "Specify name to CREATE TABLE AS schema in: public"
+msgstr "CREATE TABLE AS схемасы үшін атауды көрсетіңіз: public"
+
+msgid "Specify name to CREATE VIEW AS schema in: public"
+msgstr "CREATE VIEW AS схемасы үшін атауды көрсетіңіз: public"
+
+msgid ""
+"Specify the database version. This is used with Presto for query cost "
+"estimation, and Dremio for syntax changes, among others."
+msgstr ""
+"Дерекқор нұсқасын көрсетіңіз. Бұл Presto-да сұрау құнын бағалау үшін және "
+"Dremio-да синтаксис өзгерістері үшін қолданылады."
+
+msgid "Split number"
+msgstr "Бөлу саны"
+
+msgid "Split stack by"
+msgstr "Стек бойынша бөлу"
+
+msgid "Square kilometers"
+msgstr "Шаршы шақырым"
+
+msgid "Square meters"
+msgstr "Шаршы метр"
+
+msgid "Square miles"
+msgstr "Шаршы миль"
+
+msgid "Stack"
+msgstr "Қабаттау"
+
+msgid "Stack in groups, where each group corresponds to a dimension"
+msgstr "Әрбір топ бір өлшемге сәйкес келетін топтарға жинақтау"
+
+msgid "Stack series"
+msgstr "Серияларды жинақтау"
+
+msgid "Stack series on top of each other"
+msgstr "Серияларды бір-бірінің үстіне жинақтау"
+
+msgid "Stacked"
+msgstr "Қабатталған"
+
+msgid "Stacked Bars"
+msgstr "Қабатталған бағандар"
+
+msgid "Stacked Style"
+msgstr "Қабатталған стиль"
+
+msgid "Standard time series"
+msgstr "Стандартты уақыттық қатар"
+
+msgid "Start"
+msgstr "Бастау"
+
+msgid "Start (Longitude, Latitude): "
+msgstr "Басталуы (Бойлық, Ендік): "
+
+msgid "Start (inclusive)"
+msgstr "Басталуы (қоса алғанда)"
+
+msgid "Start Longitude & Latitude"
+msgstr "Бастапқы Бойлық және Ендік"
+
+msgid "Start Time"
+msgstr "Басталу уақыты"
+
+msgid "Start angle"
+msgstr "Бастапқы бұрыш"
+
+msgid "Start at (UTC)"
+msgstr "Басталу уақыты (UTC)"
+
+msgid "Start date"
+msgstr "Басталу күні"
+
+msgid "Start date included in time range"
+msgstr "Уақыт аралығына қосылған басталу күні"
+
+msgid "Start y-axis at 0"
+msgstr "Y осін 0-ден бастау"
+
+msgid ""
+"Start y-axis at zero. Uncheck to start y-axis at minimum value in the data."
+msgstr ""
+"Y осін нөлден бастау. Y осін деректердегі ең төменгі мәннен бастау үшін "
+"құсбелгіні алып тастаңыз."
+
+msgid "Started"
+msgstr "Басталды"
+
+msgid "Starts With"
+msgstr "Басталады"
+
+msgid "State"
+msgstr "Күй"
+
+msgid "Statistical"
+msgstr "Статистикалық"
+
+msgid "Status"
+msgstr "Күйі"
+
+msgid "Step - end"
+msgstr "Қадам - соңы"
+
+msgid "Step - middle"
+msgstr "Қадам - ортасы"
+
+msgid "Step - start"
+msgstr "Қадам - басы"
+
+msgid "Step type"
+msgstr "Қадам түрі"
+
+msgid "Stepped Line"
+msgstr "Сатылы сызық"
+
+msgid ""
+"Stepped-line graph (also called step chart) is a variation of line chart but"
+" with the line forming a series of steps between data points. A step chart "
+"can be useful when you want to show the changes that occur at irregular "
+"intervals."
+msgstr ""
+"Сатылы сызықтық график (сондай-ақ қадамдық диаграмма деп те аталады) - бұл "
+"сызықтық диаграмманың бір түрі, бірақ сызық деректер нүктелері арасында "
+"бірқатар қадамдарды құрайды. Қадамдық диаграмма тұрақты емес аралықтарда "
+"болатын өзгерістерді көрсеткіңіз келгенде пайдалы болуы мүмкін."
+
+msgid "Stop"
+msgstr "Тоқтату"
+
+msgid "Stop query"
+msgstr "Сұрауды тоқтату"
+
+msgid "Stop running (Ctrl + e)"
+msgstr "Орындауды тоқтату (Ctrl + e)"
+
+msgid "Stop running (Ctrl + x)"
+msgstr "Орындауды тоқтату (Ctrl + x)"
+
+msgid "Stopped an unsafe database connection"
+msgstr "Қауіпті дерекқор қосылымы тоқтатылды"
+
+msgid "Stream"
+msgstr "Ағын"
+
+msgid "Streets"
+msgstr "Көшелер"
+
+msgid "Strength to pull the graph toward center"
+msgstr "Графикті орталыққа тарту күші"
+
+msgid "Stroke Color"
+msgstr "Штрих түсі"
+
+msgid "Stroke Width"
+msgstr "Штрих ені"
+
+msgid "Stroked"
+msgstr "Штрихталған"
+
+msgid "Structural"
+msgstr "Құрылымдық"
+
+msgid "Style"
+msgstr "Стиль"
+
+msgid "Style the ends of the progress bar with a round cap"
+msgstr "Прогресс жолағының ұштарын дөңгелек қақпақпен стильдеу"
+
+msgid "Styling"
+msgstr "Стильдеу"
+
+msgid "Subcategories"
+msgstr "Ішкі санаттар"
+
+msgid "Subdomain"
+msgstr "Ішкі домен"
+
+msgid "Submit"
+msgstr "Жіберу"
+
+msgid "Subtitle"
+msgstr "Ішкі тақырып"
+
+msgid "Subtotal"
+msgstr "Аралық қорытынды"
+
+msgid "Success"
+msgstr "Сәтті"
+
+msgid "Successfully changed dataset!"
+msgstr "Деректер жиыны сәтті өзгертілді!"
+
+msgid "Suffix"
+msgstr "Суффикс"
+
+msgid "Suffix to apply after the percentage display"
+msgstr "Пайыздық көрсеткіштен кейін қолданылатын суффикс"
+
+msgid "Sum"
+msgstr "Қосынды"
+
+msgid "Sum as Fraction of Columns"
+msgstr "Бағандар үлесінің қосындысы"
+
+msgid "Sum as Fraction of Rows"
+msgstr "Жолдар үлесінің қосындысы"
+
+msgid "Sum as Fraction of Total"
+msgstr "Жалпы үлестің қосындысы"
+
+msgid "Sum of values over specified period"
+msgstr "Көрсетілген кезеңдегі мәндер қосындысы"
+
+msgid "Sum values"
+msgstr "Мәндер қосындысы"
+
+msgid "Summary"
+msgstr "Қорытынды"
+
+msgid "Sunburst Chart"
+msgstr "Күн сәулесі диаграммасы"
+
+msgid "Sunday"
+msgstr "Жексенбі"
+
+msgid "Superset Chart"
+msgstr "Superset диаграммасы"
+
+msgid "Superset Embedded SDK documentation."
+msgstr "Superset Embedded SDK құжаттамасы."
+
+msgid "Superset chart"
+msgstr "Superset диаграммасы"
+
+msgid "Superset encountered an error while running a command."
+msgstr "Команданы орындау кезінде Superset қатеге тап болды."
+
+msgid "Superset encountered an unexpected error."
+msgstr "Superset күтпеген қатеге тап болды."
+
+msgid "Supported databases"
+msgstr "Қолдау көрсетілетін дерекқорлар"
+
+msgid "Swap dataset"
+msgstr "Деректер жиынын ауыстыру"
+
+msgid "Swap rows and columns"
+msgstr "Жолдар мен бағандарды ауыстыру"
+
+msgid ""
+"Swiss army knife for visualizing data. Choose between step, line, scatter, "
+"and bar charts. This viz type has many customization options as well."
+msgstr ""
+"Деректерді визуализациялауға арналған әмбебап құрал. Қадамдық, сызықтық, "
+"нүктелік және бағандық диаграммаларды таңдаңыз. Бұл визуализация түрінде "
+"көптеген баптау опциялары бар."
+
+msgid "Switch to the next tab"
+msgstr "Келесі қойындыға ауысу"
+
+msgid "Switch to the previous tab"
+msgstr "Алдыңғы қойындыға ауысу"
+
+msgid "Symbol"
+msgstr "Таңба"
+
+msgid "Symbol of two ends of edge line"
+msgstr "Жиек сызығының екі шетінің таңбасы"
+
+msgid "Symbol size"
+msgstr "Таңба өлшемі"
+
+msgid "Sync Permissions"
+msgstr "Рұқсаттарды синхрондау"
+
+msgid "Sync columns from source"
+msgstr "Дереккөзден бағандарды синхрондау"
+
+#, python-format
+msgid "Syncing permissions for %s"
+msgstr "%s үшін рұқсаттар синхрондалуда"
+
+#, python-format
+msgid "Syncing permissions for %s in the background"
+msgstr "Фондық режимде %s үшін рұқсаттар синхрондалуда"
+
+msgid "Syntax"
+msgstr "Синтаксис"
+
+#, python-format
+msgid "Syntax Error: %(qualifier)s input \"%(input)s\" expecting \"%(expected)s"
+msgstr ""
+"Синтаксистік қате: %(qualifier)s кіріс \"%(input)s\" күтілуде \"%(expected)s"
+
+msgid "System"
+msgstr "Жүйелік"
+
+msgid "System Theme - Read Only"
+msgstr "Жүйелік тақырып - Тек оқу үшін"
+
+msgid "System dark theme removed"
+msgstr "Жүйелік қараңғы тақырып жойылды"
+
+msgid "System default theme removed"
+msgstr "Жүйелік әдепкі тақырып жойылды"
+
+msgid "TABLES"
+msgstr "КЕСТЕЛЕР"
+
+# Не переводить
+msgid "TEMPORAL_RANGE"
+msgstr ""
+
+msgid "THU"
+msgstr "БС"
+
+msgid "TUE"
+msgstr "СЕЙ"
+
+msgid "Tab name"
+msgstr "Қойынды аты"
+
+#, python-format
+msgid "Tab schema is invalid, caused by: %(error)s"
+msgstr "Қойынды схемасы жарамсыз, себебі: %(error)s"

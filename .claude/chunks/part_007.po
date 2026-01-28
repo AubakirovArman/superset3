@@ -1,0 +1,501 @@
+#
+msgid ""
+msgstr ""
+
+msgid "Click to force-refresh"
+msgstr "Мәжбүрлеп жаңарту үшін басыңыз"
+
+msgid "Click to see difference"
+msgstr "Айырмашылықты көру үшін басыңыз"
+
+msgid "Click to sort ascending"
+msgstr "Өсу ретімен сұрыптау үшін басыңыз"
+
+msgid "Click to sort descending"
+msgstr "Кему ретімен сұрыптау үшін басыңыз"
+
+msgid "Close"
+msgstr "Жабу"
+
+msgid "Close all other tabs"
+msgstr "Басқа қойындылардың барлығын жабу"
+
+msgid "Close color breakpoint editor"
+msgstr "Түс шегінің редакторын жабу"
+
+msgid "Close tab"
+msgstr "Қойындыны жабу"
+
+msgid "Cluster label aggregator"
+msgstr "Кластер белгілерінің агрегаторы"
+
+msgid "Clustering Radius"
+msgstr "Кластерлеу радиусы"
+
+msgid "Code"
+msgstr "Код"
+
+msgid "Code Copied!"
+msgstr "Код көшірілді!"
+
+msgid "Collapse All"
+msgstr "Барлығын жиру"
+
+msgid "Collapse all"
+msgstr "Барлығын жиру"
+
+msgid "Collapse data panel"
+msgstr "Деректер панелін жиру"
+
+msgid "Collapse row"
+msgstr "Жолды жиру"
+
+msgid "Collapse tab content"
+msgstr "Қойынды мазмұнын жиру"
+
+msgid "Color"
+msgstr "Түс"
+
+msgid "Color +/-"
+msgstr "Түс +/-"
+
+msgid "Color Metric"
+msgstr "Түс өлшемі"
+
+msgid "Color Scheme"
+msgstr "Түс схемасы"
+
+msgid "Color Scheme Type"
+msgstr "Түс схемасының түрі"
+
+msgid "Color Steps"
+msgstr "Түс қадамдары"
+
+msgid "Color bounds"
+msgstr "Түс шекаралары"
+
+msgid "Color breakpoints"
+msgstr "Түс шегінің нүктелері"
+
+msgid "Color by"
+msgstr "Түс бойынша"
+
+msgid "Color for breakpoint"
+msgstr "Шек нүктесінің түсі"
+
+msgid "Color metric"
+msgstr "Түс өлшемі"
+
+msgid "Color of the source location"
+msgstr "Бастапқы орынның түсі"
+
+msgid "Color of the target location"
+msgstr "Мақсатты орынның түсі"
+
+msgid "Color scheme"
+msgstr "Түс схемасы"
+
+msgid ""
+"Color will be shaded based the normalized (0% to 100%) value of a given cell"
+" against the other cells in the selected range: "
+msgstr ""
+"Түс таңдалған ауқымдағы басқа ұяшықтарға қатысты берілген ұяшықтың қалыпқа "
+"келтірілген (0%-дан 100%-ға дейін) мәніне негізделіп көлеңкеленеді: "
+
+msgid "Color: "
+msgstr "Түс: "
+
+msgid "Column"
+msgstr "Баған"
+
+#, python-format
+msgid ""
+"Column \"%(column)s\" is not numeric or does not exists in the query "
+"results."
+msgstr "\"%(column)s\" бағаны сандық емес немесе сұрау нәтижелерінде жоқ."
+
+msgid "Column Configuration"
+msgstr "Баған конфигурациясы"
+
+msgid "Column Formatting"
+msgstr "Бағанды пішімдеу"
+
+msgid "Column Settings"
+msgstr "Баған параметрлері"
+
+msgid ""
+"Column containing ISO 3166-2 codes of region/province/department in your "
+"table."
+msgstr ""
+"Кестеңіздегі аймақтың/облыстың/департаменттің ISO 3166-2 кодтары бар баған."
+
+msgid "Column containing latitude data"
+msgstr "Ендік деректері бар баған"
+
+msgid "Column containing longitude data"
+msgstr "Бойлық деректері бар баған"
+
+msgid "Column data types"
+msgstr "Баған деректерінің түрлері"
+
+msgid "Column header tooltip"
+msgstr "Баған тақырыбының кеңесі"
+
+msgid "Column is required"
+msgstr "Баған қажет"
+
+msgid "Column name"
+msgstr "Баған атауы"
+
+#, python-format
+msgid "Column name [%s] is duplicated"
+msgstr "Баған атауы [%s] қайталанған"
+
+#, python-format
+msgid "Column referenced by aggregate is undefined: %(column)s"
+msgstr "Агрегат сілтеме жасайтын баған анықталмаған: %(column)s"
+
+msgid "Column select"
+msgstr "Бағанды таңдау"
+
+msgid ""
+"Column to use as the index of the dataframe. If None is given, Index label "
+"is used."
+msgstr ""
+"Деректер жиынының индексі ретінде пайдаланылатын баған. Егер ештеңе "
+"көрсетілмесе, индекс белгісі қолданылады."
+
+msgid "Column type"
+msgstr "Баған түрі"
+
+msgid "Columnar upload"
+msgstr "Бағандық жүктеу"
+
+msgid "Columns"
+msgstr "Бағандар"
+
+#, python-format
+msgid "Columns (%s)"
+msgstr "Бағандар (%s)"
+
+msgid "Columns and metrics"
+msgstr "Бағандар мен өлшемдер"
+
+#, python-format
+msgid "Columns missing in dataset: %(invalid_columns)s"
+msgstr "Деректер жиынында бағандар жоқ: %(invalid_columns)s"
+
+#, python-format
+msgid "Columns missing in datasource: %(invalid_columns)s"
+msgstr "Дереккөзде бағандар жоқ: %(invalid_columns)s"
+
+msgid "Columns subtotal position"
+msgstr "Бағандардың аралық қорытындысының орны"
+
+msgid "Columns to be parsed as dates"
+msgstr "Күндер ретінде талданатын бағандар"
+
+msgid "Columns to calculate distribution across."
+msgstr "Үлестірімді есептеуге арналған бағандар."
+
+msgid "Columns to display"
+msgstr "Көрсетілетін бағандар"
+
+msgid "Columns to group by"
+msgstr "Топтастырылатын бағандар"
+
+msgid "Columns to group by on the columns"
+msgstr "Бағандар бойынша топтастырылатын бағандар"
+
+msgid "Columns to group by on the rows"
+msgstr "Жолдар бойынша топтастырылатын бағандар"
+
+msgid "Columns to read"
+msgstr "Оқылатын бағандар"
+
+msgid "Columns to show in the tooltip."
+msgstr "Кеңесте көрсетілетін бағандар."
+
+msgid "Combine metrics"
+msgstr "Өлшемдерді біріктіру"
+
+msgid ""
+"Comma-separated color picks for the intervals, e.g. 1,2,4. Integers denote "
+"colors from the chosen color scheme and are 1-indexed. Length must be "
+"matching that of interval bounds."
+msgstr ""
+"Интервалдар үшін үтірмен бөлінген түс таңдаулары, мысалы 1,2,4. Бүтін сандар"
+" таңдалған түс схемасынан түстерді білдіреді және 1-ден басталады. Ұзындығы "
+"интервал шекараларына сәйкес болуы керек."
+
+msgid ""
+"Comma-separated interval bounds, e.g. 2,4,5 for intervals 0-2, 2-4 and 4-5. "
+"Last number should match the value provided for MAX."
+msgstr ""
+"Үтірмен бөлінген интервал шекаралары, мысалы 0-2, 2-4 және 4-5 интервалдары "
+"үшін 2,4,5. Соңғы сан MAX үшін берілген мәнге сәйкес болуы керек."
+
+msgid "Comparator option"
+msgstr "Салыстыру параметрі"
+
+msgid ""
+"Compare multiple time series charts (as sparklines) and related metrics "
+"quickly."
+msgstr ""
+"Бірнеше уақыттық қатарлар диаграммаларын (спарклайндар ретінде) және қатысты"
+" өлшемдерді жылдам салыстырыңыз."
+
+msgid "Compare results with other time periods."
+msgstr "Нәтижелерді басқа уақыт кезеңдерімен салыстырыңыз."
+
+msgid "Compare the same summarized metric across multiple groups."
+msgstr "Бірдей жиынтық өлшемді бірнеше топ бойынша салыстырыңыз."
+
+msgid ""
+"Compares how a metric changes over time between different groups. Each group"
+" is mapped to a row and change over time is visualized bar lengths and "
+"color."
+msgstr ""
+"Әр түрлі топтар арасында уақыт өте келе өлшемнің қалай өзгеретінін "
+"салыстырады. Әр топ жолға сәйкестендіріледі және уақыт бойынша өзгеріс жолақ"
+" ұзындығы мен түсі арқылы визуализацияланады."
+
+msgid ""
+"Compares metrics between different time periods. Displays time series data "
+"across multiple periods (like weeks or months) to show period-over-period "
+"trends and patterns."
+msgstr ""
+"Әр түрлі уақыт кезеңдері арасындағы өлшемдерді салыстырады. Кезеңдер бойынша"
+" үрдістер мен заңдылықтарды көрсету үшін бірнеше кезеңдер (апталар немесе "
+"айлар сияқты) бойынша уақыттық қатар деректерін көрсетеді."
+
+msgid "Comparison"
+msgstr "Салыстыру"
+
+msgid "Comparison Period Lag"
+msgstr "Салыстыру кезеңінің кідірісі"
+
+msgid "Comparison font size"
+msgstr "Салыстыру қаріп өлшемі"
+
+msgid "Comparison suffix"
+msgstr "Салыстыру суффиксі"
+
+msgid "Compose multiple layers together to form complex visuals."
+msgstr ""
+"Күрделі көрнекіліктерді қалыптастыру үшін бірнеше қабаттарды біріктіріңіз."
+
+msgid "Compute the contribution to the total"
+msgstr "Жалпы сомаға қосқан үлесті есептеу"
+
+msgid "Condition"
+msgstr "Шарт"
+
+msgid "Conditional Formatting"
+msgstr "Шартты пішімдеу"
+
+msgid "Conditional formatting"
+msgstr "Шартты пішімдеу"
+
+msgid "Confidence interval"
+msgstr "Сенім аралығы"
+
+msgid "Confidence interval must be between 0 and 1 (exclusive)"
+msgstr "Сенім аралығы 0 мен 1 арасында болуы керек (қоспағанда)"
+
+msgid "Configuration"
+msgstr "Конфигурация"
+
+msgid "Configure Advanced Time Range "
+msgstr "Кеңейтілген уақыт ауқымын баптау "
+
+msgid "Configure Time Range: Current..."
+msgstr "Уақыт ауқымын баптау: Ағымдағы..."
+
+msgid "Configure Time Range: Last..."
+msgstr "Уақыт ауқымын баптау: Соңғы..."
+
+msgid "Configure Time Range: Previous..."
+msgstr "Уақыт ауқымын баптау: Алдыңғы..."
+
+msgid "Configure automatic dashboard refresh"
+msgstr "Дашбордты автоматты жаңартуды баптау"
+
+msgid "Configure caching and performance settings"
+msgstr "Кэштеу және өнімділік параметрлерін баптау"
+
+msgid "Configure custom time range"
+msgstr "Арнайы уақыт ауқымын баптау"
+
+msgid "Configure dashboard appearance, colors, and custom CSS"
+msgstr "Дашбордтың сыртқы түрін, түстерін және арнайы CSS баптау"
+
+msgid "Configure filter scopes"
+msgstr "Сүзгі ауқымдарын баптау"
+
+msgid "Configure the basics of your Annotation Layer."
+msgstr "Аннотация қабатының негіздерін баптаңыз."
+
+msgid "Configure the chart size for each zoom level"
+msgstr "Әрбір масштабтау деңгейі үшін диаграмма өлшемін баптаңыз"
+
+msgid "Configure this dashboard to embed it into an external web application."
+msgstr "Бұл дашбордты сыртқы веб-қосымшаға ендіру үшін баптаңыз."
+
+msgid "Configure your how you overlay is displayed here."
+msgstr "Мұнда қабаттасудың қалай көрсетілетін баптаңыз."
+
+#, fuzzy
+msgid "Confirm"
+msgstr "Растау"
+
+msgid "Confirm Password"
+msgstr "Құпия сөзді растау"
+
+msgid "Confirm overwrite"
+msgstr "Қайта жазуды растау"
+
+msgid "Confirm password"
+msgstr "Құпия сөзді растау"
+
+msgid "Confirm save"
+msgstr "Сақтауды растау"
+
+msgid "Confirm the user's password"
+msgstr "Пайдаланушының құпия сөзін растау"
+
+msgid "Connect"
+msgstr "Қосу"
+
+msgid "Connect Google Sheet"
+msgstr "Google Sheet қосу"
+
+msgid "Connect Google Sheets as tables to this database"
+msgstr "Google Sheets-ті осы дерекқорға кестелер ретінде қосу"
+
+msgid "Connect a database"
+msgstr "Дерекқорды қосу"
+
+msgid "Connect database"
+msgstr "Дерекқорды қосу"
+
+msgid "Connect this database using the dynamic form instead"
+msgstr "Осы дерекқорды динамикалық пішін арқылы қосу"
+
+msgid "Connect this database with a SQLAlchemy URI string instead"
+msgstr "Осы дерекқорды SQLAlchemy URI жолы арқылы қосу"
+
+msgid "Connection"
+msgstr "Қосылым"
+
+msgid "Connection failed, please check your connection settings"
+msgstr "Қосылым сәтсіз аяқталды, қосылым параметрлерін тексеріңіз"
+
+msgid "Connection failed, please check your connection settings."
+msgstr "Қосылым сәтсіз аяқталды, қосылым параметрлерін тексеріңіз."
+
+msgid "Contains"
+msgstr "Құрамында бар"
+
+msgid "Content format"
+msgstr "Мазмұн пішімі"
+
+msgid "Content type"
+msgstr "Мазмұн түрі"
+
+msgid "Continue"
+msgstr "Жалғастыру"
+
+msgid "Continuous"
+msgstr "Үздіксіз"
+
+msgid "Contours"
+msgstr "Контурлар"
+
+msgid "Contribution"
+msgstr "Үлес"
+
+msgid "Contribution Mode"
+msgstr "Үлес режимі"
+
+msgid "Contributions"
+msgstr "Үлестер"
+
+msgid "Control"
+msgstr "Басқару элементі"
+
+msgid "Control labeled "
+msgstr "Басқару элементі белгіленген "
+
+msgid "Controls labeled "
+msgstr "Басқару элементтері белгіленген "
+
+msgid "Copied to clipboard!"
+msgstr "Буферге көшірілді!"
+
+msgid "Copy"
+msgstr "Көшіру"
+
+msgid "Copy SELECT statement"
+msgstr "SELECT нұсқаулығын көшіру"
+
+msgid "Copy SELECT statement to the clipboard"
+msgstr "SELECT нұсқаулығын буферге көшіру"
+
+msgid "Copy URL"
+msgstr "URL көшіру"
+
+msgid "Copy and Paste JSON credentials"
+msgstr "JSON тіркелгі деректерін көшіру және қою"
+
+msgid "Copy code to clipboard"
+msgstr "Кодты буферге көшіру"
+
+msgid "Copy link"
+msgstr "Сілтемені көшіру"
+
+#, python-format
+msgid "Copy of %s"
+msgstr "%s көшірмесі"
+
+msgid "Copy partition query to clipboard"
+msgstr "Бөлім сұрауын буферге көшіру"
+
+msgid "Copy permalink to clipboard"
+msgstr "Тұрақты сілтемені буферге көшіру"
+
+msgid "Copy query URL"
+msgstr "Сұрау URL мекенжайын көшіру"
+
+msgid "Copy query link to your clipboard"
+msgstr "Сұрау сілтемесін буферге көшіру"
+
+msgid "Copy the current data"
+msgstr "Ағымдағы деректерді көшіру"
+
+msgid "Copy the identifier of the account you are trying to connect to."
+msgstr "Қосылуға әрекеттеніп жатқан тіркелгі идентификаторын көшіріңіз."
+
+msgid "Copy the name of the HTTP Path of your cluster."
+msgstr "Кластеріңіздің HTTP жолының атауын көшіріңіз."
+
+msgid "Copy the name of the database you are trying to connect to."
+msgstr "Қосылуға әрекеттеніп жатқан дерекқор атауын көшіріңіз."
+
+msgid "Copy to Clipboard"
+msgstr "Буферге көшіру"
+
+msgid "Copy to clipboard"
+msgstr "Буферге көшіру"
+
+msgid "Copy with Headers"
+msgstr "Тақырыптармен бірге көшіру"
+
+msgid "Corner Radius"
+msgstr "Бұрыш радиусы"
+
+msgid "Correlation"
+msgstr "Корреляция"
+
+msgid "Cost estimate"
+msgstr "Шығынды бағалау"

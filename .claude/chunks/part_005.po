@@ -1,0 +1,504 @@
+#
+msgid ""
+msgstr ""
+
+msgid "Average"
+msgstr "Орташа"
+
+msgid "Average value"
+msgstr "Орташа мән"
+
+msgid "Axis"
+msgstr "Ось"
+
+msgid "Axis Bounds"
+msgstr "Ось шекаралары"
+
+msgid "Axis Format"
+msgstr "Ось пішімі"
+
+msgid "Axis Title"
+msgstr "Ось тақырыбы"
+
+msgid "Axis ascending"
+msgstr "Ось өсу ретімен"
+
+msgid "Axis descending"
+msgstr "Ось кему ретімен"
+
+msgid "Axis title margin"
+msgstr "Ось тақырыбының шегі"
+
+msgid "Axis title position"
+msgstr "Ось тақырыбының орналасуы"
+
+msgid "BCC recipients"
+msgstr "Жасырын көшірме алушылары"
+
+msgid "BOOLEAN"
+msgstr "Логикалық (BOOLEAN)"
+
+msgid "Back"
+msgstr "Артқа"
+
+msgid "Back to all"
+msgstr "Барлығына оралу"
+
+msgid "Backend"
+msgstr "Бэкенд"
+
+msgid "Background Color"
+msgstr "Фон түсі"
+
+msgid "Backward values"
+msgstr "Алдыңғы мәндер"
+
+msgid "Bad formula."
+msgstr "Жарамсыз формула."
+
+msgid "Bad spatial key"
+msgstr "Жарамсыз кеңістік кілті"
+
+msgid "Bar"
+msgstr "Бағана"
+
+msgid "Bar Chart"
+msgstr "Бағаналы диаграмма"
+
+msgid "Bar Charts are used to show metrics as a series of bars."
+msgstr ""
+"Бағаналы диаграммалар көрсеткіштерді бағаналар сериясы ретінде көрсету үшін "
+"қолданылады."
+
+msgid "Bar Values"
+msgstr "Бағана мәндері"
+
+msgid "Bar orientation"
+msgstr "Бағана бағдары"
+
+msgid "Base"
+msgstr "Негіз"
+
+msgid "Base exponent"
+msgstr "Негізгі дәреже көрсеткіші"
+
+msgid "Base height"
+msgstr "Негізгі биіктік"
+
+#, python-format
+msgid "Base layer map style. See Mapbox documentation: %s"
+msgstr "Негізгі карта қабатының стилі. Mapbox құжаттамасын қараңыз: %s"
+
+msgid "Base slope"
+msgstr "Негізгі көлбеу"
+
+msgid "Base width"
+msgstr "Негізгі ені"
+
+msgid "Based on a metric"
+msgstr "Өлшемге негізделген"
+
+msgid "Based on granularity, number of time periods to compare against"
+msgstr ""
+"Гранулярлыққа негізделе отырып, салыстырылатын уақыт кезеңдерінің саны"
+
+msgid "Based on what should series be ordered on the chart and legend"
+msgstr ""
+"Диаграммада және шартты белгілерде қатарларды не нәрсеге негізделіп реттеу "
+"керек"
+
+msgid "Basic"
+msgstr "Негізгі"
+
+msgid "Basic conditional formatting"
+msgstr "Негізгі шартты пішімдеу"
+
+msgid "Basic information about the chart"
+msgstr "Диаграмма туралы негізгі ақпарат"
+
+#, python-format
+msgid "Batch editing %d filters:"
+msgstr "Сүзгілерді топтамалық өңдеу: %d"
+
+msgid "Be careful."
+msgstr "Абай болыңыз."
+
+msgid "Before"
+msgstr "Дейін"
+
+msgid "Big Number"
+msgstr "Үлкен сан"
+
+msgid "Big Number with Time Period Comparison"
+msgstr "Уақыт кезеңін салыстыруы бар үлкен сан"
+
+msgid "Big Number with Trendline"
+msgstr "Тренд сызығы бар үлкен сан"
+
+msgid "Bins"
+msgstr "Себеттер"
+
+msgid "Blanks"
+msgstr "Бос орындар"
+
+#, python-format
+msgid "Block %(block_num)s out of %(block_count)s"
+msgstr "%(block_count)s ішінен %(block_num)s-блок"
+
+msgid "Border color"
+msgstr "Жиек түсі"
+
+msgid "Border width"
+msgstr "Жиек ені"
+
+msgid "Bottom"
+msgstr "Төменгі"
+
+msgid "Bottom Margin"
+msgstr "Төменгі шегі"
+
+msgid "Bottom left"
+msgstr "Төменгі сол жақ"
+
+msgid "Bottom margin, in pixels, allowing for more room for axis labels"
+msgstr "Ось белгілеріне көбірек орын қалдыру үшін төменгі шегі (пиксельмен)"
+
+msgid "Bottom right"
+msgstr "Төменгі оң жақ"
+
+msgid "Bottom to Top"
+msgstr "Төменнен жоғарыға"
+
+msgid "Bounds"
+msgstr "Шекаралар"
+
+msgid ""
+"Bounds for numerical X axis. Not applicable for temporal or categorical "
+"axes. When left empty, the bounds are dynamically defined based on the "
+"min/max of the data. Note that this feature will only expand the axis range."
+" It won't narrow the data's extent."
+msgstr ""
+"X сандық осінің шекаралары. Уақыттық немесе категориялық осьтер үшін "
+"қолданылмайды. Егер бос қалдырылса, шекаралар деректердің мин/макс мәндеріне"
+" негізделіп динамикалық түрде анықталады. Бұл мүмкіндік тек ось ауқымын "
+"кеңейтетінін ескеріңіз. Ол деректердің ауқымын тарылтпайды."
+
+msgid ""
+"Bounds for the X-axis. Selected time merges with min/max date of the data. "
+"When left empty, bounds dynamically defined based on the min/max of the "
+"data."
+msgstr ""
+"X осінің шекаралары. Таңдалған уақыт деректердің мин/макс күнімен "
+"біріктіріледі. Егер бос қалдырылса, шекаралар деректердің мин/макс мәндеріне"
+" негізделіп динамикалық түрде анықталады."
+
+msgid ""
+"Bounds for the Y-axis. When left empty, the bounds are dynamically defined "
+"based on the min/max of the data. Note that this feature will only expand "
+"the axis range. It won't narrow the data's extent."
+msgstr ""
+"Y осінің шекаралары. Егер бос қалдырылса, шекаралар деректердің мин/макс "
+"мәндеріне негізделіп динамикалық түрде анықталады. Бұл мүмкіндік тек ось "
+"ауқымын кеңейтетінін ескеріңіз. Ол деректердің ауқымын тарылтпайды."
+
+msgid ""
+"Bounds for the axis. When left empty, the bounds are dynamically defined "
+"based on the min/max of the data. Note that this feature will only expand "
+"the axis range. It won't narrow the data's extent."
+msgstr ""
+"Ось шекаралары. Егер бос қалдырылса, шекаралар деректердің мин/макс "
+"мәндеріне негізделіп динамикалық түрде анықталады. Бұл мүмкіндік тек ось "
+"ауқымын кеңейтетінін ескеріңіз. Ол деректердің ауқымын тарылтпайды."
+
+msgid ""
+"Bounds for the primary Y-axis. When left empty, the bounds are dynamically "
+"defined based on the min/max of the data. Note that this feature will only "
+"expand the axis range. It won't narrow the data's extent."
+msgstr ""
+"Негізгі Y осінің шекаралары. Егер бос қалдырылса, шекаралар деректердің "
+"мин/макс мәндеріне негізделіп динамикалық түрде анықталады. Бұл мүмкіндік "
+"тек ось ауқымын кеңейтетінін ескеріңіз. Ол деректердің ауқымын тарылтпайды."
+
+msgid ""
+"Bounds for the secondary Y-axis. Only works when Independent Y-axis\n"
+"                bounds are enabled. When left empty, the bounds are dynamically defined\n"
+"                based on the min/max of the data. Note that this feature will only expand\n"
+"                the axis range. It won't narrow the data's extent."
+msgstr ""
+"Қосымша Y осінің шекаралары. Тәуелсіз Y осі шекаралары іске қосылғанда ғана "
+"жұмыс істейді. Егер бос қалдырылса, шекаралар деректердің мин/макс мәндеріне"
+" негізделіп динамикалық түрде анықталады. Бұл мүмкіндік тек ось ауқымын "
+"кеңейтетінін ескеріңіз. Ол деректердің ауқымын тарылтпайды."
+
+msgid "Box Plot"
+msgstr "Box Plot"
+
+msgid "Breakdowns"
+msgstr "Бөлу"
+
+msgid ""
+"Breaks down the series by the category specified in this control.\n"
+"      This can help viewers understand how each category affects the overall value."
+msgstr ""
+"Қатарды осы басқару элементінде көрсетілген санат бойынша бөледі.\n"
+"      Бұл көрермендерге әр санаттың жалпы мәнге қалай әсер ететінін түсінуге көмектеседі."
+
+msgid "Bubble Chart"
+msgstr "Көпіршікті диаграмма"
+
+msgid "Bubble Chart (legacy)"
+msgstr "Көпіршікті диаграмма (ескі)"
+
+msgid "Bubble Color"
+msgstr "Көпіршік түсі"
+
+msgid "Bubble Opacity"
+msgstr "Көпіршік мөлдірлігі"
+
+msgid "Bubble Size"
+msgstr "Көпіршік өлшемі"
+
+msgid "Bubble size"
+msgstr "Көпіршік өлшемі"
+
+msgid "Bubble size number format"
+msgstr "Көпіршік өлшемінің сандық пішімі"
+
+msgid "Bucket break points"
+msgstr "Себетті бөлу нүктелері"
+
+msgid "Bulk select"
+msgstr "Жаппай таңдау"
+
+msgid "Bulk tag"
+msgstr "Жаппай тегтеу"
+
+msgid "Bullet Chart"
+msgstr "Оқ диаграммасы"
+
+msgid "Business"
+msgstr "Бизнес"
+
+msgid ""
+"By default, each filter loads at most 1000 choices at the initial page load."
+" Check this box if you have more than 1000 filter values and want to enable "
+"dynamically searching that loads filter values as users type (may add stress"
+" to your database)."
+msgstr ""
+"Әдепкі бойынша, әр сүзгі жүктелгенде ең көбі 1000 таңдауды жүктейді. Егер "
+"сізде 1000-нан астам сүзгі мәндері болса және пайдаланушылар терген кезде "
+"сүзгі мәндерін жүктейтін динамикалық іздеуді іске қосқыңыз келсе, осы "
+"құсбелгіні қойыңыз (дерекқорыңызға жүктеме түсіруі мүмкін)."
+
+msgid "By key: use column names as sorting key"
+msgstr "Кілт бойынша: сұрыптау кілті ретінде баған атауларын пайдалану"
+
+msgid "By key: use row names as sorting key"
+msgstr "Кілт бойынша: сұрыптау кілті ретінде жол атауларын пайдалану"
+
+msgid "By value: use metric values as sorting key"
+msgstr "Мән бойынша: сұрыптау кілті ретінде өлшем мәндерін пайдалану"
+
+msgid "CANCEL"
+msgstr "БОЛДЫРМАУ"
+
+msgid "CC recipients"
+msgstr "Көшірме алушылары"
+
+msgid "COPY QUERY"
+msgstr "СҰРАУДЫ КӨШІРУ"
+
+msgid "CREATE TABLE AS"
+msgstr "КЕСТЕНІ ҚҰРУ (CREATE TABLE AS)"
+
+msgid "CREATE VIEW AS"
+msgstr "КӨРІНІСТІ ҚҰРУ (CREATE VIEW AS)"
+
+msgid "CREATE VIEW statement"
+msgstr "CREATE VIEW нұсқаулығы"
+
+msgid "CRON Schedule"
+msgstr "CRON кестесі"
+
+msgid "CRON expression"
+msgstr "CRON өрнегі"
+
+msgid "CSS"
+msgstr "CSS"
+
+msgid "CSS Styles"
+msgstr "CSS стильдері"
+
+msgid "CSS Templates"
+msgstr "CSS шаблондары"
+
+msgid "CSS applied to the chart"
+msgstr "Диаграммаға қолданылған CSS"
+
+msgid "CSS template"
+msgstr "CSS шаблоны"
+
+msgid "CSS template not found."
+msgstr "CSS шаблоны табылмады."
+
+msgid "CSS templates"
+msgstr "CSS шаблондары"
+
+msgid "CSS templates could not be deleted."
+msgstr "CSS шаблондарын жою мүмкін болмады."
+
+msgid "CSV Export"
+msgstr "CSV экспорты"
+
+msgid "CSV upload"
+msgstr "CSV жүктеу"
+
+msgid "CTAS & CVAS SCHEMA"
+msgstr "CTAS және CVAS СХЕМАСЫ"
+
+msgid ""
+"CTAS (create table as select) can only be run with a query where the last "
+"statement is a SELECT. Please make sure your query has a SELECT as its last "
+"statement. Then, try running your query again."
+msgstr ""
+"CTAS (create table as select) тек соңғы нұсқаулығы SELECT болатын сұраумен "
+"ғана орындалуы мүмкін. Сұрауыңыздың соңғы нұсқаулығы SELECT екеніне көз "
+"жеткізіңіз. Содан кейін сұрауыңызды қайта іске қосып көріңіз."
+
+msgid "CUSTOM"
+msgstr "АРНАЙЫ"
+
+msgid ""
+"CVAS (create view as select) can only be run with a query with a single "
+"SELECT statement. Please make sure your query has only a SELECT statement. "
+"Then, try running your query again."
+msgstr ""
+"CVAS (create view as select) тек бір SELECT нұсқаулығы бар сұраумен ғана "
+"орындалуы мүмкін. Сұрауыңызда тек SELECT нұсқаулығы бар екеніне көз "
+"жеткізіңіз. Содан кейін сұрауыңызды қайта іске қосып көріңіз."
+
+msgid "CVAS (create view as select) query has more than one statement."
+msgstr "CVAS (create view as select) сұрауында бірнеше нұсқаулық бар."
+
+msgid "CVAS (create view as select) query is not a SELECT statement."
+msgstr "CVAS (create view as select) сұрауы SELECT нұсқаулығы емес."
+
+msgid "Cache Timeout (seconds)"
+msgstr "Кэштің күту уақыты (секунд)"
+
+msgid ""
+"Cache data separately for each user based on their data access roles and "
+"permissions. When disabled, a single cache will be used for all users."
+msgstr ""
+"Деректерге қол жеткізу рөлдері мен рұқсаттарына негізделе отырып, әр "
+"пайдаланушы үшін деректерді бөлек кэштеу. Өшірілген кезде, барлық "
+"пайдаланушылар үшін бірыңғай кэш пайдаланылады."
+
+msgid "Cache timeout"
+msgstr "Кэштің күту уақыты"
+
+msgid "Cache timeout must be a number"
+msgstr "Кэштің күту уақыты сан болуы керек"
+
+msgid "Cached"
+msgstr "Кэштелген"
+
+#, python-format
+msgid "Cached %s"
+msgstr "Кэштелген %s"
+
+msgid "Cached value not found"
+msgstr "Кэштелген мән табылмады"
+
+msgid "Calculate contribution per series or row"
+msgstr "Әр қатар немесе жол үшін үлесті есептеу"
+
+msgid "Calculate from first step"
+msgstr "Бірінші қадамнан есептеу"
+
+msgid "Calculate from previous step"
+msgstr "Алдыңғы қадамнан есептеу"
+
+#, python-format
+msgid "Calculated column [%s] requires an expression"
+msgstr "Есептелетін баған [%s] өрнекті қажет етеді"
+
+msgid "Calculated columns"
+msgstr "Есептелетін бағандар"
+
+msgid "Calculation type"
+msgstr "Есептеу түрі"
+
+msgid "Calendar Heatmap"
+msgstr "Календарлық жылу картасы"
+
+msgid "Can not move top level tab into nested tabs"
+msgstr ""
+"Жоғарғы деңгейлі қойындыны кірістірілген қойындыларға жылжыту мүмкін емес"
+
+msgid "Can select multiple values"
+msgstr "Бірнеше мәнді таңдауға болады"
+
+msgid "Cancel"
+msgstr "Болдырмау"
+
+msgid "Cancel query on window unload event"
+msgstr "Терезе жабылған кезде сұрауды болдырмау"
+
+msgid "Cannot access the query"
+msgstr "Сұрауға қол жеткізу мүмкін емес"
+
+msgid "Cannot delete a database that has datasets attached"
+msgstr "Деректер жиыны тіркелген дерекқорды жою мүмкін емес"
+
+msgid "Cannot delete system themes"
+msgstr "Жүйелік тақырыптарды жою мүмкін емес"
+
+msgid "Cannot delete theme that is set as system default or dark theme"
+msgstr ""
+"Жүйелік әдепкі немесе қараңғы тақырып ретінде орнатылған тақырыпты жою "
+"мүмкін емес"
+
+msgid "Cannot delete theme that is set as system default or dark theme."
+msgstr ""
+"Жүйелік әдепкі немесе қараңғы тақырып ретінде орнатылған тақырыпты жою "
+"мүмкін емес."
+
+#, python-format
+msgid "Cannot find the table (%s) metadata."
+msgstr "(%s) кестесінің метадеректері табылмады."
+
+msgid "Cannot have multiple credentials for the SSH Tunnel"
+msgstr "SSH туннелі үшін бірнеше тіркелгі деректері болуы мүмкін емес"
+
+msgid "Cannot load filter"
+msgstr "Сүзгіні жүктеу мүмкін емес"
+
+#, fuzzy
+msgid "Cannot load filter: "
+msgstr "Сүзгіні жүктеу мүмкін емес: "
+
+msgid "Cannot modify system themes."
+msgstr "Жүйелік тақырыптарды өзгерту мүмкін емес."
+
+#, python-format
+msgid "Cannot parse time string [%(human_readable)s]"
+msgstr "[%(human_readable)s] уақыт жолын талдау мүмкін емес"
+
+msgid "Cartodiagram"
+msgstr "Картодиаграмма"
+
+msgid "Catalog"
+msgstr "Каталог"
+
+msgid "Categorical"
+msgstr "Категориялық"
+
+msgid "Categorical Color"
+msgstr "Категория түсі"
+
+msgid "Categorical palette"
+msgstr "Категориялық палитра"
+
+msgid "Categories to group by on the x-axis."
+msgstr "X осі бойынша топтастырылатын санаттар."

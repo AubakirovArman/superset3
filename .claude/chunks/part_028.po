@@ -1,0 +1,499 @@
+#
+msgid ""
+msgstr ""
+
+#, python-format
+msgid "Type \"%s\" to confirm"
+msgstr "Растау үшін \"%s\" теріңіз"
+
+msgid "Type a value"
+msgstr "Мәнді теріңіз"
+
+msgid "Type a value here"
+msgstr "Мәнді осында теріңіз"
+
+msgid "Type is required"
+msgstr "Түрі қажет"
+
+msgid "Type of chart to display in sparkline"
+msgstr "Спарклайнде көрсетілетін диаграмма түрі"
+
+msgid "Type of comparison, value difference or percentage"
+msgstr "Салыстыру түрі, мән айырмашылығы немесе пайыз"
+
+msgid "UI Configuration"
+msgstr "UI конфигурациясы"
+
+msgid "UI theme administration is not enabled."
+msgstr "UI тақырыбын басқару қосылмаған."
+
+msgid "URL"
+msgstr "URL"
+
+msgid "URL Parameters"
+msgstr "URL параметрлері"
+
+msgid "URL Slug"
+msgstr "URL Slug"
+
+msgid "URL parameters"
+msgstr "URL параметрлері"
+
+msgid "Unable to calculate such a date delta"
+msgstr "Мұндай күн айырмашылығын есептеу мүмкін емес"
+
+#, python-format
+msgid "Unable to connect to catalog named \"%(catalog_name)s\"."
+msgstr "\"%(catalog_name)s\" атты каталогқа қосылу мүмкін емес."
+
+#, python-format
+msgid "Unable to connect to database \"%(database)s\"."
+msgstr "\"%(database)s\" дерекқорына қосылу мүмкін емес."
+
+msgid ""
+"Unable to connect. Verify that the following roles are set on the service "
+"account: \"BigQuery Data Viewer\", \"BigQuery Metadata Viewer\", \"BigQuery "
+"Job User\" and the following permissions are set "
+"\"bigquery.readsessions.create\", \"bigquery.readsessions.getData\""
+msgstr ""
+"Қосылу мүмкін емес. Қызметтік тіркелгіде келесі рөлдер орнатылғанын "
+"тексеріңіз: \"BigQuery Data Viewer\", \"BigQuery Metadata Viewer\", "
+"\"BigQuery Job User\" және келесі рұқсаттар орнатылған "
+"\"bigquery.readsessions.create\", \"bigquery.readsessions.getData\""
+
+msgid "Unable to create chart without a query id."
+msgstr "Сұрау идентификаторынсыз диаграмма жасау мүмкін емес."
+
+msgid "Unable to decode value"
+msgstr "Мәнді декодтау мүмкін емес"
+
+msgid "Unable to encode value"
+msgstr "Мәнді кодтау мүмкін емес"
+
+#, python-format
+msgid "Unable to find such a holiday: [%(holiday)s]"
+msgstr "Мұндай мереке табылмады: [%(holiday)s]"
+
+msgid ""
+"Unable to identify temporal column for date range time comparison.Please "
+"ensure your dataset has a properly configured time column."
+msgstr ""
+"Күн ауқымы уақытын салыстыру үшін уақытша бағанды анықтау мүмкін емес. "
+"Датасетіңізде дұрыс конфигурацияланған уақыт бағаны бар екеніне көз "
+"жеткізіңіз."
+
+msgid ""
+"Unable to load columns for the selected table. Please select a different "
+"table."
+msgstr ""
+"Таңдалған кесте үшін бағандарды жүктеу мүмкін емес. Басқа кестені таңдаңыз."
+
+msgid "Unable to load dashboard"
+msgstr "Дашбордты жүктеу мүмкін емес"
+
+msgid ""
+"Unable to migrate query editor state to backend. Superset will retry later. "
+"Please contact your administrator if this problem persists."
+msgstr ""
+"Сұрау редакторының күйін бэкендке тасымалдау мүмкін емес. Superset кейінірек"
+" қайталап көреді. Егер бұл мәселе шешілмесе, әкімшіге хабарласыңыз."
+
+msgid ""
+"Unable to migrate query state to backend. Superset will retry later. Please "
+"contact your administrator if this problem persists."
+msgstr ""
+"Сұрау күйін бэкендке тасымалдау мүмкін емес. Superset кейінірек қайталап "
+"көреді. Егер бұл мәселе шешілмесе, әкімшіге хабарласыңыз."
+
+msgid ""
+"Unable to migrate table schema state to backend. Superset will retry later. "
+"Please contact your administrator if this problem persists."
+msgstr ""
+"Кесте схемасының күйін бэкендке тасымалдау мүмкін емес. Superset кейінірек "
+"қайталап көреді. Егер бұл мәселе шешілмесе, әкімшіге хабарласыңыз."
+
+msgid "Unable to parse SQL"
+msgstr "SQL талдау мүмкін емес"
+
+msgid "Unable to read the file, please refresh and try again."
+msgstr "Файлды оқу мүмкін емес, жаңартып, қайталап көріңіз."
+
+msgid "Unable to retrieve dashboard colors"
+msgstr "Дашборд түстерін алу мүмкін емес"
+
+msgid "Unable to sync permissions for this database connection."
+msgstr "Бұл дерекқор қосылымы үшін рұқсаттарды синхрондау мүмкін емес."
+
+msgid "Undefined"
+msgstr "Анықталмаған"
+
+msgid "Undefined window for rolling operation"
+msgstr "Жылжымалы операция үшін анықталмаған терезе"
+
+msgid "Undo the action"
+msgstr "Әрекетті қайтару"
+
+msgid "Undo?"
+msgstr "Қайтару?"
+
+msgid "Unexpected error"
+msgstr "Күтпеген қате"
+
+msgid "Unexpected error occurred, please check your logs for details"
+msgstr ""
+"Күтпеген қате орын алды, мәліметтер алу үшін журналдарыңызды тексеріңіз"
+
+msgid "Unexpected error: "
+msgstr "Күтпеген қате: "
+
+msgid "Unexpected no file extension found"
+msgstr "Күтпеген файл кеңейтімі табылмады"
+
+#, python-format
+msgid "Unexpected time range: %(error)s"
+msgstr "Күтпеген уақыт ауқымы: %(error)s"
+
+msgid "Ungroup By"
+msgstr "Топтауды болдырмау"
+
+msgid "Unhide"
+msgstr "Көрсету"
+
+msgid "Unknown"
+msgstr "Белгісіз"
+
+#, python-format
+msgid "Unknown Doris server host \"%(hostname)s\"."
+msgstr "Белгісіз Doris сервер хосты \"%(hostname)s\"."
+
+#, python-format
+msgid "Unknown MySQL server host \"%(hostname)s\"."
+msgstr "Белгісіз MySQL сервер хосты \"%(hostname)s\"."
+
+#, python-format
+msgid "Unknown OceanBase server host \"%(hostname)s\"."
+msgstr "Белгісіз OceanBase сервер хосты \"%(hostname)s\"."
+
+msgid "Unknown Presto Error"
+msgstr "Белгісіз Presto қатесі"
+
+msgid "Unknown Status"
+msgstr "Белгісіз мәртебе"
+
+#, python-format
+msgid "Unknown column used in orderby: %(col)s"
+msgstr "orderby ішінде белгісіз баған пайдаланылды: %(col)s"
+
+msgid "Unknown error"
+msgstr "Белгісіз қате"
+
+msgid "Unknown input format"
+msgstr "Белгісіз енгізу пішімі"
+
+msgid "Unknown type"
+msgstr "Белгісіз түрі"
+
+msgid "Unknown value"
+msgstr "Белгісіз мән"
+
+msgid "Unpin"
+msgstr "Босату"
+
+#, python-format
+msgid "Unsafe return type for function %(func)s: %(value_type)s"
+msgstr "%(func)s функциясы үшін қауіпті қайтару түрі: %(value_type)s"
+
+#, python-format
+msgid "Unsafe template value for key %(key)s: %(value_type)s"
+msgstr "%(key)s кілті үшін қауіпті шаблон мәні: %(value_type)s"
+
+#, python-format
+msgid "Unsupported clause type: %(clause)s"
+msgstr "Қолдау көрсетілмейтін сөйлем түрі: %(clause)s"
+
+#, python-format
+msgid "Unsupported post processing operation: %(operation)s"
+msgstr "Қолдау көрсетілмейтін кейінгі өңдеу әрекеті: %(operation)s"
+
+#, python-format
+msgid "Unsupported return value for method %(name)s"
+msgstr "%(name)s әдісі үшін қолдау көрсетілмейтін қайтару мәні"
+
+#, python-format
+msgid "Unsupported template value for key %(key)s"
+msgstr "%(key)s кілті үшін қолдау көрсетілмейтін шаблон мәні"
+
+#, python-format
+msgid "Unsupported time grain: %(time_grain)s"
+msgstr "Қолдау көрсетілмейтін уақыт түйірі: %(time_grain)s"
+
+msgid "Untitled Dataset"
+msgstr "Тақырыпсыз датасет"
+
+msgid "Untitled Query"
+msgstr "Тақырыпсыз сұрау"
+
+msgid "Untitled query"
+msgstr "Тақырыпсыз сұрау"
+
+msgid "Unverified"
+msgstr "Тексерілмеген"
+
+msgid "Update"
+msgstr "Жаңарту"
+
+msgid "Update chart"
+msgstr "Диаграмманы жаңарту"
+
+msgid "Updating chart was stopped"
+msgstr "Диаграмманы жаңарту тоқтатылды"
+
+msgid "Upload"
+msgstr "Жүктеу"
+
+msgid "Upload CSV"
+msgstr "CSV жүктеу"
+
+msgid "Upload CSV to database"
+msgstr "Дерекқорға CSV жүктеу"
+
+msgid "Upload Columnar"
+msgstr "Бағандық жүктеу"
+
+msgid "Upload Columnar file to database"
+msgstr "Дерекқорға бағандық файлды жүктеу"
+
+msgid "Upload Enabled"
+msgstr "Жүктеу қосулы"
+
+msgid "Upload Excel"
+msgstr "Excel жүктеу"
+
+msgid "Upload Excel to database"
+msgstr "Дерекқорға Excel жүктеу"
+
+msgid "Upload JSON file"
+msgstr "JSON файлын жүктеу"
+
+#, python-format
+msgid "Upload a file with a valid extension. Valid: [%s]"
+msgstr "Жарамды кеңейтімі бар файлды жүктеңіз. Жарамды: [%s]"
+
+msgid "Upload credentials"
+msgstr "Тіркелгі деректерін жүктеу"
+
+msgid "Upload file to database"
+msgstr "Файлды дерекқорға жүктеу"
+
+msgid "Upload file to preview columns"
+msgstr "Бағандарды алдын ала қарау үшін файлды жүктеңіз"
+
+msgid "Uploading a file is required"
+msgstr "Файлды жүктеу қажет"
+
+msgid "Upper Threshold"
+msgstr "Жоғарғы шегі"
+
+msgid "Upper threshold must be greater than lower threshold"
+msgstr "Жоғарғы шегі төменгі шегінен үлкен болуы керек"
+
+msgid "Usage"
+msgstr "Қолдану"
+
+#, python-format
+msgid "Use %s to open in a new tab."
+msgstr "Жаңа қойындыда ашу үшін %s пайдаланыңыз."
+
+msgid "Use Area Proportions"
+msgstr "Аймақ пропорцияларын пайдалану"
+
+msgid ""
+"Use Handlebars syntax to create custom tooltips. Available variables are "
+"based on your tooltip contents selection above."
+msgstr ""
+"Арнаулы құралдар кеңестерін жасау үшін Handlebars синтаксисін пайдаланыңыз. "
+"Қолжетімді айнымалылар жоғарыдағы құралдар кеңесінің мазмұнын таңдауға "
+"негізделген."
+
+msgid "Use a log scale"
+msgstr "Логарифмдік шкаланы пайдалану"
+
+msgid "Use a log scale for the X-axis"
+msgstr "X осі үшін логарифмдік шкаланы пайдалану"
+
+msgid "Use a log scale for the Y-axis"
+msgstr "Y осі үшін логарифмдік шкаланы пайдалану"
+
+msgid "Use an encrypted connection to the database"
+msgstr "Дерекқорға шифрланған қосылымды пайдалану"
+
+msgid "Use an ssh tunnel connection to the database"
+msgstr "Дерекқорға ssh туннель қосылымын пайдалану"
+
+#, python-format
+msgid ""
+"Use another existing chart as a source for annotations and overlays.\n"
+"          Your chart must be one of these visualization types: [%s]"
+msgstr ""
+"Аннотациялар мен қабаттасулар үшін дереккөз ретінде басқа бар диаграмманы пайдаланыңыз.\n"
+"          Диаграммаңыз мына визуализация түрлерінің бірі болуы керек: [%s]"
+
+msgid "Use automatic color"
+msgstr "Автоматты түсті пайдалану"
+
+msgid "Use current extent"
+msgstr "Ағымдағы ауқымды пайдалану"
+
+msgid "Use date formatting even when metric value is not a timestamp"
+msgstr "Метрика мәні уақыт белгісі болмаса да, күн пішімдеуін пайдалану"
+
+msgid "Use metrics as a top level group for columns or for rows"
+msgstr ""
+"Метрикаларды бағандар немесе жолдар үшін жоғарғы деңгей тобы ретінде "
+"пайдалану"
+
+msgid "Use only a single value."
+msgstr "Тек бір мәнді пайдаланыңыз."
+
+msgid "Use the Advanced Analytics options below"
+msgstr "Төмендегі Кеңейтілген аналитика опцияларын пайдаланыңыз"
+
+msgid "Use this section if you want a query that aggregates"
+msgstr "Агрегаттайтын сұрау қажет болса, осы бөлімді пайдаланыңыз"
+
+msgid "Use this section if you want to query atomic rows"
+msgstr "Атомдық жолдарды сұрағыңыз келсе, осы бөлімді пайдаланыңыз"
+
+# Эта строчка используется в том числе для карточки с линией тренда. Поэтому
+# перевод, близкий к тексту, будет выглядеть плохо.
+msgid "Use this to define a static color for all circles"
+msgstr ""
+"Барлық шеңберлер үшін статикалық түсті анықтау үшін осыны пайдаланыңыз"
+
+msgid ""
+"Used internally to identify the plugin. Should be set to the package name "
+"from the pluginʼs package.json"
+msgstr ""
+"Плагинді анықтау үшін іштей пайдаланылады. pluginʼs package.json бума "
+"атауына орнатылуы керек"
+
+msgid ""
+"Used to summarize a set of data by grouping together multiple statistics "
+"along two axes. Examples: Sales numbers by region and month, tasks by status"
+" and assignee, active users by age and location. Not the most visually "
+"stunning visualization, but highly informative and versatile."
+msgstr ""
+"Бірнеше статистиканы екі ось бойымен топтастыру арқылы деректер жинағын "
+"қорытындылау үшін пайдаланылады. Мысалдар: аймақ және ай бойынша сату "
+"сандары, күй және орындаушы бойынша тапсырмалар, жас және орналасқан жері "
+"бойынша белсенді пайдаланушылар. Ең көрнекі визуализация емес, бірақ өте "
+"ақпаратты және әмбебап."
+
+msgid "User"
+msgstr "Пайдаланушы"
+
+msgid "User Name"
+msgstr "Пайдаланушы аты"
+
+msgid "User Registrations"
+msgstr "Пайдаланушы тіркеулері"
+
+msgid "User doesn't have the proper permissions."
+msgstr "Пайдаланушыда тиісті рұқсаттар жоқ."
+
+msgid "User must select a value before applying the filter"
+msgstr "Сүзгіні қолданбас бұрын пайдаланушы мәнді таңдауы керек"
+
+msgid "User query"
+msgstr "Пайдаланушы сұрауы"
+
+msgid "User registrations"
+msgstr "Пайдаланушы тіркеулері"
+
+msgid "Username"
+msgstr "Пайдаланушы аты"
+
+msgid "Username is required"
+msgstr "Пайдаланушы аты қажет"
+
+msgid "Username:"
+msgstr "Пайдаланушы аты:"
+
+msgid "Users"
+msgstr "Пайдаланушылар"
+
+msgid "Users are not allowed to set a search path for security reasons."
+msgstr ""
+"Қауіпсіздік мақсатында пайдаланушыларға іздеу жолын орнатуға рұқсат "
+"етілмейді."
+
+msgid ""
+"Uses Gaussian Kernel Density Estimation to visualize spatial distribution of"
+" data"
+msgstr ""
+"Деректердің кеңістіктік таралуын визуализациялау үшін Гаусс ядросының "
+"тығыздығын бағалауды пайдаланады"
+
+msgid ""
+"Uses a gauge to showcase progress of a metric towards a target. The position"
+" of the dial represents the progress and the terminal value in the gauge "
+"represents the target value."
+msgstr ""
+"Мақсатқа қарай метриканың орындалу барысын көрсету үшін өлшеуішті "
+"пайдаланады. Терудің орны орындалу барысын көрсетеді және өлшеуіштегі "
+"терминалдық мән мақсатты мәнді білдіреді."
+
+msgid ""
+"Uses circles to visualize the flow of data through different stages of a "
+"system. Hover over individual paths in the visualization to understand the "
+"stages a value took. Useful for multi-stage, multi-group visualizing funnels"
+" and pipelines."
+msgstr ""
+"Жүйенің әртүрлі кезеңдері арқылы деректер ағынын визуализациялау үшін "
+"шеңберлерді пайдаланады. Мәннің қандай кезеңдерден өткенін түсіну үшін "
+"визуализациядағы жеке жолдардың үстіне апарыңыз. Көп сатылы, көп топты "
+"визуализациялау шұңқырлары мен құбырлары үшін пайдалы."
+
+msgid "Valid SQL expression"
+msgstr "Жарамды SQL өрнегі"
+
+msgid "Validate your expression"
+msgstr "Өрнегіңізді тексеріңіз"
+
+#, python-format
+msgid "Validating connectivity for %s"
+msgstr "%s үшін қосылымды тексеру"
+
+msgid "Validating..."
+msgstr "Тексерілуде..."
+
+msgid "Value"
+msgstr "Мән"
+
+msgid "Value Aggregation"
+msgstr "Мән агрегациясы"
+
+msgid "Value Columns"
+msgstr "Мән бағандары"
+
+msgid "Value Domain"
+msgstr "Мән домені"
+
+msgid "Value Format"
+msgstr "Мән пішімі"
+
+msgid "Value and Percentage"
+msgstr "Мән және пайыз"
+
+msgid "Value bounds"
+msgstr "Мән шекаралары"
+
+#, python-format
+msgid "Value cannot exceed %s"
+msgstr "Мән %s-тен аспауы керек"
+
+msgid "Value difference between the time periods"
+msgstr "Уақыт кезеңдері арасындағы мән айырмашылығы"
+
+msgid "Value format"
+msgstr "Мән пішімі"

@@ -1,0 +1,501 @@
+#
+msgid ""
+msgstr ""
+
+msgid "You must pick a name for the new dashboard"
+msgstr "Жаңа дашборд үшін атау таңдауыңыз керек"
+
+msgid "You must run the query successfully first"
+msgstr "Алдымен сұрауды сәтті орындауыңыз керек"
+
+msgid "You need to configure HTML sanitization to use CSS"
+msgstr "CSS пайдалану үшін HTML санитайзерін конфигурациялауыңыз керек"
+
+msgid ""
+"You updated the values in the control panel, but the chart was not updated "
+"automatically. Run the query by clicking on the \"Update chart\" button or"
+msgstr ""
+"Басқару панеліндегі мәндерді жаңарттыңыз, бірақ диаграмма автоматты түрде "
+"жаңартылмады. \"Диаграмманы жаңарту\" түймесін басу арқылы сұрауды іске "
+"қосыңыз немесе"
+
+msgid ""
+"You've changed datasets. Any controls with data (columns, metrics) that "
+"match this new dataset have been retained."
+msgstr ""
+"Сіз датасеттерді өзгерттіңіз. Осы жаңа датасетке сәйкес келетін деректері "
+"(бағандар, метрикалар) бар кез келген басқару элементтері сақталды."
+
+msgid "Your changes will be lost if you leave without saving."
+msgstr "Сақтамай шықсаңыз, өзгерістеріңіз жоғалады."
+
+msgid "Your chart is not up to date"
+msgstr "Диаграммаңыз ескірген"
+
+msgid "Your chart is ready to go!"
+msgstr "Диаграммаңыз дайын!"
+
+msgid "Your dashboard is near the size limit."
+msgstr "Дашбордыңызда өлшем шегіне жақын."
+
+msgid "Your dashboard is too large. Please reduce its size before saving it."
+msgstr "Дашбордыңыз тым үлкен. Сақтамас бұрын оның өлшемін азайтыңыз."
+
+msgid "Your query could not be saved"
+msgstr "Сұрауыңызды сақтау мүмкін болмады"
+
+msgid "Your query could not be scheduled"
+msgstr "Сұрауыңызды жоспарлау мүмкін болмады"
+
+msgid "Your query could not be updated"
+msgstr "Сұрауыңызды жаңарту мүмкін болмады"
+
+msgid ""
+"Your query has been scheduled. To see details of your query, navigate to "
+"Saved queries"
+msgstr ""
+"Сұрауыңыз жоспарланды. Сұрауыңыздың мәліметтерін көру үшін Сақталған "
+"сұраулар бөліміне өтіңіз"
+
+msgid "Your query was not properly saved"
+msgstr "Сұрауыңыз дұрыс сақталмады"
+
+msgid "Your query was saved"
+msgstr "Сұрауыңыз сақталды"
+
+msgid "Your query was updated"
+msgstr "Сұрауыңыз жаңартылды"
+
+msgid "Your report could not be deleted"
+msgstr "Есебіңізді жою мүмкін болмады"
+
+msgid "ZIP file contains multiple file types"
+msgstr "ZIP файлында бірнеше файл түрі бар"
+
+msgid "Zero imputation"
+msgstr "Нөлдік импутация"
+
+# Если переводить дословно "Масштабирование", то поедет верстка
+msgid "Zoom"
+msgstr "Масштабтау"
+
+msgid "Zoom level"
+msgstr "Масштабтау деңгейі"
+
+msgid "Zoom level of the map"
+msgstr "Картаның масштабтау деңгейі"
+
+msgid "[ untitled dashboard ]"
+msgstr "[ тақырыпсыз дашборд ]"
+
+msgid "[Longitude] and [Latitude] columns must be present in [Group By]"
+msgstr "[Group By] ішінде [Longitude] және [Latitude] бағандары болуы керек"
+
+msgid "[Longitude] and [Latitude] must be set"
+msgstr "[Longitude] және [Latitude] орнатылуы керек"
+
+msgid "[Missing Dataset]"
+msgstr "[Жоқ датасет]"
+
+msgid "[Untitled]"
+msgstr "[Тақырыпсыз]"
+
+msgid "[asc]"
+msgstr "[өсу]"
+
+msgid "[dashboard name]"
+msgstr "[дашборд атауы]"
+
+msgid "[desc]"
+msgstr "[кему]"
+
+msgid ""
+"[optional] this secondary metric is used to define the color as a ratio "
+"against the primary metric. When omitted, the color is categorical and based"
+" on labels"
+msgstr ""
+"[міндетті емес] бұл қосымша метрика түсті негізгі метрикаға қатынас ретінде "
+"анықтау үшін қолданылады. Егер өткізіп жіберілсе, түс категориялық болып "
+"табылады және белгілерге негізделеді"
+
+msgid "[untitled]"
+msgstr "[тақырыпсыз]"
+
+msgid "`compare_columns` must have the same length as `source_columns`."
+msgstr ""
+"`compare_columns` ұзындығы `source_columns` ұзындығымен бірдей болуы керек."
+
+msgid "`compare_type` must be `difference`, `percentage` or `ratio`"
+msgstr "`compare_type` `difference`, `percentage` немесе `ratio` болуы керек"
+
+msgid "`confidence_interval` must be between 0 and 1 (exclusive)"
+msgstr "`confidence_interval` 0 мен 1 арасында болуы керек (қоспағанда)"
+
+msgid ""
+"`count` is COUNT(*) if a group by is used. Numerical columns will be "
+"aggregated with the aggregator. Non-numerical columns will be used to label "
+"points. Leave empty to get a count of points in each cluster."
+msgstr ""
+"`count` - топтау қолданылса, COUNT(*). Сандық бағандар агрегатормен "
+"біріктіріледі. Сандық емес бағандар нүктелерді белгілеу үшін пайдаланылады. "
+"Әр кластердегі нүктелер санын алу үшін бос қалдырыңыз."
+
+msgid "`operation` property of post processing object undefined"
+msgstr "Кейінгі өңдеу нысанының `operation` қасиеті анықталмаған"
+
+msgid "`prophet` package not installed"
+msgstr "`prophet` пакеті орнатылмаған"
+
+msgid ""
+"`rename_columns` must have the same length as `columns` + "
+"`time_shift_columns`."
+msgstr ""
+"`rename_columns` ұзындығы `columns` + `time_shift_columns` ұзындығымен "
+"бірдей болуы керек."
+
+msgid "`row_limit` must be greater than or equal to 0"
+msgstr "`row_limit` 0-ден үлкен немесе тең болуы керек"
+
+msgid "`row_offset` must be greater than or equal to 0"
+msgstr "`row_offset` 0-ден үлкен немесе тең болуы керек"
+
+msgid "`width` must be greater or equal to 0"
+msgstr "`width` 0-ден үлкен немесе тең болуы керек"
+
+msgid "aggregate"
+msgstr "агрегат"
+
+msgid "alert"
+msgstr "ескерту"
+
+msgid "alert condition"
+msgstr "ескерту шарты"
+
+msgid "alerts"
+msgstr "ескертулер"
+
+msgid "all"
+msgstr "барлығы"
+
+msgid "also copy (duplicate) charts"
+msgstr "диаграммаларды да көшіру (көшірмесін жасау)"
+
+msgid "ancestor"
+msgstr "ата-баба"
+
+msgid "annotation"
+msgstr "аннотация"
+
+msgid "annotation_layer"
+msgstr "аннотация_қабаты"
+
+msgid "asfreq"
+msgstr "asfreq"
+
+msgid "at"
+msgstr "уақытында"
+
+msgid "auto"
+msgstr "авто"
+
+msgid "background"
+msgstr "фон"
+
+msgid "basis"
+msgstr "негіз"
+
+msgid "begins with"
+msgstr "басталады"
+
+msgid "below (example:"
+msgstr "төменде (мысалы:"
+
+msgid "beta"
+msgstr "бета"
+
+#, python-brace-format
+msgid "between {down} and {up} {name}"
+msgstr "{down} және {up} {name} арасында"
+
+msgid "bfill"
+msgstr "bfill"
+
+# Не переводить
+msgid "bolt"
+msgstr ""
+
+msgid "boolean type icon"
+msgstr "логикалық түр белгішесі"
+
+msgid "bottom"
+msgstr "төменгі жағы"
+
+msgid "button (cmd + z) until you save your changes."
+msgstr "өзгерістерді сақтағанша түймесі (cmd + z)."
+
+msgid "by using"
+msgstr "пайдалану арқылы"
+
+msgid "cannot be empty"
+msgstr "бос болмауы керек"
+
+msgid "cardinal"
+msgstr "кардиналды"
+
+msgid "change"
+msgstr "өзгерту"
+
+msgid "chart"
+msgstr "диаграмма"
+
+msgid "charts"
+msgstr "диаграммалар"
+
+msgid "choose WHERE or HAVING..."
+msgstr "WHERE немесе HAVING таңдаңыз..."
+
+msgid "clear all filters"
+msgstr "барлық сүзгілерді тазалау"
+
+msgid "click here"
+msgstr "осында басыңыз"
+
+msgid "close"
+msgstr "жабу"
+
+msgid "code ISO 3166-1 alpha-2 (cca2)"
+msgstr "ISO 3166-1 alpha-2 (cca2) коды"
+
+msgid "code ISO 3166-1 alpha-3 (cca3)"
+msgstr "ISO 3166-1 alpha-3 (cca3) коды"
+
+msgid "code International Olympic Committee (cioc)"
+msgstr "Халықаралық Олимпиада комитетінің коды (cioc)"
+
+msgid "color scheme for comparison"
+msgstr "салыстыру үшін түс схемасы"
+
+msgid "color type"
+msgstr "түс түрі"
+
+msgid "column"
+msgstr "баған"
+
+#, python-format
+msgid "connecting to %(dbModelName)s"
+msgstr "%(dbModelName)s қосылуда"
+
+msgid "containing"
+msgstr "құрамында"
+
+msgid "content type"
+msgstr "мазмұн түрі"
+
+msgid "count"
+msgstr "саны"
+
+msgid "create"
+msgstr "жасау"
+
+msgid "create a new chart"
+msgstr "жаңа диаграмма жасау"
+
+msgid "create dataset from SQL query"
+msgstr "SQL сұрауынан датасет жасау"
+
+# Не переводить
+msgid "crontab"
+msgstr ""
+
+msgid "css"
+msgstr "css"
+
+msgid "css_template"
+msgstr "css_template"
+
+msgid "cumsum"
+msgstr "cumsum"
+
+msgid "dashboard"
+msgstr "дашборд"
+
+msgid "dashboards"
+msgstr "дашбордтар"
+
+msgid "database"
+msgstr "дерекқор"
+
+msgid "dataset"
+msgstr "датасет"
+
+msgid "dataset name"
+msgstr "датасет атауы"
+
+msgid "date"
+msgstr "күн"
+
+msgid "day"
+msgstr "күн"
+
+msgid "day of the month"
+msgstr "ай күні"
+
+msgid "day of the week"
+msgstr "апта күні"
+
+msgid "deck.gl 3D Hexagon"
+msgstr "deck.gl 3D Алтыбұрыш"
+
+msgid "deck.gl Arc"
+msgstr "deck.gl Доға"
+
+msgid "deck.gl Contour"
+msgstr "deck.gl Контур"
+
+msgid "deck.gl Geojson"
+msgstr "deck.gl Geojson"
+
+msgid "deck.gl Grid"
+msgstr "deck.gl Тор"
+
+msgid "deck.gl Heatmap"
+msgstr "deck.gl Жылу картасы"
+
+msgid "deck.gl Multiple Layers"
+msgstr "deck.gl Бірнеше қабаттар"
+
+msgid "deck.gl Path"
+msgstr "deck.gl Жол"
+
+msgid "deck.gl Polygon"
+msgstr "deck.gl Көпбұрыш"
+
+msgid "deck.gl Scatterplot"
+msgstr "deck.gl Шашыраңқы нүктелер"
+
+msgid "deck.gl Screen Grid"
+msgstr "deck.gl Экран торы"
+
+msgid "deck.gl charts"
+msgstr "deck.gl диаграммалары"
+
+msgid "deckGL"
+msgstr "deckGL"
+
+msgid "default"
+msgstr "әдепкі"
+
+msgid "descendant"
+msgstr "ұрпақ"
+
+msgid "description"
+msgstr "сипаттама"
+
+msgid "deviation"
+msgstr "ауытқу"
+
+msgid "dialect+driver://username:password@host:port/database"
+msgstr "dialect+driver://username:password@host:port/database"
+
+msgid "documentation"
+msgstr "құжаттама"
+
+msgid "dttm"
+msgstr "dttm"
+
+msgid "e.g. ********"
+msgstr "мысалы ********"
+
+msgid "e.g. 127.0.0.1"
+msgstr "мысалы 127.0.0.1"
+
+msgid "e.g. 5432"
+msgstr "мысалы 5432"
+
+msgid "e.g. AccountAdmin"
+msgstr "мысалы AccountAdmin"
+
+msgid "e.g. Analytics"
+msgstr "мысалы Analytics"
+
+msgid "e.g. compute_wh"
+msgstr "мысалы compute_wh"
+
+msgid "e.g. default"
+msgstr "мысалы default"
+
+msgid "e.g. hive_metastore"
+msgstr "мысалы hive_metastore"
+
+msgid "e.g. param1=value1&param2=value2"
+msgstr "мысалы param1=value1&param2=value2"
+
+msgid "e.g. sql/protocolv1/o/12345"
+msgstr "мысалы sql/protocolv1/o/12345"
+
+msgid "e.g. world_population"
+msgstr "мысалы world_population"
+
+msgid "e.g. xy12345.us-east-2.aws"
+msgstr "мысалы xy12345.us-east-2.aws"
+
+msgid "edit mode"
+msgstr "өңдеу режимі"
+
+msgid "email subject"
+msgstr "электрондық пошта тақырыбы"
+
+msgid "ends with"
+msgstr "аяқталады"
+
+msgid "entries"
+msgstr "жазбалар"
+
+msgid "entries per page"
+msgstr "беттегі жазбалар"
+
+msgid "error"
+msgstr "қате"
+
+# Не переводить
+msgid "error_message"
+msgstr ""
+
+msgid "every"
+msgstr "әрбір"
+
+msgid "every day of the month"
+msgstr "айдың әр күні"
+
+msgid "every day of the week"
+msgstr "аптаның әр күні"
+
+msgid "every hour"
+msgstr "әр сағат сайын"
+
+msgid "every minute"
+msgstr "әр минут сайын"
+
+msgid "every month"
+msgstr "әр ай сайын"
+
+msgid "expand"
+msgstr "жайып ашу"
+
+msgid "failed"
+msgstr "сәтсіз аяқталды"
+
+msgid "fetching"
+msgstr "алу"
+
+msgid "ffill"
+msgstr "ffill"
+
+msgid "flat"
+msgstr "жалпақ"
+
+msgid "for more information on how to structure your URI."
+msgstr "URI құрылымын қалай жасау керектігі туралы қосымша ақпарат алу үшін."
+
+msgid "formatted"
+msgstr "пішімделген"

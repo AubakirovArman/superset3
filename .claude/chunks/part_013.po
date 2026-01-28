@@ -1,0 +1,504 @@
+#
+msgid ""
+msgstr ""
+
+msgid ""
+"For Trino, describe full schemas of nested ROW types, expanding them with "
+"dotted paths"
+msgstr ""
+"Trino үшін кірістірілген ROW түрлерінің толық схемаларын сипаттап, оларды "
+"нүктелі жолдармен кеңейтіңіз"
+
+msgid "For further instructions, consult the"
+msgstr "Қосымша нұсқаулар алу үшін келесіге жүгініңіз"
+
+msgid ""
+"For more information about objects are in context in the scope of this "
+"function, refer to the"
+msgstr ""
+"Осы функция ауқымындағы контекстегі объектілер туралы қосымша ақпарат алу "
+"үшін келесіге жүгініңіз"
+
+msgid ""
+"For regular filters, these are the roles this filter will be applied to. For"
+" base filters, these are the roles that the filter DOES NOT apply to, e.g. "
+"Admin if admin should see all data."
+msgstr ""
+"Қалыпты сүзгілер үшін бұл сүзгі қолданылатын рөлдер. Базалық сүзгілер үшін "
+"бұл сүзгі ҚОЛДАНЫЛМАЙТЫН рөлдер, мысалы, әкімші барлық деректерді көруі "
+"керек болса, Admin."
+
+msgid "Forbidden"
+msgstr "Тыйым салынған"
+
+msgid "Force"
+msgstr "Мәжбүрлеу"
+
+msgid "Force Time Grain as Max Interval"
+msgstr "Уақыт түйіршігін максималды интервал ретінде мәжбүрлеу"
+
+msgid ""
+"Force all tables and views to be created in this schema when clicking CTAS "
+"or CVAS in SQL Lab."
+msgstr ""
+"SQL Lab ішінде CTAS немесе CVAS басқанда, барлық кестелер мен көріністерді "
+"осы схемада жасауға мәжбүрлеу."
+
+msgid "Force categorical"
+msgstr "Категориялық мәжбүрлеу"
+
+msgid "Force date format"
+msgstr "Күн пішімін мәжбүрлеу"
+
+msgid "Force refresh"
+msgstr "Мәжбүрлі жаңарту"
+
+msgid "Force refresh Slack channels list"
+msgstr "Slack арналарының тізімін мәжбүрлі жаңарту"
+
+msgid "Force refresh catalog list"
+msgstr "Каталог тізімін мәжбүрлі жаңарту"
+
+msgid "Force refresh schema list"
+msgstr "Схема тізімін мәжбүрлі жаңарту"
+
+msgid "Force refresh table list"
+msgstr "Кесте тізімін мәжбүрлі жаңарту"
+
+msgid "Forces selected Time Grain as the maximum interval for X Axis Labels"
+msgstr ""
+"Таңдалған уақыт түйіршігін X осінің белгілері үшін максималды интервал "
+"ретінде мәжбүрлейді"
+
+msgid "Forecast periods"
+msgstr "Болжам кезеңдері"
+
+msgid "Foreign key"
+msgstr "Сыртқы кілт"
+
+msgid "Forest Green"
+msgstr "Орман жасыл"
+
+msgid "Form data not found in cache, reverting to chart metadata."
+msgstr "Пішін деректері кэштен табылмады, диаграмма метадеректеріне оралуда."
+
+msgid "Form data not found in cache, reverting to dataset metadata."
+msgstr ""
+"Пішін деректері кэштен табылмады, деректер жиынының метадеректеріне оралуда."
+
+msgid "Format SQL"
+msgstr "SQL пішімдеу"
+
+msgid "Format SQL query"
+msgstr "SQL сұрауын пішімдеу"
+
+#, python-brace-format
+msgid ""
+"Format data labels. Use variables: {name}, {value}, {percent}. \\n represents a new line. ECharts compatibility:\n"
+"{a} (series), {b} (name), {c} (value), {d} (percentage)"
+msgstr ""
+"Деректер белгілерін пішімдеу. Айнымалыларды қолданыңыз: {name}, {value}, {percent}. \\n жаңа жолды білдіреді. ECharts үйлесімділігі:\n"
+"{a} (серия), {b} (аты), {c} (мәні), {d} (пайыз)"
+
+msgid "Formatted CSV attached in email"
+msgstr "Электрондық поштаға тіркелген пішімделген CSV"
+
+msgid "Formatted date"
+msgstr "Пішімделген күн"
+
+msgid "Formatted value"
+msgstr "Пішімделген мән"
+
+msgid "Formatting"
+msgstr "Пішімдеу"
+
+msgid "Formula"
+msgstr "Формула"
+
+msgid "Forward values"
+msgstr "Болашақ мәндер"
+
+msgid "Found invalid orderby options"
+msgstr "Жарамсыз сұрыптау опциялары табылды"
+
+msgid "Fraction digits"
+msgstr "Бөлшек сандар"
+
+msgid "Frequency"
+msgstr "Жиілік"
+
+msgid "Friction"
+msgstr "Үйкеліс"
+
+msgid "Friction between nodes"
+msgstr "Түйіндер арасындағы үйкеліс"
+
+msgid "Friday"
+msgstr "Жұма"
+
+msgid "From date cannot be larger than to date"
+msgstr "Басталу күні аяқталу күнінен үлкен болмауы керек"
+
+msgid "Full name"
+msgstr "Толық аты"
+
+msgid "Funnel Chart"
+msgstr "Шұңқыр диаграммасы"
+
+msgid "Further customize how to display each column"
+msgstr "Әр бағанды көрсетуді қосымша баптау"
+
+msgid "Further customize how to display each metric"
+msgstr "Әр өлшемді көрсетуді қосымша баптау"
+
+# Не переводить
+msgid "GROUP BY"
+msgstr ""
+
+msgid "Gantt Chart"
+msgstr "Гант диаграммасы"
+
+msgid ""
+"Gantt chart visualizes important events over a time span. Every data point "
+"displayed as a separate event along a horizontal line."
+msgstr ""
+"Гант диаграммасы уақыт аралығындағы маңызды оқиғаларды көрсетеді. Әрбір "
+"деректер нүктесі көлденең сызық бойында бөлек оқиға ретінде көрсетіледі."
+
+msgid "Gauge Chart"
+msgstr "Өлшеуіш диаграмма"
+
+msgid "General"
+msgstr "Жалпы"
+
+msgid "General information"
+msgstr "Жалпы ақпарат"
+
+msgid "General settings"
+msgstr "Жалпы параметрлер"
+
+msgid "Generating link, please wait.."
+msgstr "Сілтеме жасалуда, күте тұрыңыз..."
+
+msgid "Generic Chart"
+msgstr "Жалпы диаграмма"
+
+msgid "Geo"
+msgstr "Гео"
+
+msgid "GeoJson Column"
+msgstr "GeoJson бағаны"
+
+msgid "GeoJson Settings"
+msgstr "GeoJson параметрлері"
+
+msgid "Geohash"
+msgstr "Geohash"
+
+msgid "Geometry Column"
+msgstr "Геометрия бағаны"
+
+msgid "Get the last date by the date unit."
+msgstr "Күн бірлігі бойынша соңғы күнді алу."
+
+msgid "Get the specify date for the holiday"
+msgstr "Мереке үшін нақты күнді алу"
+
+msgid "Give access to multiple catalogs in a single database connection."
+msgstr "Бір дерекқор қосылымында бірнеше каталогқа қолжетімділік беру."
+
+msgid "Go to the edit mode to configure the dashboard and add charts"
+msgstr "Дашбордты баптау және диаграммалар қосу үшін өңдеу режиміне өтіңіз"
+
+msgid "Gold"
+msgstr "Алтын"
+
+msgid "Google Sheet Name and URL"
+msgstr "Google кесте аты және URL"
+
+msgid "Grace period"
+msgstr "Жеңілдік кезеңі"
+
+msgid "Graph Chart"
+msgstr "График диаграммасы"
+
+msgid "Graph layout"
+msgstr "График орналасуы"
+
+msgid "Gravity"
+msgstr "Гравитация"
+
+msgid "Greater Than"
+msgstr "Үлкен"
+
+msgid "Greater Than or Equal"
+msgstr "Үлкен немесе тең"
+
+msgid "Greater or equal (>=)"
+msgstr "Үлкен немесе тең (>=)"
+
+msgid "Greater than (>)"
+msgstr "Үлкен (>)"
+
+msgid "Green for increase, red for decrease"
+msgstr "Өсу үшін жасыл, кему үшін қызыл"
+
+msgid "Grid"
+msgstr "Тор"
+
+msgid "Grid Size"
+msgstr "Тор өлшемі"
+
+msgid "Group"
+msgstr "Топ"
+
+msgid "Group By"
+msgstr "Топтау"
+
+msgid "Group By, Metrics or Percentage Metrics must have a value"
+msgstr "Топтау, Өлшемдер немесе Пайыздық өлшемдердің мәні болуы керек"
+
+msgid "Group Key"
+msgstr "Топ кілті"
+
+msgid "Group by"
+msgstr "Топтау"
+
+#, python-format
+msgid "Group by settings (%s)"
+msgstr "Топтау параметрлері (%s)"
+
+msgid "Group remaining as \"Others\""
+msgstr "Қалғанын \"Басқалар\" ретінде топтау"
+
+msgid "Groups"
+msgstr "Топтар"
+
+msgid ""
+"Groups remaining series into an \"Others\" category when series limit is "
+"reached. This prevents incomplete time series data from being displayed."
+msgstr ""
+"Серия шегіне жеткенде қалған серияларды \"Басқалар\" санатына топтайды. Бұл "
+"толық емес уақыт қатары деректерінің көрсетілуіне жол бермейді."
+
+msgid "Guest user cannot modify chart payload"
+msgstr "Қонақ пайдаланушы диаграмма жүктемесін өзгерте алмайды"
+
+msgid "Handlebars"
+msgstr "Handlebars"
+
+msgid "Handlebars Template"
+msgstr "Handlebars үлгісі"
+
+msgid "Hard value bounds applied for color coding."
+msgstr "Түсті кодтау үшін қатаң мән шекаралары қолданылады."
+
+msgid "Has created by"
+msgstr "Жасаған"
+
+msgid "Header"
+msgstr "Тақырып"
+
+msgid "Header row"
+msgstr "Тақырып жолы"
+
+msgid "Heatmap"
+msgstr "Жылу картасы"
+
+msgid "Height"
+msgstr "Биіктік"
+
+msgid "Height of each row in pixels"
+msgstr "Әр жолдың биіктігі (пиксельмен)"
+
+msgid "Height of the sparkline"
+msgstr "Спарклайн биіктігі"
+
+msgid "Hide Column"
+msgstr "Бағанды жасыру"
+
+msgid "Hide Line"
+msgstr "Сызықты жасыру"
+
+msgid "Hide chart description"
+msgstr "Диаграмма сипаттамасын жасыру"
+
+msgid "Hide layer"
+msgstr "Қабатты жасыру"
+
+msgid "Hide password."
+msgstr "Құпия сөзді жасыру."
+
+msgid "Hide tool bar"
+msgstr "Құралдар тақтасын жасыру"
+
+msgid "Hides the Line for the time series"
+msgstr "Уақыт қатары үшін сызықты жасырады"
+
+msgid "Hierarchy"
+msgstr "Иерархия"
+
+msgid "Histogram"
+msgstr "Гистограмма"
+
+msgid "Home"
+msgstr "Басты бет"
+
+msgid "Horizon Chart"
+msgstr "Горизонт диаграммасы"
+
+msgid "Horizon Charts"
+msgstr "Горизонт диаграммалары"
+
+msgid "Horizontal"
+msgstr "Көлденең"
+
+msgid "Horizontal (Top)"
+msgstr "Көлденең (Жоғары)"
+
+msgid "Horizontal alignment"
+msgstr "Көлденең туралау"
+
+msgid "Horizontal layout (columns)"
+msgstr "Көлденең орналасу (бағандар)"
+
+msgid "Host"
+msgstr "Хост"
+
+msgid "Hostname or IP address"
+msgstr "Хост аты немесе IP мекенжайы"
+
+msgid "Hour"
+msgstr "Сағат"
+
+#, python-format
+msgid "Hours %s"
+msgstr "Сағат %s"
+
+msgid "Hours offset"
+msgstr "Сағат ауытқуы"
+
+msgid "How do you want to enter service account credentials?"
+msgstr "Қызметтік тіркелгі деректерін қалай енгізгіңіз келеді?"
+
+msgid "How many buckets should the data be grouped in."
+msgstr "Деректер қанша себетке топтастырылуы керек."
+
+msgid "How many periods into the future do we want to predict"
+msgstr "Болашаққа қанша кезеңді болжағымыз келеді"
+
+msgid "How many top values to select"
+msgstr "Қанша үздік мәнді таңдау керек"
+
+msgid ""
+"How to display time shifts: as individual lines; as the difference between "
+"the main time series and each time shift; as the percentage change; or as "
+"the ratio between series and time shifts."
+msgstr ""
+"Уақыт ауысымдарын қалай көрсету керек: жеке сызықтар ретінде; негізгі уақыт "
+"қатары мен әрбір уақыт ауысымы арасындағы айырмашылық ретінде; пайыздық "
+"өзгеріс ретінде; немесе сериялар мен уақыт ауысымдары арасындағы қатынас "
+"ретінде."
+
+msgid "Huge"
+msgstr "Орасан"
+
+msgid "ISO 3166-2 Codes"
+msgstr "ISO 3166-2 кодтары"
+
+msgid "ISO 8601"
+msgstr "ISO 8601"
+
+msgid "Id"
+msgstr "ID"
+
+msgid "Id of root node of the tree."
+msgstr "Ағаштың түбірлік түйінінің ID."
+
+msgid ""
+"If Presto or Trino, all the queries in SQL Lab are going to be executed as "
+"the currently logged on user who must have permission to run them. If Hive "
+"and hive.server2.enable.doAs is enabled, will run the queries as service "
+"account, but impersonate the currently logged on user via "
+"hive.server2.proxy.user property."
+msgstr ""
+"Егер Presto немесе Trino болса, SQL Lab ішіндегі барлық сұраулар жүйеге "
+"кірген пайдаланушы ретінде орындалады, оның оларды іске қосуға рұқсаты болуы"
+" керек. Егер Hive және hive.server2.enable.doAs қосылған болса, сұраулар "
+"қызметтік тіркелгі ретінде орындалады, бірақ hive.server2.proxy.user қасиеті"
+" арқылы жүйеге кірген пайдаланушының атынан әрекет етеді."
+
+msgid ""
+"If a metric is specified, sorting will be done based on the metric value"
+msgstr "Егер өлшем көрсетілсе, сұрыптау өлшем мәні негізінде жүзеге асырылады"
+
+msgid ""
+"If enabled, this control sorts the results/values descending, otherwise it "
+"sorts the results ascending."
+msgstr ""
+"Егер қосылса, бұл басқару элементі нәтижелерді/мәндерді кему ретімен "
+"сұрыптайды, әйтпесе өсу ретімен сұрыптайды."
+
+msgid "If table already exists"
+msgstr "Егер кесте бар болса"
+
+msgid "If you don't save, changes will be lost."
+msgstr "Егер сақтамасаңыз, өзгерістер жоғалады."
+
+msgid "Ignore cache when generating report"
+msgstr "Есепті жасау кезінде кэшті елемеу"
+
+msgid "Ignore null locations"
+msgstr "Бос орындарды елемеу"
+
+msgid "Ignore time"
+msgstr "Уақытты елемеу"
+
+msgid "Image (PNG) embedded in email"
+msgstr "Электрондық поштаға енгізілген сурет (PNG)"
+
+msgid "Image download failed, please refresh and try again."
+msgstr "Суретті жүктеп алу сәтсіз аяқталды, жаңартып, қайталап көріңіз."
+
+msgid ""
+"Impersonate logged in user (Presto, Trino, Drill, Hive, and Google Sheets)"
+msgstr ""
+"Жүйеге кірген пайдаланушының атынан әрекет ету (Presto, Trino, Drill, Hive "
+"және Google Sheets)"
+
+msgid "Import"
+msgstr "Импорттау"
+
+#, python-format
+msgid "Import %s"
+msgstr "%s импорттау"
+
+msgid "Import Error"
+msgstr "Импорттау қатесі"
+
+msgid "Import chart failed for an unknown reason"
+msgstr "Диаграмманы импорттау белгісіз себеппен сәтсіз аяқталды"
+
+msgid "Import charts"
+msgstr "Диаграммаларды импорттау"
+
+msgid "Import dashboard failed for an unknown reason"
+msgstr "Дашбордты импорттау белгісіз себеппен сәтсіз аяқталды"
+
+msgid "Import dashboards"
+msgstr "Дашбордтарды импорттау"
+
+msgid "Import database failed for an unknown reason"
+msgstr "Дерекқорды импорттау белгісіз себеппен сәтсіз аяқталды"
+
+msgid "Import database from file"
+msgstr "Дерекқорды файлдан импорттау"
+
+msgid "Import dataset failed for an unknown reason"
+msgstr "Деректер жиынын импорттау белгісіз себеппен сәтсіз аяқталды"
+
+msgid "Import datasets"
+msgstr "Деректер жиындарын импорттау"
+
+msgid "Import queries"
+msgstr "Сұрауларды импорттау"

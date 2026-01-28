@@ -1,0 +1,499 @@
+#
+msgid ""
+msgstr ""
+
+msgid "The user has been updated successfully."
+msgstr "Пайдаланушы сәтті жаңартылды."
+
+msgid "The user seems to have been deleted"
+msgstr "Пайдаланушы жойылған сияқты"
+
+msgid "The user was updated successfully"
+msgstr "Пайдаланушы сәтті жаңартылды"
+
+msgid ""
+"The user/password combination is not valid (Incorrect password for user)."
+msgstr ""
+"Пайдаланушы/құпия сөз тіркесімі жарамсыз (Пайдаланушы үшін қате құпия сөз)."
+
+#, python-format
+msgid "The username \"%(username)s\" does not exist."
+msgstr "\"%(username)s\" пайдаланушы аты жоқ."
+
+msgid "The username provided when connecting to a database is not valid."
+msgstr "Дерекқорға қосылу кезінде берілген пайдаланушы аты жарамсыз."
+
+msgid "The values overlap other breakpoint values"
+msgstr "Мәндер басқа үзіліс нүктелерінің мәндерімен қабаттасады"
+
+msgid "The version of the service"
+msgstr "Қызмет нұсқасы"
+
+msgid "The visible title of the layer"
+msgstr "Қабаттың көрінетін атауы"
+
+msgid "The way the ticks are laid out on the X-axis"
+msgstr "X осі бойынша белгілердің орналасу жолы"
+
+msgid "The width of the Isoline in pixels"
+msgstr "Изосызықтың ені пиксельмен"
+
+msgid "The width of the current zoom level to compute all widths from"
+msgstr "Барлық ендерді есептеу үшін ағымдағы масштабтау деңгейінің ені"
+
+msgid "The width of the elements border"
+msgstr "Элементтер шекарасының ені"
+
+msgid "The width of the lines"
+msgstr "Сызықтардың ені"
+
+msgid "Theme"
+msgstr "Тақырып"
+
+msgid "Theme imported"
+msgstr "Тақырып импортталды"
+
+msgid "Theme not found."
+msgstr "Тақырып табылмады."
+
+msgid "Themes"
+msgstr "Тақырыптар"
+
+msgid "Themes could not be deleted."
+msgstr "Тақырыптарды жою мүмкін болмады."
+
+msgid "There are associated alerts or reports"
+msgstr "Байланысты ескертулер немесе есептер бар"
+
+#, python-format
+msgid "There are associated alerts or reports: %(report_names)s"
+msgstr "Байланысты ескертулер немесе есептер бар: %(report_names)s"
+
+msgid "There are no charts added to this dashboard"
+msgstr "Бұл дашбордқа ешқандай диаграмма қосылмаған"
+
+msgid "There are no components added to this tab"
+msgstr "Бұл қойындыға ешқандай компонент қосылмаған"
+
+msgid "There are no filters in this dashboard."
+msgstr "Бұл дашбордта сүзгілер жоқ."
+
+msgid "There are unsaved changes."
+msgstr "Сақталмаған өзгерістер бар."
+
+msgid ""
+"There is a syntax error in the SQL query. Perhaps there was a misspelling or"
+" a typo."
+msgstr ""
+"SQL сұрауында синтаксистік қате бар. Мүмкін қате жазылған немесе терілген "
+"шығар."
+
+msgid "There is currently no information to display."
+msgstr "Қазіргі уақытта көрсетілетін ақпарат жоқ."
+
+msgid ""
+"There is no chart definition associated with this component, could it have "
+"been deleted?"
+msgstr ""
+"Бұл компонентпен байланысты диаграмма анықтамасы жоқ, ол жойылған болуы "
+"мүмкін бе?"
+
+msgid ""
+"There is not enough space for this component. Try decreasing its width, or "
+"increasing the destination width."
+msgstr ""
+"Бұл компонент үшін орын жеткіліксіз. Оның енін азайтып немесе тағайындалған "
+"енді ұлғайтып көріңіз."
+
+msgid "There was an error creating the group. Please, try again."
+msgstr "Топты құру кезінде қате орын алды. Қайталап көріңіз."
+
+msgid "There was an error creating the role. Please, try again."
+msgstr "Рөлді жасау кезінде қате орын алды. Қайталап көріңіз."
+
+msgid "There was an error creating the user. Please, try again."
+msgstr "Пайдаланушыны жасау кезінде қате орын алды. Қайталап көріңіз."
+
+msgid "There was an error duplicating the role. Please, try again."
+msgstr "Рөлді көшіру кезінде қате орын алды. Қайталап көріңіз."
+
+msgid "There was an error fetching dataset"
+msgstr "Датасетті алу кезінде қате орын алды: %s"
+
+msgid "There was an error fetching dataset's related objects"
+msgstr "Датасетке қатысты нысандарды алу кезінде қате орын алды: %s"
+
+#, python-format
+msgid "There was an error fetching the favorite status: %s"
+msgstr "Таңдаулы күйін алу кезінде қате орын алды: %s"
+
+msgid "There was an error fetching the filtered charts and dashboards:"
+msgstr ""
+"Сүзгіден өткен диаграммалар мен дашбордтарды алу кезінде қате орын алды:"
+
+msgid "There was an error generating the permalink."
+msgstr "Тұрақты сілтемені жасау кезінде қате орын алды."
+
+msgid "There was an error loading the catalogs"
+msgstr "Каталогтарды жүктеу кезінде қате орын алды"
+
+msgid "There was an error loading the chart data"
+msgstr "Диаграмма деректерін жүктеу кезінде қате орын алды"
+
+msgid "There was an error loading the schemas"
+msgstr "Схемаларды жүктеу кезінде қате орын алды"
+
+msgid "There was an error loading the tables"
+msgstr "Кестелерді жүктеу кезінде қате орын алды"
+
+msgid "There was an error loading users."
+msgstr "Пайдаланушыларды жүктеу кезінде қате орын алды."
+
+msgid "There was an error retrieving dashboard tabs."
+msgstr "Дашборд қойындыларын алу кезінде қате орын алды."
+
+#, python-format
+msgid "There was an error saving the favorite status: %s"
+msgstr "Таңдаулы күйін сақтау кезінде қате орын алды: %s"
+
+msgid "There was an error updating the group. Please, try again."
+msgstr "Топты жаңарту кезінде қате орын алды. Қайталап көріңіз."
+
+msgid "There was an error updating the role. Please, try again."
+msgstr "Рөлді жаңарту кезінде қате орын алды. Қайталап көріңіз."
+
+msgid "There was an error updating the user. Please, try again."
+msgstr "Пайдаланушыны жаңарту кезінде қате орын алды. Қайталап көріңіз."
+
+msgid "There was an error while fetching users"
+msgstr "Пайдаланушыларды алу кезінде қате орын алды"
+
+msgid "There was an error with your request"
+msgstr "Сұрауыңызда қате орын алды"
+
+#, python-format
+msgid "There was an issue deleting %s"
+msgstr "%s жою кезінде мәселе туындады"
+
+#, python-format
+msgid "There was an issue deleting %s: %s"
+msgstr "%s жою кезінде мәселе туындады: %s"
+
+#, python-format
+msgid "There was an issue deleting registration for user: %s"
+msgstr "Пайдаланушыны тіркеуді жою кезінде мәселе туындады: %s"
+
+#, python-format
+msgid "There was an issue deleting rules: %s"
+msgstr "Ережелерді жою кезінде мәселе туындады: %s"
+
+#, python-format
+msgid "There was an issue deleting the selected %s: %s"
+msgstr "Таңдалған %s жою кезінде мәселе туындады: %s"
+
+#, python-format
+msgid "There was an issue deleting the selected annotations: %s"
+msgstr "Таңдалған аннотацияларды жою кезінде мәселе туындады: %s"
+
+#, python-format
+msgid "There was an issue deleting the selected charts: %s"
+msgstr "Таңдалған диаграммаларды жою кезінде мәселе туындады: %s"
+
+msgid "There was an issue deleting the selected dashboards: "
+msgstr "Таңдалған дашбордтарды жою кезінде мәселе туындады: "
+
+#, python-format
+msgid "There was an issue deleting the selected datasets: %s"
+msgstr "Таңдалған датасеттерді жою кезінде мәселе туындады: %s"
+
+#, python-format
+msgid "There was an issue deleting the selected layers: %s"
+msgstr "Таңдалған қабаттарды жою кезінде мәселе туындады: %s"
+
+#, python-format
+msgid "There was an issue deleting the selected queries: %s"
+msgstr "Таңдалған сұрауларды жою кезінде мәселе туындады: %s"
+
+#, python-format
+msgid "There was an issue deleting the selected templates: %s"
+msgstr "Таңдалған шаблондарды жою кезінде мәселе туындады: %s"
+
+#, python-format
+msgid "There was an issue deleting the selected themes: %s"
+msgstr "Таңдалған тақырыптарды жою кезінде мәселе туындады: %s"
+
+#, python-format
+msgid "There was an issue deleting: %s"
+msgstr "Жою кезінде мәселе туындады: %s"
+
+msgid "There was an issue duplicating the dataset."
+msgstr "Датасетті көшіру кезінде мәселе туындады."
+
+#, python-format
+msgid "There was an issue duplicating the selected datasets: %s"
+msgstr "Таңдалған датасеттерді көшіру кезінде мәселе туындады: %s"
+
+msgid "There was an issue exporting the database"
+msgstr "Дерекқорды экспорттау кезінде мәселе туындады"
+
+msgid "There was an issue exporting the selected charts"
+msgstr "Таңдалған диаграммаларды экспорттау кезінде мәселе туындады"
+
+msgid "There was an issue exporting the selected dashboards"
+msgstr "Таңдалған дашбордтарды экспорттау кезінде мәселе туындады"
+
+msgid "There was an issue exporting the selected datasets"
+msgstr "Таңдалған датасеттерді экспорттау кезінде мәселе туындады"
+
+msgid "There was an issue exporting the selected queries"
+msgstr "Таңдалған сұрауларды экспорттау кезінде мәселе туындады"
+
+msgid "There was an issue exporting the selected themes"
+msgstr "Таңдалған тақырыптарды экспорттау кезінде мәселе туындады"
+
+msgid "There was an issue favoriting this dashboard."
+msgstr "Бұл дашбордты таңдаулыларға қосу кезінде мәселе туындады."
+
+msgid "There was an issue fetching reports attached to this dashboard."
+msgstr "Бұл дашбордқа тіркелген есептерді алу кезінде мәселе туындады."
+
+msgid "There was an issue fetching the favorite status of this dashboard."
+msgstr "Бұл дашбордтың таңдаулы күйін алу кезінде мәселе туындады."
+
+#, python-format
+msgid "There was an issue fetching your chart: %s"
+msgstr "Диаграммаңызды алу кезінде мәселе туындады: %s"
+
+#, python-format
+msgid "There was an issue fetching your dashboards: %s"
+msgstr "Дашбордтарыңызды алу кезінде мәселе туындады: %s"
+
+#, python-format
+msgid "There was an issue fetching your recent activity: %s"
+msgstr "Соңғы әрекетіңізді алу кезінде мәселе туындады: %s"
+
+#, python-format
+msgid "There was an issue fetching your saved queries: %s"
+msgstr "Сақталған сұрауларыңызды алу кезінде мәселе туындады: %s"
+
+#, python-format
+msgid "There was an issue previewing the selected query %s"
+msgstr "Таңдалған %s сұрауын алдын ала қарау кезінде мәселе туындады"
+
+#, python-format
+msgid "There was an issue previewing the selected query. %s"
+msgstr "Таңдалған сұрауды алдын ала қарау кезінде мәселе туындады. %s"
+
+msgid "These are the datasets this filter will be applied to."
+msgstr "Бұл сүзгі осы датасеттерге қолданылады."
+
+msgid ""
+"This JSON object is generated dynamically when clicking the save or "
+"overwrite button in the dashboard view. It is exposed here for reference and"
+" for power users who may want to alter specific parameters."
+msgstr ""
+"Бұл JSON нысаны дашборд көрінісінде сақтау немесе қайта жазу түймесін "
+"басқанда динамикалық түрде жасалады. Ол мұнда анықтама үшін және нақты "
+"параметрлерді өзгерткісі келетін тәжірибелі пайдаланушылар үшін берілген."
+
+#, python-format
+msgid "This action will permanently delete %s."
+msgstr "Бұл әрекет %s біржола жояды."
+
+msgid "This action will permanently delete the group."
+msgstr "Бұл әрекет топты біржола жояды."
+
+msgid "This action will permanently delete the layer."
+msgstr "Бұл әрекет қабатты біржола жояды."
+
+msgid "This action will permanently delete the role."
+msgstr "Бұл әрекет рөлді біржола жояды."
+
+msgid "This action will permanently delete the saved query."
+msgstr "Бұл әрекет сақталған сұрауды біржола жояды."
+
+msgid "This action will permanently delete the template."
+msgstr "Бұл әрекет шаблонды біржола жояды."
+
+msgid "This action will permanently delete the theme."
+msgstr "Бұл әрекет тақырыпты біржола жояды."
+
+msgid "This action will permanently delete the user registration."
+msgstr "Бұл әрекет пайдаланушыны тіркеуді біржола жояды."
+
+msgid "This action will permanently delete the user."
+msgstr "Бұл әрекет пайдаланушыны біржола жояды."
+
+msgid ""
+"This can be either an IP address (e.g. 127.0.0.1) or a domain name (e.g. "
+"mydatabase.com)."
+msgstr ""
+"Бұл IP мекенжай (мысалы, 127.0.0.1) немесе домен атауы (мысалы, "
+"mydatabase.com) болуы мүмкін."
+
+msgid ""
+"This chart applies cross-filters to charts whose datasets contain columns "
+"with the same name."
+msgstr ""
+"Бұл диаграмма деректер жиынында бірдей атаулы бағандары бар диаграммаларға "
+"кросс-сүзгілерді қолданады."
+
+msgid "This chart has been moved to a different filter scope."
+msgstr "Бұл диаграмма басқа сүзгі ауқымына жылжытылды."
+
+msgid "This chart is managed externally, and can't be edited in Superset"
+msgstr "Бұл диаграмма сырттай басқарылады және Superset-те өңделмейді"
+
+msgid ""
+"This chart might be incompatible with the filter (datasets don't match)"
+msgstr ""
+"Бұл диаграмма сүзгімен үйлесімсіз болуы мүмкін (датасеттер сәйкес келмейді)"
+
+msgid ""
+"This chart type is not supported when using an unsaved query as a chart "
+"source. "
+msgstr ""
+"Диаграмма көзі ретінде сақталмаған сұрауды пайдаланғанда бұл диаграмма "
+"түріне қолдау көрсетілмейді. "
+
+msgid "This column might be incompatible with current dataset"
+msgstr "Бұл баған ағымдағы датасетпен үйлесімсіз болуы мүмкін"
+
+msgid "This column must contain date/time information."
+msgstr "Бұл бағанда күн/уақыт ақпараты болуы керек."
+
+msgid ""
+"This control filters the whole chart based on the selected time range. All "
+"relative times, e.g. \"Last month\", \"Last 7 days\", \"now\", etc. are "
+"evaluated on the server using the server's local time (sans timezone). All "
+"tooltips and placeholder times are expressed in UTC (sans timezone). The "
+"timestamps are then evaluated by the database using the engine's local "
+"timezone. Note one can explicitly set the timezone per the ISO 8601 format "
+"if specifying either the start and/or end time."
+msgstr ""
+"Бұл басқару элементі таңдалған уақыт ауқымына негізделген бүкіл диаграмманы "
+"сүзгіден өткізеді. Барлық салыстырмалы уақыттар, мысалы, \"Өткен ай\", "
+"\"Соңғы 7 күн\", \"қазір\" және т.б. сервердің жергілікті уақыты (сағат "
+"белдеуінсіз) арқылы серверде бағаланады. Барлық құралдар кеңестері мен "
+"толтырғыш уақыттары UTC (сағат белдеуінсіз) түрінде көрсетіледі. Содан кейін"
+" уақыт белгілері қозғалтқыштың жергілікті уақыт белдеуін пайдаланып дерекқор"
+" арқылы бағаланады. Егер басталу және/немесе аяқталу уақытын көрсетсеңіз, "
+"ISO 8601 пішімі бойынша сағат белдеуін нақты орнатуға болатынын ескеріңіз."
+
+msgid ""
+"This controls whether the \"time_range\" field from the current\n"
+"                  view should be passed down to the chart containing the annotation data."
+msgstr ""
+"Бұл ағымдағы көріністегі \"time_range\" өрісі аннотация деректері бар "
+"диаграммаға берілуі керек пе, соны басқарады."
+
+msgid ""
+"This controls whether the time grain field from the current\n"
+"                  view should be passed down to the chart containing the annotation data."
+msgstr ""
+"Бұл ағымдағы көріністегі уақыт түйірі өрісі аннотация деректері бар "
+"диаграммаға берілуі керек пе, соны басқарады."
+
+#, python-format
+msgid ""
+"This dashboard is currently auto refreshing; the next auto refresh will be "
+"in %s."
+msgstr ""
+"Бұл дашборд қазір автоматты түрде жаңартылуда; келесі автоматты жаңарту %s "
+"ішінде болады."
+
+msgid "This dashboard is managed externally, and can't be edited in Superset"
+msgstr "Бұл дашборд сырттай басқарылады және Superset-те өңделмейді"
+
+msgid ""
+"This dashboard is not published which means it will not show up in the list "
+"of dashboards. Favorite it to see it there or access it by using the URL "
+"directly."
+msgstr ""
+"Бұл дашборд жарияланбаған, яғни ол дашбордтар тізімінде көрсетілмейді. Оны "
+"сол жерден көру үшін таңдаулыларға қосыңыз немесе тікелей URL мекенжайын "
+"пайдаланып кіріңіз."
+
+msgid ""
+"This dashboard is not published, it will not show up in the list of "
+"dashboards. Click here to publish this dashboard."
+msgstr ""
+"Бұл дашборд жарияланбаған, ол дашбордтар тізімінде көрсетілмейді. Бұл "
+"дашбордты жариялау үшін осында басыңыз."
+
+msgid "This dashboard is now hidden"
+msgstr "Бұл дашборд енді жасырын"
+
+msgid "This dashboard is now published"
+msgstr "Бұл дашборд енді жарияланды"
+
+msgid "This dashboard is published. Click to make it a draft."
+msgstr "Бұл дашборд жарияланды. Оны жоба ету үшін басыңыз."
+
+msgid ""
+"This dashboard is ready to embed. In your application, pass the following id"
+" to the SDK:"
+msgstr ""
+"Бұл дашборд ендіруге дайын. Қолданбаңызда SDK-ға келесі идентификаторды "
+"жіберіңіз:"
+
+msgid "This dashboard was saved successfully."
+msgstr "Бұл дашборд сәтті сақталды."
+
+msgid ""
+"This database does not allow for DDL/DML, but the query mutates data. Please"
+" contact your administrator for more assistance."
+msgstr ""
+"Бұл дерекқор DDL/DML үшін рұқсат бермейді, бірақ сұрау деректерді өзгертеді."
+" Қосымша көмек алу үшін әкімшіге хабарласыңыз."
+
+msgid "This database is managed externally, and can't be edited in Superset"
+msgstr "Бұл дерекқор сырттай басқарылады және Superset-те өңделмейді"
+
+msgid ""
+"This database table does not contain any data. Please select a different "
+"table."
+msgstr ""
+"Бұл дерекқор кестесінде ешқандай деректер жоқ. Басқа кестені таңдаңыз."
+
+msgid "This dataset is managed externally, and can't be edited in Superset"
+msgstr "Бұл датасет сырттай басқарылады және Superset-те өңделмейді"
+
+msgid "This defines the element to be plotted on the chart"
+msgstr "Бұл диаграммада сызылатын элементті анықтайды"
+
+msgid ""
+"This email is already associated with an account. Please choose another one."
+msgstr ""
+"Бұл электрондық пошта тіркелгімен байланыстырылған. Басқасын таңдаңыз."
+
+msgid "This feature is experimental and may change or have limitations"
+msgstr ""
+"Бұл мүмкіндік эксперименттік болып табылады және өзгеруі немесе шектеулері "
+"болуы мүмкін"
+
+msgid ""
+"This field is used as a unique identifier to attach the calculated dimension"
+" to charts. It is also used as the alias in the SQL query."
+msgstr ""
+"Бұл өріс есептелген өлшемді диаграммаларға тіркеу үшін бірегей идентификатор"
+" ретінде пайдаланылады. Ол сондай-ақ SQL сұрауында бүркеншік ат ретінде "
+"пайдаланылады."
+
+msgid ""
+"This field is used as a unique identifier to attach the metric to charts. It"
+" is also used as the alias in the SQL query."
+msgstr ""
+"Бұл өріс метриканы диаграммаларға тіркеу үшін бірегей идентификатор ретінде "
+"пайдаланылады. Ол сондай-ақ SQL сұрауында бүркеншік ат ретінде "
+"пайдаланылады."
+
+msgid "This filter already exist on the report"
+msgstr "Бұл сүзгі есепте бұрыннан бар"
+
+msgid "This filter might be incompatible with current dataset"
+msgstr "Бұл сүзгі ағымдағы датасетпен үйлесімсіз болуы мүмкін"
+
+msgid ""
+"This functionality is disabled in your environment for security reasons."
+msgstr "Бұл функция қауіпсіздік мақсатында ортаңызда өшірілген."

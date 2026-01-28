@@ -1,0 +1,502 @@
+# Licensed to the Apache Software Foundation (ASF) under one
+# or more contributor license agreements.  See the NOTICE file
+# distributed with this work for additional information
+# regarding copyright ownership.  The ASF licenses this file
+# to you under the Apache License, Version 2.0 (the
+# "License"); you may not use this file except in compliance
+# with the License.  You may obtain a copy of the License at
+#
+# http://www.apache.org/licenses/LICENSE-2.0
+# Unless required by applicable law or agreed to in writing,
+# software distributed under the License is distributed on an
+# "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY
+# KIND, either express or implied.  See the License for the
+# specific language governing permissions and limitations
+# under the License.
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2025-11-05 14:28+0300\n"
+"PO-Revision-Date: 2025-11-05 14:37+0300\n"
+"Last-Translator: TraeAI\n"
+"Language-Team: Kazakh <kk@li.org>\n"
+"Language: kk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+"Generated-By: Babel 2.17.0\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid ""
+"\n"
+"                The cumulative option allows you to see how your data accumulates over different\n"
+"                values. When enabled, the histogram bars represent the running total of frequencies\n"
+"                up to each bin. This helps you understand how likely it is to encounter values\n"
+"                below a certain point. Keep in mind that enabling cumulative doesn't change your\n"
+"                original data, it just changes the way the histogram is displayed."
+msgstr ""
+"\n"
+"                Жинақтаушы опция деректеріңіздің әртүрлі мәндер бойынша қалай жинақталатынын көруге мүмкіндік береді.\n"
+"                Іске қосылған кезде гистограмма бағандары әрбір себетке дейінгі жиіліктердің\n"
+"                жалпы сомасын көрсетеді. Бұл белгілі бір нүктеден төмен мәндерді кездестіру\n"
+"                ықтималдығын түсінуге көмектеседі. Жинақтаушы режимді қосу бастапқы деректерді\n"
+"                өзгертпейтінін, тек гистограмманың көрсетілу жолын өзгертетінін есте сақтаңыз."
+
+msgid ""
+"\n"
+"                The normalize option transforms the histogram values into proportions or\n"
+"                probabilities by dividing each bin's count by the total count of data points.\n"
+"                This normalization process ensures that the resulting values sum up to 1,\n"
+"                enabling a relative comparison of the data's distribution and providing a\n"
+"                clearer understanding of the proportion of data points within each bin."
+msgstr ""
+"\n"
+"                Нормалау опциясы гистограмма мәндерін әрбір себеттің санын деректер нүктелерінің\n"
+"                жалпы санына бөлу арқылы үлестерге немесе ықтималдықтарға түрлендіреді.\n"
+"                Бұл нормалау процесі нәтижелік мәндердің қосындысы 1-ге тең болуын қамтамасыз етеді,\n"
+"                бұл деректердің таралуын салыстырмалы түрде салыстыруға мүмкіндік береді және\n"
+"                әрбір себеттегі деректер нүктелерінің үлесін анығырақ түсінуге көмектеседі."
+
+msgid ""
+"\n"
+"                This filter was inherited from the dashboard's context.\n"
+"                It won't be saved when saving the chart.\n"
+"              "
+msgstr ""
+"\n"
+"                Бұл сүзгі дашборд контекстінен мұрагерлікпен алынды.\n"
+"                Диаграмманы сақтау кезінде ол сақталмайды.\n"
+"              "
+
+#, python-format
+msgid ""
+"\n"
+"            <p>Your report/alert was unable to be generated because of the following error: %(text)s</p>\n"
+"            <p>Please check your dashboard/chart for errors.</p>\n"
+"            <p><b><a href=\"%(url)s\">%(call_to_action)s</a></b></p>\n"
+"            "
+msgstr ""
+"\n"
+"            <p>Сіздің есебіңіз/ескертуіңіз келесі қатеге байланысты жасалмады: %(text)s</p>\n"
+"            <p>Дашбордыңызды/диаграммаңызды қателерге тексеріңіз.</p>\n"
+"            <p><b><a href=\"%(url)s\">%(call_to_action)s</a></b></p>\n"
+"            "
+
+msgid " (excluded)"
+msgstr " (алып тасталды)"
+
+msgid ""
+" Set the opacity to 0 if you do not want to override the color specified in "
+"the GeoJSON"
+msgstr ""
+" GeoJSON-да көрсетілген түсті қайта жазғыңыз келмесе, мөлдірлікті 0-ге "
+"орнатыңыз"
+
+msgid " a dashboard OR "
+msgstr " дашборд НЕМЕСЕ "
+
+msgid " a new one"
+msgstr " жаңасы"
+
+#, python-format
+msgid " at line %(line)d"
+msgstr " %(line)d жолында"
+
+msgid " expression which needs to adhere to the "
+msgstr " сәйкес келуі керек өрнек "
+
+msgid " for details."
+msgstr " мәліметтер үшін."
+
+#, python-format
+msgid " near '%(highlight)s'"
+msgstr " '%(highlight)s' жанында"
+
+msgid " source code of Superset's sandboxed parser"
+msgstr " Superset-тің оқшауланған талдаушысының бастапқы коды"
+
+msgid ""
+" standard to ensure that the lexicographical ordering\n"
+"                      coincides with the chronological ordering. If the\n"
+"                      timestamp format does not adhere to the ISO 8601 standard\n"
+"                      you will need to define an expression and type for\n"
+"                      transforming the string into a date or timestamp. Note\n"
+"                      currently time zones are not supported. If time is stored\n"
+"                      in epoch format, put `epoch_s` or `epoch_ms`. If no pattern\n"
+"                      is specified we fall back to using the optional defaults on a per\n"
+"                      database/column name level via the extra parameter."
+msgstr ""
+" лексикографиялық реттің хронологиялық ретпен сәйкес келуін қамтамасыз ету\n"
+"                      стандарты. Егер уақыт белгісінің пішімі ISO 8601 стандартына\n"
+"                      сәйкес келмесе, жолды күнге немесе уақыт белгісіне түрлендіру\n"
+"                      үшін өрнек пен түрді анықтауыңыз керек. Қазіргі уақытта уақыт\n"
+"                      белдеулеріне қолдау көрсетілмейтінін ескеріңіз. Егер уақыт epoch\n"
+"                      пішімінде сақталса, `epoch_s` немесе `epoch_ms` қойыңыз. Егер\n"
+"                      үлгі көрсетілмесе, біз қосымша параметр арқылы дерекқор/баған\n"
+"                      атауы деңгейіндегі қосымша әдепкі мәндерді қолданамыз."
+
+msgid " to add calculated columns"
+msgstr " есептелген бағандарды қосу үшін"
+
+msgid " to add metrics"
+msgstr " өлшемдерді қосу үшін"
+
+msgid " to check for details."
+msgstr " мәліметтерді тексеру үшін."
+
+msgid " to edit or add columns and metrics."
+msgstr " бағандар мен өлшемдерді өңдеу немесе қосу үшін."
+
+msgid " to mark a column as a time column"
+msgstr " бағанды уақыт бағаны ретінде белгілеу үшін"
+
+msgid " to open SQL Lab. From there you can save the query as a dataset."
+msgstr ""
+" SQL зертханасын ашу үшін. Сол жерден сұрауды деректер жиыны ретінде "
+"сақтауға болады."
+
+msgid " to see details."
+msgstr " мәліметтерді көру үшін."
+
+msgid " to visualize your data."
+msgstr " деректерді визуализациялау үшін."
+
+msgid "!= (Is not equal)"
+msgstr "!= (Тең емес)"
+
+#, python-format
+msgid "\"%s\" is now the system dark theme"
+msgstr "\"%s\" енді жүйелік қараңғы тақырып"
+
+#, python-format
+msgid "\"%s\" is now the system default theme"
+msgstr "\"%s\" енді жүйелік әдепкі тақырып"
+
+# Poedit выдает ошибку из-за ведущего символа %. Но перевод работает в
+# Superset нормально.
+#, python-format
+msgid "% calculation"
+msgstr "% есептеу"
+
+#, python-format
+msgid "% of parent"
+msgstr "аталықтың %"
+
+#, python-format
+msgid "% of total"
+msgstr "жалпының %"
+
+#, python-format
+msgid "%(dialect)s cannot be used as a data source for security reasons."
+msgstr ""
+"%(dialect)s қауіпсіздік себептері бойынша дереккөз ретінде пайдаланыла "
+"алмайды."
+
+#, python-format
+msgid "%(label)s file"
+msgstr "%(label)s файлы"
+
+#, python-format
+msgid "%(name)s.csv"
+msgstr "%(name)s.csv"
+
+#, python-format
+msgid "%(name)s.pdf"
+msgstr "%(name)s.pdf"
+
+#, python-format
+msgid "%(object)s does not exist in this database."
+msgstr "%(object)s бұл дерекқорда жоқ."
+
+#, python-format
+msgid "%(prefix)s %(title)s"
+msgstr "%(prefix)s %(title)s"
+
+#, python-format
+msgid ""
+"%(report_type)s schedule frequency exceeding limit. Please configure a "
+"schedule with a minimum interval of %(minimum_interval)d minutes per "
+"execution."
+msgstr ""
+"%(report_type)s кестесінің жиілігі шектен асып кетті. Әрбір орындау үшін ең "
+"аз %(minimum_interval)d минут аралығымен кестені конфигурациялаңыз."
+
+#, python-format
+msgid "%(rows)d rows returned"
+msgstr "%(rows)d жол қайтарылды"
+
+#, python-format
+msgid "%(suggestion)s instead of \"%(undefinedParameter)s?\""
+msgid_plural ""
+"%(firstSuggestions)s or %(lastSuggestion)s instead of "
+"\"%(undefinedParameter)s\"?"
+msgstr[0] "\"%(undefinedParameter)s\" орнына %(suggestion)s?"
+msgstr[1] ""
+"\"%(undefinedParameter)s\" орнына %(firstSuggestions)s немесе "
+"%(lastSuggestion)s?"
+msgstr[2] ""
+"\"%(undefinedParameter)s\" орнына %(firstSuggestions)s немесе "
+"%(lastSuggestion)s?"
+
+#, python-format
+msgid ""
+"%(validator)s was unable to check your query.\n"
+"Please recheck your query.\n"
+"Exception: %(ex)s"
+msgstr ""
+"%(validator)s сұрауыңызды тексере алмады.\n"
+"Сұрауыңызды қайта тексеріңіз.\n"
+"Ерекше жағдай: %(ex)s"
+
+#, python-format
+msgid "%s Error"
+msgstr "%s Қате"
+
+#, python-format
+msgid "%s PASSWORD"
+msgstr "%s ҚҰПИЯ СӨЗ"
+
+#, python-format
+msgid "%s SSH TUNNEL PASSWORD"
+msgstr "%s SSH ТУННЕЛЬ ҚҰПИЯ СӨЗІ"
+
+#, python-format
+msgid "%s SSH TUNNEL PRIVATE KEY"
+msgstr "%s SSH ТУННЕЛЬ ЖЕКЕ КІЛТІ"
+
+#, python-format
+msgid "%s SSH TUNNEL PRIVATE KEY PASSWORD"
+msgstr "%s SSH ТУННЕЛЬ ЖЕКЕ КІЛТІНІҢ ҚҰПИЯ СӨЗІ"
+
+#, python-format
+msgid "%s Selected"
+msgstr "%s Таңдалды"
+
+#, python-format
+msgid "%s Selected (%s Physical, %s Virtual)"
+msgstr "%s Таңдалды (%s Физикалық, %s Виртуалды)"
+
+#, python-format
+msgid "%s Selected (Physical)"
+msgstr "%s Таңдалды (Физикалық)"
+
+#, python-format
+msgid "%s Selected (Virtual)"
+msgstr "%s Таңдалды (Виртуалды)"
+
+#, python-format
+msgid "%s aggregates(s)"
+msgstr "%s агрегат(тар)"
+
+#, python-format
+msgid "%s column(s)"
+msgstr "%s баған(дар)"
+
+#, python-format
+msgid "%s item(s)"
+msgstr "%s элемент(тер)"
+
+#, python-format
+msgid ""
+"%s items could not be tagged because you don’t have edit permissions to all "
+"selected objects."
+msgstr ""
+"Таңдалған барлық нысандарды өңдеу рұқсаттарыңыз болмағандықтан, %s "
+"элементтер белгіленбеді."
+
+#, python-format
+msgid "%s operator(s)"
+msgstr "%s оператор(лар)"
+
+#, python-format
+msgid "%s option"
+msgid_plural "%s options"
+msgstr[0] "%s вариант"
+msgstr[1] "%s варианта"
+msgstr[2] "%s вариантов"
+
+#, python-format
+msgid "%s option(s)"
+msgstr "%s опция(лар)"
+
+#, python-format
+msgid "%s recipients"
+msgstr "%s алушылар"
+
+#, python-format
+msgid "%s record"
+msgid_plural "%s records..."
+msgstr[0] "%s жазба"
+msgstr[1] "%s жазба"
+msgstr[2] "%s жазба..."
+
+#, python-format
+msgid "%s row"
+msgid_plural "%s rows"
+msgstr[0] "%s жол"
+msgstr[1] "%s жол"
+msgstr[2] "%s жол"
+
+#, python-format
+msgid "%s saved metric(s)"
+msgstr "%s сақталған өлшем(дер)"
+
+#, python-format
+msgid "%s tab selected"
+msgstr "%s қойынды таңдалды"
+
+#, python-format
+msgid "%s updated"
+msgstr "%s жаңартылды"
+
+#, python-format
+msgid "%s%s"
+msgstr "%s%s"
+
+msgid "(Removed)"
+msgstr "(Жойылды)"
+
+msgid "(deleted or invalid type)"
+msgstr "(жойылды немесе жарамсыз түрі)"
+
+msgid "(no description, click to see stack trace)"
+msgstr "(сипаттама жоқ, стек ізін көру үшін басыңыз)"
+
+msgid "), and they become available in your SQL (example:"
+msgstr "), және олар сіздің SQL-де қолжетімді болады (мысалы:"
+
+#, python-format
+msgid ""
+"*%(name)s*\n"
+"\n"
+"    %(description)s\n"
+"\n"
+"    Error: %(text)s\n"
+"    "
+msgstr ""
+"*%(name)s*\n"
+"\n"
+"    %(description)s\n"
+"\n"
+"    Қате: %(text)s\n"
+"    "
+
+#, python-format
+msgid ""
+"*%(name)s*\n"
+"\n"
+"%(description)s\n"
+"\n"
+"<%(url)s|Explore in Superset>\n"
+"\n"
+"%(table)s\n"
+msgstr ""
+"*%(name)s*\n"
+"\n"
+"%(description)s\n"
+"\n"
+"<%(url)s|Superset-те зерттеу>\n"
+"\n"
+"%(table)s\n"
+
+#, python-format
+msgid "+ %s more"
+msgstr "+ тағы %s"
+
+msgid ", then paste the JSON below. See our"
+msgstr ", содан кейін төмендегі JSON қойыңыз. Біздің"
+
+msgid ""
+"-- Note: Unless you save your query, these tabs will NOT persist if you clear your cookies or change browsers.\n"
+"\n"
+msgstr ""
+"-- Ескертпе: Сұрауды сақтамасаңыз, кукилерді тазаласаңыз немесе браузерлерді өзгертсеңіз, бұл қойындылар САҚТАЛМАЙДЫ.\n"
+"\n"
+
+#, python-format
+msgid "... and %s others"
+msgstr "... және басқа %s"
+
+msgid "0 Selected"
+msgstr "0 таңдалды"
+
+msgid "1 calendar day frequency"
+msgstr "1 күнтізбелік күн жиілігі"
+
+msgid "1 day"
+msgstr "1 күн"
+
+msgid "1 day ago"
+msgstr "1 күн бұрын"
+
+msgid "1 hour"
+msgstr "1 сағат"
+
+msgid "1 hourly frequency"
+msgstr "1 сағаттық жиілік"
+
+msgid "1 minute"
+msgstr "1 минут"
+
+msgid "1 minutely frequency"
+msgstr "1 минуттық жиілік"
+
+msgid "1 month ago"
+msgstr "1 ай бұрын"
+
+msgid "1 month end frequency"
+msgstr "1 ай соңы жиілігі"
+
+msgid "1 month start frequency"
+msgstr "1 ай басы жиілігі"
+
+msgid "1 week"
+msgstr "1 апта"
+
+msgid "1 week ago"
+msgstr "1 апта бұрын"
+
+msgid "1 week starting Monday (freq=W-MON)"
+msgstr "Дүйсенбіден басталатын 1 апта (жиілік=W-MON)"
+
+msgid "1 week starting Sunday (freq=W-SUN)"
+msgstr "Жексенбіден басталатын 1 апта (жиілік=W-SUN)"
+
+msgid "1 year"
+msgstr "1 жыл"
+
+msgid "1 year ago"
+msgstr "1 жыл бұрын"
+
+msgid "1 year end frequency"
+msgstr "1 жыл соңы жиілігі"
+
+msgid "1 year start frequency"
+msgstr "1 жыл басы жиілігі"
+
+msgid "10 minute"
+msgstr "10 минут"
+
+msgid "10 seconds"
+msgstr "10 секунд"
+
+msgid "10/90 percentiles"
+msgstr "10/90 процентильдер"
+
+# Не переводить
+msgid "10000"
+msgstr ""
+
+msgid "104 weeks"
+msgstr "104 апта"
+
+msgid "104 weeks ago"
+msgstr "104 апта бұрын"
+
+msgid "12 hours"
+msgstr "12 сағат"
+
+msgid "15 minute"
+msgstr "15 минут"

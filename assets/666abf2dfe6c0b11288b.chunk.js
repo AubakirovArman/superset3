@@ -1,0 +1,47 @@
+(globalThis.webpackChunksuperset=globalThis.webpackChunksuperset||[]).push([[2453],{19292(e,t,a){"use strict";a.d(t,{f:()=>h});var n=a(2445),l=a(24002),r=a(21346),i=a(13291),o=a(67675),s=a(78076),d=a(30404),c=a(89795);let u=r.I4.span`
+  margin-right: ${({theme:e})=>2*e.sizeUnit}px;
+`,m=(0,n.Y)(o.F.QuestionCircleOutlined,{iconSize:"m"}),p=({show:e,onHide:t,onConfirm:a,title:l,body:r,confirmText:o=(0,i.t)("Confirm"),cancelText:p=(0,i.t)("Cancel"),confirmButtonStyle:v="primary",icon:h=m,loading:f=!1})=>(0,n.Y)(s.aF,{centered:!0,responsive:!0,onHide:t,show:e,width:"600px",title:(0,n.FD)(n.FK,{children:[(0,n.Y)(u,{children:h}),l]}),footer:(0,n.FD)(n.FK,{children:[(0,n.Y)(d.$,{buttonStyle:"secondary",onClick:t,disabled:f,children:p}),(0,n.Y)(d.$,{buttonStyle:v,onClick:a,loading:f,children:o})]}),children:"string"==typeof r?(0,n.Y)(c.o.Text,{children:r}):r});function v(e,t,a,n,l,r,i){try{var o=e[r](i),s=o.value}catch(e){a(e);return}o.done?t(s):Promise.resolve(s).then(n,l)}let h=()=>{let[e,t]=(0,l.useState)(null),[a,r]=(0,l.useState)(!1),i=(0,l.useCallback)(e=>{t(e)},[]),o=(0,l.useCallback)(()=>{a||t(null)},[a]),s=(0,l.useCallback)(()=>{var a;return(a=function*(){if(e)try{r(!0),yield e.onConfirm(),t(null)}catch(e){console.error("Confirm action failed:",e)}finally{r(!1)}},function(){var e=this,t=arguments;return new Promise(function(n,l){var r=a.apply(e,t);function i(e){v(r,n,l,i,o,"next",e)}function o(e){v(r,n,l,i,o,"throw",e)}i(void 0)})})()},[e]);return{showConfirm:i,ConfirmModal:e?(0,n.Y)(p,{show:!!e,onHide:o,onConfirm:s,title:e.title,body:e.body,confirmText:e.confirmText,cancelText:e.cancelText,confirmButtonStyle:e.confirmButtonStyle,icon:e.icon,loading:a}):null}}},24965(e,t,a){"use strict";a.d(t,{D:()=>j});var n=a(2445),l=a(24002),r=a(83401),i=a(7973),o=a(22022),s=a(94448),d=a(67675),c=a(30404),u=a(78076),m=a(19633),p=a(13291),v=a(95265),h=a(99247),f=a(94149),y=a(53618),g=a(21346),b=a(10405),w=a(61225),x=a(58561),S=a.n(x),C=a(6529),_=a(23745),Y=a(62092),$=a(72030),D=a(11454),T=a(66516),k=a(62193),N=a.n(k),F=a(37722);function O(e,t,a,n,l,r,i){try{var o=e[r](i),s=o.value}catch(e){a(e);return}o.done?t(s):Promise.resolve(s).then(n,l)}function P(e){return function(){var t=this,a=arguments;return new Promise(function(n,l){var r=e.apply(t,a);function i(e){O(r,n,l,i,o,"next",e)}function o(e){O(r,n,l,i,o,"throw",e)}i(void 0)})}}function I(){return(I=Object.assign||function(e){for(var t=1;t<arguments.length;t++){var a=arguments[t];for(var n in a)Object.prototype.hasOwnProperty.call(a,n)&&(e[n]=a[n])}return e}).apply(this,arguments)}let U=g.I4.div`
+  ${({theme:e})=>`
+    .sdm-body {
+      padding: ${4*e.sizeUnit}px ${6*e.sizeUnit}px;
+    }
+
+    .sdm-prompt {
+      margin-bottom: ${4*e.sizeUnit}px;
+      color: ${e.colorTextSecondary};
+    }
+
+    .sdm-radio-group {
+      display: flex;
+      flex-direction: column;
+      gap: ${6*e.sizeUnit}px;
+    }
+
+    .sdm-radio-option {
+      display: flex;
+      flex-direction: column;
+      gap: ${3*e.sizeUnit}px;
+    }
+
+    .sdm-radio {
+      margin: 0;
+      .ant-radio {
+        margin-right: ${2*e.sizeUnit}px;
+      }
+      .ant-radio-wrapper {
+        color: ${e.colorText};
+      }
+    }
+
+    .sdm-form-field {
+      margin-left: 0;
+      max-width: 400px;
+    }
+
+    .sdm-overwrite-msg {
+      padding: ${4*e.sizeUnit}px ${6*e.sizeUnit}px;
+      text-align: center;
+      color: ${e.colorText};
+    }
+  `}
+`,z=(0,p.t)("Untitled Dataset"),j=({visible:e,onHide:t,buttonTextOnSave:a,buttonTextOnOverwrite:g,modalDescription:x,datasource:k,openWindow:O=!0,formData:j={}})=>{let A=(0,w.d4)(e=>{var t,a;return(null==(a=e.common)||null==(t=a.conf)?void 0:t.DEFAULT_VIZ_TYPE)||y.Y.Table}),L=()=>`${(null==k?void 0:k.name)||z} ${(0,b.XV)().format("L HH:mm:ss")}`,[q,B]=(0,l.useState)(L()),[E,H]=(0,l.useState)(Y.lr.SaveNew),[K,X]=(0,l.useState)(!1),[J,M]=(0,l.useState)({}),[V,G]=(0,l.useState)(void 0),[Q,Z]=(0,l.useState)(!1),R=(0,w.d4)(e=>e.user),W=(0,w.wA)(),[ee,et]=(0,l.useState)(!1),ea=e=>{O?window.open(e,"_blank","noreferrer"):window.location.href=e},en=I({},Y.V0,j),el=(0,l.useCallback)((e="")=>P(function*(){let{userId:t}=R,a=S().encode({filters:[{col:"table_name",opr:"ct",value:e},{col:"owners",opr:"rel_m_m",value:t}],order_column:"changed_on_delta_humanized",order_direction:"desc"});return v.A.get({endpoint:`/api/v1/dataset/?q=${a}`}).then(e=>({data:e.json.result.map(e=>({value:e.table_name,label:e.table_name,datasetid:e.id,owners:e.owners})),totalCount:e.json.count}))})(),[R]),er=E===Y.lr.SaveNew&&0===q.length||E===Y.lr.OverwriteDataset&&N()(V);return(0,n.Y)(u.aF,{show:e,name:(0,p.t)("Save or Overwrite Dataset"),title:(0,n.Y)(r.r,{title:(0,p.t)("Save or Overwrite Dataset"),icon:(0,n.Y)(d.F.SaveOutlined,{}),"data-test":"save-or-overwrite-dataset-title"}),onHide:t,footer:(0,n.FD)(m.s,{align:"center",justify:"flex-end",gap:"8px",children:[(0,h.G7)(h.TO.EnableTemplateProcessing)&&(0,n.FD)("div",{style:{display:"flex",alignItems:"center"},children:[(0,n.Y)(o.Checkbox,{checked:ee,onChange:e=>{var t;return et(null!=(t=e.target.checked)&&t)}}),(0,n.Y)("span",{style:{marginLeft:"5px"},children:(0,p.t)("Include Template Parameters")})]}),E===Y.lr.SaveNew&&(0,n.Y)(c.$,{disabled:er,buttonStyle:"primary",onClick:()=>{var e,a,n,l,r;let i;Z(!0);let o=null!=(a=null==k?void 0:k.columns)?a:[];if("string"==typeof(null==k?void 0:k.templateParams)&&ee)try{let e=JSON.parse(k.templateParams);e._filters&&delete e._filters,i=JSON.stringify(e)}catch(e){i=void 0}W((0,C.createDatasource)({sql:k.sql,dbId:null!=(n=k.dbId)?n:null==k||null==(e=k.database)?void 0:e.id,catalog:null!=(l=null==k?void 0:k.catalog)?l:null,schema:null!=(r=null==k?void 0:k.schema)?r:"",templateParams:i,datasourceName:q})).then(e=>((0,F.SM)(e.id),(0,D.T)(e.id,"table",I({},en,{datasource:`${e.id}__table`},A===y.Y.Table&&{all_columns:o.map(e=>e.column_name)})))).then(e=>{Z(!1),ea((0,$.eX)(null,{[T.vX.formDataKey.name]:e})),B(L()),t()}).catch(()=>{Z(!1),(0,_.iB)((0,p.t)("An error occurred saving dataset"))})},loading:Q,children:a}),E===Y.lr.OverwriteDataset&&(0,n.FD)(n.FK,{children:[K&&(0,n.Y)(c.$,{onClick:()=>{X(!1),M({})},children:(0,p.t)("Back")}),(0,n.Y)(c.$,{className:"md",buttonStyle:"primary",onClick:()=>P(function*(){if(!K)return void X(!0);Z(!0);try{var e,a,n;let l,r,i,o,s,[,d]=yield Promise.all([(l=null==k?void 0:k.dbId,r=null==J?void 0:J.datasetid,i=null==k?void 0:k.sql,o=null==k||null==(e=k.columns)?void 0:e.map(e=>({column_name:e.column_name,type:e.type,is_dttm:e.is_dttm})),s=null==J||null==(a=J.owners)?void 0:a.map(e=>e.id),P(function*(){let e=`api/v1/dataset/${r}?override_columns=true`,t=JSON.stringify({sql:i,columns:o,owners:s,database_id:l}),a=yield v.A.put({endpoint:e,headers:{"Content-Type":"application/json"},body:t});return(0,F.SM)(r),a.json.result})()),(0,D.T)(J.datasetid,"table",I({},en,{datasource:`${J.datasetid}__table`},A===y.Y.Table&&{all_columns:null==k||null==(n=k.columns)?void 0:n.map(e=>e.column_name)}))]);Z(!1);let c=(0,$.eX)(null,{[T.vX.formDataKey.name]:d});ea(c),X(!1),B(L()),t()}catch(e){Z(!1),(0,f.h4)(e).then(e=>{W((0,_.iB)(e.error||(0,p.t)("An error occurred while overwriting the dataset")))})}})(),disabled:er,loading:Q,children:g})]})]}),children:(0,n.FD)(U,{children:[!K&&(0,n.FD)("div",{className:"sdm-body",children:[x&&(0,n.Y)("div",{className:"sdm-prompt",children:x}),(0,n.FD)(i.s.Group,{onChange:e=>{H(Number(e.target.value))},value:E,className:"sdm-radio-group",children:[(0,n.FD)("div",{className:"sdm-radio-option",children:[(0,n.Y)(i.s,{className:"sdm-radio",value:1,children:(0,p.t)("Save as new")}),(0,n.Y)("div",{className:"sdm-form-field",children:(0,n.Y)(o.Input,{value:q,onChange:e=>{B(e.target.value)},disabled:1!==E,placeholder:(0,p.t)("Dataset name")})})]}),(0,n.FD)("div",{className:"sdm-radio-option",children:[(0,n.Y)(i.s,{className:"sdm-radio",value:2,children:(0,p.t)("Overwrite existing")}),(0,n.Y)("div",{className:"sdm-form-field",children:(0,n.Y)(s.A,{allowClear:!0,showSearch:!0,placeholder:(0,p.t)("Select or type dataset name"),ariaLabel:(0,p.t)("Existing dataset"),onChange:(e,t)=>{M(t),G(e)},options:e=>el(e),value:V,filterOption:(e,t)=>t.value.toLowerCase().includes(e.toLowerCase()),disabled:2!==E,getPopupContainer:()=>document.body})})]})]})]}),K&&(0,n.Y)("div",{className:"sdm-overwrite-msg",children:(0,p.t)("Are you sure you want to overwrite this dataset?")})]})})}},51728(e,t,a){"use strict";a.d(t,{F:()=>o});var n=a(2445),l=a(34813),r=a(30404);function i(){return(i=Object.assign||function(e){for(var t=1;t<arguments.length;t++){var a=arguments[t];for(var n in a)Object.prototype.hasOwnProperty.call(a,n)&&(e[n]=a[n])}return e}).apply(this,arguments)}let o=({children:e=null,className:t="",onClick:a=()=>void 0,placement:o="top",style:s={},tooltip:d=null,mouseEnterDelay:c=.3,mouseLeaveDelay:u=.15})=>{let m=(0,n.Y)(r.$,{onClick:a,style:i({padding:0},s),buttonStyle:"link",className:`IconTooltip ${t}`,children:e});return d?(0,n.Y)(l.m,{id:"tooltip",title:d,placement:o,mouseEnterDelay:c,mouseLeaveDelay:u,children:m}):m}},57645(e,t,a){"use strict";a.d(t,{l:()=>n});let n=e=>{var t;let a="number"==typeof e.version;return{columns:e.columns||[],name:e.datasource_name||e.name||"Untitled",dbId:(null==(t=e.database)?void 0:t.id)||e.dbId||0,sql:e.sql||"",catalog:e.catalog||null,schema:e.schema||null,templateParams:a&&e.templateParams||null}}},63560(e,t,a){var n=a(73170);e.exports=function(e,t,a){return null==e?e:n(e,t,a)}}}]);

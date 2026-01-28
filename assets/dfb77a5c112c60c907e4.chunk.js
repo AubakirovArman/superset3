@@ -1,0 +1,86 @@
+"use strict";(globalThis.webpackChunksuperset=globalThis.webpackChunksuperset||[]).push([[3060],{3084(e,t,r){r.d(t,{Au:()=>o,I8:()=>l,J:()=>d,l6:()=>s});var i=r(95265),n=r(91362);let a=(e,t,r)=>{let i=`/api/v1/dashboard/${e}/filter_state`;return t&&(i=i.concat(`/${t}`)),r&&(i=i.concat(`?tab_id=${r}`)),i},s=(e,t,r,s)=>i.A.put({endpoint:a(e,r,s),jsonPayload:{value:t}}).then(e=>e.json.message).catch(e=>(n.A.error(e),null)),o=(e,t,r)=>i.A.post({endpoint:a(e,void 0,r),jsonPayload:{value:t}}).then(e=>e.json.key).catch(e=>(n.A.error(e),null)),l=(e,t)=>i.A.get({endpoint:a(e,t)}).then(({json:e})=>JSON.parse(e.value)).catch(e=>(n.A.error(e),null)),d=e=>i.A.get({endpoint:`/api/v1/dashboard/permalink/${e}`}).then(({json:e})=>e).catch(e=>(n.A.error(e),null))},17383(e,t,r){r.d(t,{A:()=>a});var i=r(13291),n=r(99974);let a=[{value:n.It,label:(0,i.t)("Small"),className:"header-style-option header-small"},{value:n.W9,label:(0,i.t)("Medium"),className:"header-style-option header-medium"},{value:n.GY,label:(0,i.t)("Large"),className:"header-style-option header-large"}]},30313(e,t,r){r.d(t,{A:()=>a});var i=r(13291),n=r(99974);let a=[{value:n.kn,label:(0,i.t)("Transparent"),className:"background--transparent"},{value:n.X0,label:(0,i.t)("Solid"),className:"background--white"}]},34214(e,t,r){r.d(t,{A:()=>i});function i(e){let t,r="CssEditor-css",i=document.head||document.getElementsByTagName("head")[0],n=document.querySelector(`.${r}`)||((t=document.createElement("style")).className=r,t.type="text/css",t);return"styleSheet"in n?n.styleSheet.cssText=e:n.innerHTML=e,i.appendChild(n),function(){n.remove()}}},73060(e,t,r){r.r(t),r.d(t,{DashboardPage:()=>ec,DashboardPageIdContext:()=>eo,default:()=>eh});var i=r(2445),n=r(24002),a=r(17437),s=r(61574),o=r(13291),l=r(21346),d=r(61225),u=r(10381),c=r(11960),h=r(56927),p=r(35050),b=r(21295),f=r(83560),m=r(34214),v=r(52589),g=r(78814),y=r(44730),w=r(66516),S=r(20105),O=r(76156),R=r(3084),x=r(82960),_=r(5556),E=r.n(_),C=r(2650),j=r(31545),I=r(25691);function q(e){return Object.values(e).reduce((e,t)=>(t&&t.type===I.oT&&t.meta&&t.meta.chartId&&e.push(t.meta.chartId),e),[])}var D=r(96364),T=r(52519),A=r(71830),k=r(75276);let $=[I.oT,I.xY,I.rG];var z=r(80273);function P(){return(P=Object.assign||function(e){for(var t=1;t<arguments.length;t++){var r=arguments[t];for(var i in r)Object.prototype.hasOwnProperty.call(r,i)&&(e[i]=r[i])}return e}).apply(this,arguments)}let U={actions:E().shape({addSliceToDashboard:E().func.isRequired,removeSliceFromDashboard:E().func.isRequired,triggerQuery:E().func.isRequired,logEvent:E().func.isRequired,clearDataMaskState:E().func.isRequired}).isRequired,dashboardId:E().number.isRequired,editMode:E().bool,isPublished:E().bool,hasUnsavedChanges:E().bool,slices:E().objectOf(D.VE).isRequired,activeFilters:E().object.isRequired,chartConfiguration:E().object,datasources:E().object.isRequired,ownDataCharts:E().object.isRequired,layout:E().object.isRequired,impressionId:E().string.isRequired,timeout:E().number,userId:E().string,children:E().node};class F extends n.PureComponent{static onBeforeUnload(e){e?window.addEventListener("beforeunload",F.unload):window.removeEventListener("beforeunload",F.unload)}static unload(){let e=(0,o.t)("You have unsaved changes.");return window.event.returnValue=e,e}componentDidMount(){let e=(0,j.Ay)(),{editMode:t,isPublished:r,layout:i}=this.props,n={is_soft_navigation:T.Vy.timeOriginOffset>0,is_edit_mode:t,mount_duration:T.Vy.getTimestamp(),is_empty:!Object.values(i).some(({type:e})=>e&&$.includes(e)),is_published:r,bootstrap_data_length:e.length},a=(0,k.A)();a&&(n.target_id=a),this.props.actions.logEvent(T.es,n),"hidden"===document.visibilityState&&(this.visibilityEventData={start_offset:T.Vy.getTimestamp(),ts:new Date().getTime()}),window.addEventListener("visibilitychange",this.onVisibilityChange),this.applyCharts()}componentDidUpdate(e){this.applyCharts();let t=q(e.layout),r=q(this.props.layout);e.dashboardId===this.props.dashboardId&&(t.length<r.length?r.filter(e=>-1===t.indexOf(e)).forEach(e=>{var t;return this.props.actions.addSliceToDashboard(e,(t=this.props.layout,Object.values(t).find(t=>t&&t.type===I.oT&&t.meta&&t.meta.chartId===e)))}):t.length>r.length&&t.filter(e=>-1===r.indexOf(e)).forEach(e=>this.props.actions.removeSliceFromDashboard(e)))}applyCharts(){let{activeFilters:e,ownDataCharts:t,chartConfiguration:r,hasUnsavedChanges:i,editMode:n}=this.props,{appliedFilters:a,appliedOwnDataCharts:s}=this;r&&(n||(0,A.r$)(s,t,{ignoreUndefined:!0})&&(0,A.r$)(a,e,{ignoreUndefined:!0})||this.applyFilters(),i?F.onBeforeUnload(!0):F.onBeforeUnload(!1))}componentWillUnmount(){window.removeEventListener("visibilitychange",this.onVisibilityChange),this.props.actions.clearDataMaskState(),this.props.actions.clearAllChartStates()}onVisibilityChange(){if("hidden"===document.visibilityState)this.visibilityEventData={start_offset:T.Vy.getTimestamp(),ts:new Date().getTime()};else if("visible"===document.visibilityState){let e=this.visibilityEventData.start_offset;this.props.actions.logEvent(T.Xj,P({},this.visibilityEventData,{duration:T.Vy.getTimestamp()-e}))}}applyFilters(){var e;let t,r,i,{appliedFilters:n}=this,{activeFilters:a,ownDataCharts:s,slices:o}=this.props,l=Object.keys(a),d=Object.keys(n),u=new Set(l.concat(d)),c=(e=this.appliedOwnDataCharts,t=Object.keys(s),i=(r=Object.keys(e),[...t.filter(e=>!r.includes(e)),...r.filter(e=>!t.includes(e))]).filter(t=>s[t]||e[t]),new Set([...t,...r]).forEach(t=>{(0,A.r$)(s[t],e[t])||i.push(t)}),[...new Set(i)]);[...u].forEach(e=>{if(!l.includes(e)&&d.includes(e))c.push(...(0,z.z)(e,n[e],o));else if(d.includes(e)){if((0,A.r$)(n[e].values,a[e].values,{ignoreUndefined:!0})||c.push(...(0,z.z)(e,a[e],o)),!(0,A.r$)(n[e].scope,a[e].scope)){let t=(a[e].scope||[]).concat(n[e].scope||[]);c.push(...t)}}else c.push(...(0,z.z)(e,a[e],o))}),this.refreshCharts([...new Set(c)]),this.appliedFilters=a,this.appliedOwnDataCharts=s}refreshCharts(e){e.forEach(e=>{this.props.actions.triggerQuery(!0,e)})}render(){return this.context.loading?(0,i.Y)(h.R,{}):this.props.children}constructor(e){var t,r;super(e),this.appliedFilters=null!=(t=e.activeFilters)?t:{},this.appliedOwnDataCharts=null!=(r=e.ownDataCharts)?r:{},this.onVisibilityChange=this.onVisibilityChange.bind(this)}}F.contextType=C.bf,F.propTypes=U,F.defaultProps={timeout:60,userId:""};var M=r(19119),V=r(8546),Y=r(83237);let N=(0,d.Ng)(function(e){var t,r,i;let{datasources:n,sliceEntities:a,dashboardInfo:s,dashboardState:o,dashboardLayout:l,impressionId:d}=e;return{timeout:null==(r=s.common)||null==(t=r.conf)?void 0:t.SUPERSET_WEBSERVER_TIMEOUT,userId:s.userId,dashboardId:s.id,editMode:o.editMode,isPublished:o.isPublished,hasUnsavedChanges:o.hasUnsavedChanges,datasources:n,chartConfiguration:null==(i=s.metadata)?void 0:i.chart_configuration,slices:a.slices,layout:l.present,impressionId:d}},function(e){return{actions:(0,x.zH)({setDatasources:f.nC,clearDataMaskState:Y.V9,clearAllChartStates:O.vP,addSliceToDashboard:O.ft,removeSliceFromDashboard:O.Hg,triggerQuery:M.triggerQuery,logEvent:V.logEvent},e)}})(F);var L=r(99661);function H(e,t,r,i,n,a,s){try{var o=e[a](s),l=o.value}catch(e){r(e);return}o.done?t(l):Promise.resolve(l).then(i,n)}function B({children:e,themeId:t}){let r=(0,L.w)(),[a,s]=(0,n.useState)(null);return((0,n.useEffect)(()=>{if(t){var e;(e=function*(){try{let e=yield r.createDashboardThemeProvider(String(t));s(e)}catch(e){console.error("Failed to load dashboard theme:",e),s(null)}},function(){var t=this,r=arguments;return new Promise(function(i,n){var a=e.apply(t,r);function s(e){H(a,i,n,s,o,"next",e)}function o(e){H(a,i,n,s,o,"throw",e)}s(void 0)})})()}else s(null)},[t,r]),t)?a?(0,i.Y)(a.SupersetThemeProvider,{children:e}):(0,i.Y)(h.R,{}):(0,i.Y)(i.FK,{children:e})}var W=r(43561),X=r(44383),Q=r.n(X),K=r(71086),G=r.n(K),J=r(6175);function Z(){return(Z=Object.assign||function(e){for(var t=1;t<arguments.length;t++){var r=arguments[t];for(var i in r)Object.prototype.hasOwnProperty.call(r,i)&&(e[i]=r[i])}return e}).apply(this,arguments)}let ee={},et=()=>{let e=(0,y.Gq)(y.Hh.DashboardExploreContext,{});return G()(e,e=>!e.isRedundant)},er=(e,t)=>{let r=et();(0,y.SO)(y.Hh.DashboardExploreContext,Z({},r,{[e]:Z({},t,{dashboardPageId:e})}))},ei=(0,u.Mz)([e=>e.dashboardInfo.metadata,e=>e.dashboardInfo.id,e=>{var t;return null==(t=e.dashboardState)?void 0:t.colorScheme},e=>{var t;return null==(t=e.nativeFilters)?void 0:t.filters},e=>e.dataMask,e=>{var t;return(null==(t=e.dashboardState)?void 0:t.sliceIds)||[]}],(e,t,r,i,n,a)=>{let s=Object.keys(i).reduce((e,t)=>{let r=i[t];return"chartsInScope"in r&&(e[t]=Q()(r,["chartsInScope"])),e},{}),o=(0,v.R)({chartConfiguration:(null==e?void 0:e.chart_configuration)||ee,nativeFilters:i,dataMask:n,allSliceIds:a});return{labelsColor:(null==e?void 0:e.label_colors)||ee,labelsColorMap:(null==e?void 0:e.map_label_colors)||ee,sharedLabelsColors:(0,J.ik)(null==e?void 0:e.shared_label_colors),colorScheme:r,chartConfiguration:(null==e?void 0:e.chart_configuration)||ee,nativeFilters:s,dataMask:n,dashboardId:t,filterBoxFilters:(0,g.ug)(),activeFilters:o}}),en=({dashboardPageId:e})=>{let t=(0,d.d4)(ei);return(0,n.useEffect)(()=>(er(e,t),()=>{er(e,Z({},t,{isRedundant:!0}))}),[t,e]),null};function ea(e,t,r,i,n,a,s){try{var o=e[a](s),l=o.value}catch(e){r(e);return}o.done?t(l):Promise.resolve(l).then(i,n)}function es(){return(es=Object.assign||function(e){for(var t=1;t<arguments.length;t++){var r=arguments[t];for(var i in r)Object.prototype.hasOwnProperty.call(r,i)&&(e[i]=r[i])}return e}).apply(this,arguments)}let eo=(0,n.createContext)(""),el=(0,n.lazy)(()=>Promise.all([r.e(7596),r.e(5850),r.e(1494),r.e(683),r.e(5200),r.e(5765),r.e(4225),r.e(266),r.e(7570),r.e(4838),r.e(7684),r.e(5182),r.e(3062),r.e(7564),r.e(5711),r.e(5026)]).then(r.bind(r,40304))),ed=(0,u.Mz)(e=>e.dataMask,e=>(0,v.W)(e,"ownState")),eu=(0,u.Mz)([e=>{var t;return null==(t=e.dashboardInfo.metadata)?void 0:t.chart_configuration},e=>e.nativeFilters.filters,e=>e.dataMask,e=>e.dashboardState.sliceIds],(e,t,r,i)=>es({},(0,g.ug)(),(0,v.R)({chartConfiguration:e,nativeFilters:t,dataMask:r,allSliceIds:i}))),ec=({idOrSlug:e})=>{var t;let r=(0,l.DP)(),u=(0,d.wA)(),v=(0,s.W6)(),g=(0,n.useMemo)(()=>(0,W.Ak)(),[]),x=(0,d.d4)(({dashboardInfo:e})=>e&&Object.keys(e).length>0),_=(0,d.d4)(e=>e.dashboardInfo.theme),{addDangerToast:E}=(0,c.Yf)(),{result:C,error:j}=(0,p.MZ)(e),{result:I,error:q}=(0,p.DT)(e),{result:D,error:T,status:A}=(0,p.RO)(e),k=(0,n.useRef)(!1),$=j||q,z=!!(C&&I),{dashboard_title:P,id:U=0}=C||{},F=(0,d.d4)(e=>e.dashboardInfo.css)||(null==C?void 0:C.css);(0,n.useEffect)(()=>{let e=()=>{let e=et();(0,y.SO)(y.Hh.DashboardExploreContext,es({},e,{[g]:es({},e[g],{isRedundant:!0})}))};return window.addEventListener("beforeunload",e),()=>{window.removeEventListener("beforeunload",e)}},[g]),(0,n.useEffect)(()=>{u((0,O.wh)(A))},[u,A]),(0,n.useEffect)(()=>{var e;U&&(e=function*(){let e,t,r,i=(0,S.P3)(w.vX.permalinkKey),n=(0,S.P3)(w.vX.nativeFiltersKey),a=(0,S.P3)(w.vX.nativeFilters),s=n||{};if(i){let n=yield(0,R.J)(i);(null==n?void 0:n.state)&&({dataMask:s,activeTabs:e,chartStates:t,anchor:r}=n.state)}else n&&(s=yield(0,R.I8)(U,n));return a&&(s=a),z&&(k.current||(k.current=!0),u((0,b.M)({history:v,dashboard:C,charts:I,activeTabs:e,dataMask:s,chartStates:t})),r&&setTimeout(()=>{let e=document.getElementById(r);e&&e.scrollIntoView({behavior:"smooth"})},0)),null},function(){var t=this,r=arguments;return new Promise(function(i,n){var a=e.apply(t,r);function s(e){ea(a,i,n,s,o,"next",e)}function o(e){ea(a,i,n,s,o,"throw",e)}s(void 0)})})()},[z]),(0,n.useEffect)(()=>(P&&(document.title=P),()=>{document.title="Superset"}),[P]),(0,n.useEffect)(()=>"string"==typeof F?(0,m.A)(F):()=>{},[F]),(0,n.useEffect)(()=>{T?E((0,o.t)("Error loading chart datasources. Filters may not work correctly.")):u((0,f.nC)(D))},[E,D,T,u]);let M=(0,d.d4)(ed),V=(0,d.d4)(eu);if($)throw $;let Y=(0,n.useMemo)(()=>[(0,a.AH)`
+  .filter-card-tooltip {
+    &.ant-tooltip-placement-bottom {
+      padding-top: 0;
+      & .ant-tooltip-arrow {
+        top: -13px;
+      }
+    }
+  }
+`,(0,a.AH)`
+  body {
+    h1 {
+      font-weight: ${r.fontWeightStrong};
+      line-height: 1.4;
+      font-size: ${r.fontSizeXXL}px;
+      letter-spacing: -0.2px;
+      margin-top: ${3*r.sizeUnit}px;
+      margin-bottom: ${3*r.sizeUnit}px;
+    }
+
+    h2 {
+      font-weight: ${r.fontWeightStrong};
+      line-height: 1.4;
+      font-size: ${r.fontSizeXL}px;
+      margin-top: ${3*r.sizeUnit}px;
+      margin-bottom: ${2*r.sizeUnit}px;
+    }
+
+    h3,
+    h4,
+    h5,
+    h6 {
+      font-weight: ${r.fontWeightStrong};
+      line-height: 1.4;
+      font-size: ${r.fontSizeLG}px;
+      letter-spacing: 0.2px;
+      margin-top: ${2*r.sizeUnit}px;
+      margin-bottom: ${r.sizeUnit}px;
+    }
+  }
+`,(0,a.AH)`
+  .ant-dropdown-menu.chart-context-menu {
+    min-width: ${43*r.sizeUnit}px;
+  }
+  .ant-dropdown-menu-submenu.chart-context-submenu {
+    max-width: ${60*r.sizeUnit}px;
+    min-width: ${40*r.sizeUnit}px;
+  }
+`,(0,a.AH)`
+  a,
+  .ant-tabs-tabpane,
+  .ant-tabs-tab-btn,
+  .superset-button,
+  .superset-button.ant-dropdown-trigger,
+  .header-controls span {
+    &:focus-visible {
+      box-shadow: 0 0 0 2px ${r.colorPrimaryText};
+      border-radius: ${r.borderRadius}px;
+      outline: none;
+      text-decoration: none;
+    }
+    &:not(
+      .superset-button,
+      .ant-menu-item,
+      a,
+      .fave-unfave-icon,
+      .ant-tabs-tabpane,
+      .header-controls span
+    ) {
+      &:focus-visible {
+        padding: ${r.sizeUnit/2}px;
+      }
+    }
+  }
+`,(0,a.AH)`
+  .header-title a {
+    margin: ${r.sizeUnit/2}px;
+    padding: ${r.sizeUnit/2}px;
+  }
+  .header-controls {
+    &,
+    &:hover {
+      margin-top: ${r.sizeUnit}px;
+    }
+  }
+`],[r]);if($)throw $;let L=(0,n.useMemo)(()=>(0,i.Y)(el,{}),[]);return(0,i.FD)(i.FK,{children:[(0,i.Y)(a.mL,{styles:[Y]}),z&&x?(0,i.FD)(i.FK,{children:[(0,i.Y)(en,{dashboardPageId:g}),(0,i.Y)(eo.Provider,{value:g,children:(0,i.Y)(B,{themeId:void 0!==_?null==_?void 0:_.id:null==C||null==(t=C.theme)?void 0:t.id,children:(0,i.Y)(N,{activeFilters:V,ownDataCharts:M,children:L})})})]}):(0,i.Y)(h.R,{})]})},eh=ec},80273(e,t,r){r.d(t,{d:()=>s,z:()=>a});var i=r(46295);function n(e,t){return e.length===Object.keys(t).length}function a(e,t,r){var a;let s=[],o=Object.keys(r).includes(e)&&(0,i.Ub)(t),l=Array.isArray(t.scope)?t.scope:null!=(a=t.chartsInScope)?a:[];return o&&(s=function(e,t,r){if(!t[e])return[];let i=[...r.filter(t=>String(t)!==e),Number(e)],a=new Set(r);return Object.values(t).reduce((r,s)=>(s.slice_id===Number(e)||(n(i,t)?r.push(s.slice_id):a.has(s.slice_id)&&r.push(s.slice_id)),r),[])}(e,r,l)),(!o||(0,i.ve)(t)||(0,i.qQ)(t))&&(s=function(e,t){if(n(t,e))return Object.keys(e).map(Number);let r=new Set(t);return Object.values(e).reduce((e,t)=>(r.has(t.slice_id)&&e.push(t.slice_id),e),[])}(r,l)),s}function s(e,t){var r;let{chartsInScope:i,targets:n}=e;if(Array.isArray(i))return i;let a=null==n||null==(r=n[0])?void 0:r.datasetId;if(!a)return[];let s=String(a);return Object.values(t).filter(e=>{let t=e.datasource;return!!t&&String(t).split("__")[0]===s}).map(e=>e.slice_id)}},96364(e,t,r){let i;r.d(t,{VE:()=>c,d2:()=>h,nB:()=>d,tb:()=>u});var n=r(5556),a=r.n(n),s=r(25691),o=r(30313),l=r(17383);let d=a().shape({id:a().string.isRequired,type:a().oneOf(Object.values(s.Ay)).isRequired,parents:a().arrayOf(a().string),children:a().arrayOf(a().string),meta:a().shape({width:a().number,height:a().number,headerSize:a().oneOf(l.A.map(e=>e.value)),background:a().oneOf(o.A.map(e=>e.value)),chartId:a().number})}),u=a().shape({id:a().number.isRequired,chartAlert:a().string,chartStatus:a().string,chartUpdateEndTime:a().number,chartUpdateStartTime:a().number,latestQueryFormData:a().object,queryController:a().shape({abort:a().func}),queriesResponse:a().arrayOf(a().object),triggerQuery:a().bool,lastRendered:a().number}),c=a().shape({slice_id:a().number.isRequired,slice_url:a().string.isRequired,slice_name:a().string.isRequired,datasource:a().string,datasource_name:a().string,datasource_link:a().string,changed_on:a().number.isRequired,modified:a().string,viz_type:a().string.isRequired,description:a().string,description_markeddown:a().string,owners:a().arrayOf(a().string)}),h=a().shape({chartId:a().number.isRequired,componentId:a().string.isRequired,filterName:a().string.isRequired,datasourceId:a().string.isRequired,directPathToFilter:a().arrayOf(a().string).isRequired,isDateFilter:a().bool.isRequired,isInstantFilter:a().bool.isRequired,columns:a().object,labels:a().object,scopes:a().object});a().shape({sliceIds:a().arrayOf(a().number),expandedSlices:a().object,editMode:a().bool,isPublished:a().bool,colorNamespace:a().string,colorScheme:a().string,updatedColorScheme:a().bool,hasUnsavedChanges:a().bool}),a().shape({id:a().number,metadata:a().object,slug:a().string,dash_edit_perm:a().bool,dash_save_perm:a().bool,common:a().object,userId:a().string});let p=a().shape({value:a().oneOfType([a().number,a().string]).isRequired,label:a().string.isRequired}),b={value:a().oneOfType([a().number,a().string]).isRequired,label:a().string.isRequired,children:a().arrayOf(a().oneOfType([a().shape((i=()=>b,()=>i().apply(void 0,arguments))),p]))};a().oneOfType([a().shape(b),p])}}]);

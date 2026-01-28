@@ -1,0 +1,505 @@
+#
+msgid ""
+msgstr ""
+
+msgid "Report Schedule execution got an unexpected error."
+msgstr "Есеп кестесін орындау кезінде күтпеген қате орын алды."
+
+msgid "Report Schedule is still working, refusing to re-compute."
+msgstr "Есеп кестесі әлі жұмыс істеп тұр, қайта есептеуден бас тартылды."
+
+msgid "Report Schedule log prune failed."
+msgstr "Есеп кестесі журналын тазалау сәтсіз аяқталды."
+
+msgid "Report Schedule not found."
+msgstr "Есеп кестесі табылмады."
+
+msgid "Report Schedule parameters are invalid."
+msgstr "Есеп кестесінің параметрлері жарамсыз."
+
+msgid "Report Schedule reached a working timeout."
+msgstr "Есеп кестесі жұмыс уақытының шегіне жетті."
+
+msgid "Report Schedule state not found"
+msgstr "Есеп кестесінің күйі табылмады"
+
+msgid "Report a bug"
+msgstr "Қате туралы хабарлау"
+
+msgid "Report contents"
+msgstr "Есеп мазмұны"
+
+msgid "Report failed"
+msgstr "Есеп сәтсіз аяқталды"
+
+msgid "Report is active"
+msgstr "Есеп белсенді"
+
+msgid "Report name"
+msgstr "Есеп атауы"
+
+msgid "Report schedule client error"
+msgstr "Есеп кестесінің клиенттік қатесі"
+
+msgid "Report schedule system error"
+msgstr "Есеп кестесінің жүйелік қатесі"
+
+msgid "Report schedule unexpected error"
+msgstr "Есеп кестесінің күтпеген қатесі"
+
+msgid "Report sending"
+msgstr "Есеп жіберілуде"
+
+msgid "Report sent"
+msgstr "Есеп жіберілді"
+
+msgid "Report updated"
+msgstr "Есеп жаңартылды"
+
+msgid "Reports"
+msgstr "Есептер"
+
+msgid "Repulsion"
+msgstr "Итеру"
+
+msgid "Repulsion strength between nodes"
+msgstr "Түйіндер арасындағы итеру күші"
+
+msgid "Request Access"
+msgstr "Қолжетімділікті сұрау"
+
+#, python-format
+msgid "Request is incorrect: %(error)s"
+msgstr "Сұрау дұрыс емес: %(error)s"
+
+msgid "Request is not JSON"
+msgstr "Сұрау JSON емес"
+
+msgid "Request missing data field."
+msgstr "Сұрауда деректер өрісі жетіспейді."
+
+msgid "Request timed out"
+msgstr "Сұрау уақыты өтті"
+
+msgid "Required"
+msgstr "Міндетті"
+
+msgid "Required control values have been removed"
+msgstr "Міндетті басқару мәндері жойылды"
+
+msgid "Resample"
+msgstr "Қайта іріктеу"
+
+msgid "Resample method should be in "
+msgstr "Қайта іріктеу әдісі мыналардың бірі болуы керек: "
+
+msgid "Resample operation requires DatetimeIndex"
+msgstr "Қайта іріктеу операциясы DatetimeIndex талап етеді"
+
+msgid "Reset"
+msgstr "Қайтару"
+
+msgid "Reset Columns"
+msgstr "Бағандарды қайтару"
+
+msgid "Reset columns"
+msgstr "Бағандарды қайтару"
+
+msgid "Reset my password"
+msgstr "Құпия сөзді қалпына келтіру"
+
+msgid "Reset password"
+msgstr "Құпия сөзді қалпына келтіру"
+
+msgid "Reset state"
+msgstr "Күйді қайтару"
+
+msgid "Resource already has an attached report."
+msgstr "Ресурста тіркелген есеп бар."
+
+msgid "Resource was not found."
+msgstr "Ресурс табылмады."
+
+msgid "Restore filter"
+msgstr "Сүзгіні қалпына келтіру"
+
+msgid "Results"
+msgstr "Нәтижелер"
+
+#, python-format
+msgid "Results %s"
+msgstr "Нәтижелер %s"
+
+msgid "Results backend is not configured."
+msgstr "Нәтижелер бэкенді бапталмаған."
+
+msgid "Results backend needed for asynchronous queries is not configured."
+msgstr "Асинхронды сұраулар үшін қажет нәтижелер бэкенді бапталмаған."
+
+msgid "Retry fetching results"
+msgstr "Нәтижелерді алуды қайталап көру"
+
+msgid "Return to specific datetime."
+msgstr "Белгілі бір күнге/уақытқа оралу."
+
+msgid "Reverse Lat & Long"
+msgstr "Ендік пен бойлықты ауыстыру"
+
+msgid "Reverse lat/long "
+msgstr "Ендік/бойлықты ауыстыру "
+
+msgid "Rich Tooltip"
+msgstr "Кеңейтілген кеңес"
+
+msgid "Rich tooltip"
+msgstr "Кеңейтілген кеңес"
+
+msgid "Right"
+msgstr "Оң жақ"
+
+msgid "Right Axis Format"
+msgstr "Оң жақ ось пішімі"
+
+msgid "Right Axis Metric"
+msgstr "Оң жақ ось өлшемі"
+
+msgid "Right axis metric"
+msgstr "Оң жақ ось өлшемі"
+
+msgid "Right to Left"
+msgstr "Оңнан солға"
+
+msgid "Right value"
+msgstr "Оң жақ мән"
+
+msgid "Right-click on a dimension value to drill to detail by that value."
+msgstr ""
+"Сол мән бойынша егжей-тегжейлі қарау үшін өлшем мәнін оң жақ түймемен "
+"басыңыз."
+
+msgid "Role"
+msgstr "Рөл"
+
+msgid "Role Name"
+msgstr "Рөл атауы"
+
+msgid "Role name is required"
+msgstr "Рөл атауы қажет"
+
+msgid "Roles"
+msgstr "Рөлдер"
+
+msgid ""
+"Roles is a list which defines access to the dashboard. Granting a role "
+"access to a dashboard will bypass dataset level checks. If no roles are "
+"defined, regular access permissions apply."
+msgstr ""
+"Рөлдер - бұл дашбордқа қолжетімділікті анықтайтын тізім. Дашбордқа рөлдік "
+"қолжетімділік беру деректер жиыны деңгейіндегі тексерулерді айналып өтеді. "
+"Егер рөлдер анықталмаса, қалыпты қолжетімділік рұқсаттары қолданылады."
+
+msgid ""
+"Roles is a list which defines access to the dashboard. Granting a role "
+"access to a dashboard will bypass dataset level checks.If no roles are "
+"defined, regular access permissions apply."
+msgstr ""
+"Рөлдер - бұл дашбордқа қолжетімділікті анықтайтын тізім. Дашбордқа рөлдік "
+"қолжетімділік беру деректер жиыны деңгейіндегі тексерулерді айналып өтеді. "
+"Егер рөлдер анықталмаса, қалыпты қолжетімділік рұқсаттары қолданылады."
+
+msgid "Rolling Function"
+msgstr "Сырғымалы функция"
+
+msgid "Rolling Window"
+msgstr "Сырғымалы терезе"
+
+msgid "Rolling function"
+msgstr "Сырғымалы функция"
+
+msgid "Rolling window"
+msgstr "Сырғымалы терезе"
+
+msgid "Root certificate"
+msgstr "Түбірлік сертификат"
+
+msgid "Root node id"
+msgstr "Түбірлік түйін ID"
+
+msgid "Rose Type"
+msgstr "Роза түрі"
+
+msgid "Rotate x axis label"
+msgstr "X осінің белгісін бұру"
+
+msgid "Rotate y axis label"
+msgstr "Y осінің белгісін бұру"
+
+msgid "Rotation to apply to words in the cloud"
+msgstr "Бұлттағы сөздерге қолданылатын бұру"
+
+msgid "Round cap"
+msgstr "Дөңгелек қақпақ"
+
+msgid "Row"
+msgstr "Жол"
+
+msgid "Row Level Security"
+msgstr "Жол деңгейіндегі қауіпсіздік"
+
+msgid ""
+"Row Limit: percentages are calculated based on the subset of data retrieved,"
+" respecting the row limit. All Records: Percentages are calculated based on "
+"the total dataset, ignoring the row limit."
+msgstr ""
+"Жол шегі: пайыздар жол шегін ескере отырып, алынған деректер ішкі жиыны "
+"негізінде есептеледі. Барлық жазбалар: Пайыздар жол шегін елемей, жалпы "
+"деректер жиыны негізінде есептеледі."
+
+msgid ""
+"Row containing the headers to use as column names (0 is first line of data)."
+msgstr ""
+"Баған атаулары ретінде пайдаланылатын тақырыптары бар жол (0 - деректердің "
+"бірінші жолы)."
+
+msgid "Row height"
+msgstr "Жол биіктігі"
+
+msgid "Row limit"
+msgstr "Жол шегі"
+
+msgid "Rows"
+msgstr "Жолдар"
+
+msgid "Rows per page, 0 means no pagination"
+msgstr "Бір беттегі жолдар, 0 - бетке бөлу жоқ дегенді білдіреді"
+
+msgid "Rows subtotal position"
+msgstr "Жолдардың аралық қорытынды орны"
+
+msgid "Rows to read"
+msgstr "Оқылатын жолдар"
+
+msgid "Rule"
+msgstr "Ереже"
+
+msgid "Rule Name"
+msgstr "Ереже атауы"
+
+msgid "Rule added"
+msgstr "Ереже қосылды"
+
+msgid "Run"
+msgstr "Орындау"
+
+msgid "Run a query to display query history"
+msgstr "Сұрау тарихын көрсету үшін сұрауды орындаңыз"
+
+msgid "Run a query to display results"
+msgstr "Нәтижелерді көрсету үшін сұрауды орындаңыз"
+
+msgid "Run current query"
+msgstr "Ағымдағы сұрауды орындау"
+
+msgid "Run in SQL Lab"
+msgstr "SQL Lab-та орындау"
+
+msgid "Run query"
+msgstr "Сұрауды орындау"
+
+msgid "Run query (Ctrl + Return)"
+msgstr "Сұрауды орындау (Ctrl + Return)"
+
+msgid "Run query in a new tab"
+msgstr "Сұрауды жаңа қойындыда орындау"
+
+msgid "Run selection"
+msgstr "Таңдалғанды орындау"
+
+msgid "Running"
+msgstr "Орындалуда"
+
+#, python-format
+msgid "Running block %(block_num)s out of %(block_count)s"
+msgstr "%(block_count)s блоктан %(block_num)s блогы орындалуда"
+
+msgid "SAT"
+msgstr "СБ"
+
+msgid "SEP"
+msgstr "ҚЫР"
+
+msgid "SQL"
+msgstr "SQL"
+
+msgid "SQL Lab"
+msgstr "SQL Lab"
+
+msgid "SQL Lab queries"
+msgstr "SQL Lab сұраулары"
+
+#, python-format
+msgid ""
+"SQL Lab uses your browser's local storage to store queries and results.\n"
+"Currently, you are using %(currentUsage)s KB out of %(maxStorage)d KB storage space.\n"
+"To keep SQL Lab from crashing, please delete some query tabs.\n"
+"You can re-access these queries by using the Save feature before you delete the tab.\n"
+"Note that you will need to close other SQL Lab windows before you do this."
+msgstr ""
+"SQL Lab сұраулар мен нәтижелерді сақтау үшін браузеріңіздің жергілікті қоймасын пайдаланады.\n"
+"Қазіргі уақытта сіз %(maxStorage)d КБ сақтау орнының %(currentUsage)s КБ пайдаланып отырсыз.\n"
+"SQL Lab істен шықпауы үшін кейбір сұрау қойындыларын жойыңыз.\n"
+"Қойындыны жоймас бұрын Сақтау мүмкіндігін пайдаланып, бұл сұрауларға қайта қол жеткізе аласыз.\n"
+"Мұны жасамас бұрын басқа SQL Lab терезелерін жабу қажет екенін ескеріңіз."
+
+msgid "SQL Query"
+msgstr "SQL сұрауы"
+
+msgid "SQL expression"
+msgstr "SQL өрнегі"
+
+msgid "SQL query"
+msgstr "SQL сұрауы"
+
+msgid "SQL was formatted"
+msgstr "SQL пішімделді"
+
+msgid "SQLAlchemy URI"
+msgstr "SQLAlchemy URI"
+
+msgid "SSH Host"
+msgstr "SSH хосты"
+
+msgid "SSH Password"
+msgstr "SSH құпия сөзі"
+
+msgid "SSH Port"
+msgstr "SSH порты"
+
+msgid "SSH Tunnel"
+msgstr "SSH туннелі"
+
+msgid "SSH Tunnel configuration parameters"
+msgstr "SSH туннелінің конфигурация параметрлері"
+
+msgid "SSH Tunnel could not be deleted."
+msgstr "SSH туннелі жойылмады."
+
+msgid "SSH Tunnel could not be updated."
+msgstr "SSH туннелі жаңартылмады."
+
+msgid "SSH Tunnel not found."
+msgstr "SSH туннелі табылмады."
+
+msgid "SSH Tunnel parameters are invalid."
+msgstr "SSH туннелінің параметрлері жарамсыз."
+
+msgid "SSH Tunneling is not enabled"
+msgstr "SSH туннельдеу қосылмаған"
+
+msgid "SSL Mode \"require\" will be used."
+msgstr "\"require\" SSL режимі қолданылады."
+
+#, python-format
+msgid "STEP %(stepCurr)s OF %(stepLast)s"
+msgstr "%(stepLast)s ҚАДАМНЫҢ %(stepCurr)s"
+
+msgid "STRING"
+msgstr "STRING"
+
+msgid "SUN"
+msgstr "ЖК"
+
+msgid "Sample Standard Deviation"
+msgstr "Үлгілік стандартты ауытқу"
+
+msgid "Sample Variance"
+msgstr "Үлгілік дисперсия"
+
+msgid "Samples"
+msgstr "Үлгілер"
+
+msgid "Samples for dataset could not be retrieved."
+msgstr "Деректер жиыны үшін үлгілер алынбады."
+
+msgid "Samples for datasource could not be retrieved."
+msgstr "Дереккөз үшін үлгілер алынбады."
+
+msgid "Sankey Chart"
+msgstr "Sankey диаграммасы"
+
+msgid "Satellite"
+msgstr "Спутник"
+
+msgid "Satellite Streets"
+msgstr "Спутник көшелері"
+
+msgid "Saturday"
+msgstr "Сенбі"
+
+msgid "Save"
+msgstr "Сақтау"
+
+msgid "Save & Explore"
+msgstr "Сақтау және Зерттеу"
+
+msgid "Save & go to dashboard"
+msgstr "Сақтау және дашбордқа өту"
+
+msgid "Save (Overwrite)"
+msgstr "Сақтау (Үстінен жазу)"
+
+msgid "Save as"
+msgstr "Қалай сақтау"
+
+msgid "Save as Dataset"
+msgstr "Деректер жиыны ретінде сақтау"
+
+msgid "Save as dataset"
+msgstr "Деректер жиыны ретінде сақтау"
+
+msgid "Save as new"
+msgstr "Жаңа ретінде сақтау"
+
+msgid "Save as..."
+msgstr "Қалай сақтау..."
+
+msgid "Save as:"
+msgstr "Қалай сақтау:"
+
+msgid "Save changes"
+msgstr "Өзгерістерді сақтау"
+
+msgid "Save changes to your chart?"
+msgstr "Диаграмма өзгерістерін сақтау керек пе?"
+
+msgid "Save changes to your dashboard?"
+msgstr "Дашборд өзгерістерін сақтау керек пе?"
+
+msgid "Save chart"
+msgstr "Диаграмманы сақтау"
+
+msgid "Save color breakpoint values"
+msgstr "Түс үзіліс нүктелерінің мәндерін сақтау"
+
+msgid "Save dashboard"
+msgstr "Дашбордты сақтау"
+
+msgid "Save dataset"
+msgstr "Деректер жиынын сақтау"
+
+msgid "Save for this session"
+msgstr "Осы сессия үшін сақтау"
+
+msgid "Save or Overwrite Dataset"
+msgstr "Деректер жиынын сақтау немесе үстінен жазу"
+
+msgid "Save query"
+msgstr "Сұрауды сақтау"
+
+msgid "Save this query as a virtual dataset to continue exploring"
+msgstr ""
+"Зерттеуді жалғастыру үшін бұл сұрауды виртуалды деректер жиыны ретінде "
+"сақтаңыз"
+
+msgid "Saved"
+msgstr "Сақталды"

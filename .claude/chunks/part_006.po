@@ -1,0 +1,506 @@
+#
+msgid ""
+msgstr ""
+
+msgid "Category"
+msgstr "Санат"
+
+msgid "Category Name"
+msgstr "Санат атауы"
+
+msgid "Category and Percentage"
+msgstr "Санат және пайыз"
+
+msgid "Category and Value"
+msgstr "Санат және мән"
+
+msgid "Category name"
+msgstr "Санат атауы"
+
+msgid "Category of target nodes"
+msgstr "Мақсатты түйіндер санаты"
+
+msgid "Category, Value and Percentage"
+msgstr "Санат, мән және пайыз"
+
+msgid "Cell Padding"
+msgstr "Ұяшық шегі"
+
+msgid "Cell Radius"
+msgstr "Ұяшық радиусы"
+
+msgid "Cell Size"
+msgstr "Ұяшық өлшемі"
+
+msgid "Cell content"
+msgstr "Ұяшық мазмұны"
+
+msgid "Cell layout & styling"
+msgstr "Ұяшық орналасуы және стилі"
+
+msgid "Cell limit"
+msgstr "Ұяшық шегі"
+
+msgid "Cell title template"
+msgstr "Ұяшық тақырыбының үлгісі"
+
+msgid "Centroid (Longitude and Latitude): "
+msgstr "Центроид (Бойлық және Ендік): "
+
+msgid "Certification"
+msgstr "Сертификаттау"
+
+msgid "Certification and additional settings"
+msgstr "Сертификаттау және қосымша параметрлер"
+
+msgid "Certification details"
+msgstr "Сертификаттау мәліметтері"
+
+msgid "Certified"
+msgstr "Сертификатталған"
+
+msgid "Certified By"
+msgstr "Кім сертификаттады"
+
+msgid "Certified by"
+msgstr "Кім сертификаттады"
+
+#, python-format
+msgid "Certified by %s"
+msgstr "Сертификаттаған: %s"
+
+msgid "Change order of columns."
+msgstr "Бағандар ретін өзгерту."
+
+msgid "Change order of rows."
+msgstr "Жолдар ретін өзгерту."
+
+msgid "Changed by"
+msgstr "Өзгерткен"
+
+msgid "Changed on"
+msgstr "Өзгертілген күні"
+
+msgid "Changes saved."
+msgstr "Өзгерістер сақталды."
+
+msgid "Changes the sort value of the items in the legend only"
+msgstr "Тек шартты белгілердегі элементтердің сұрыптау мәнін өзгертеді"
+
+msgid "Changing one or more of these dashboards is forbidden"
+msgstr "Осы дашбордтардың біреуін немесе бірнешеуін өзгертуге тыйым салынады"
+
+msgid ""
+"Changing the dataset may break the chart if the chart relies on columns or "
+"metadata that does not exist in the target dataset"
+msgstr ""
+"Деректер жиынын өзгерту диаграмманы бұзуы мүмкін, егер диаграмма мақсатты "
+"деректер жиынында жоқ бағандарға немесе метадеректерге сүйенсе"
+
+msgid ""
+"Changing these settings will affect all charts using this dataset, including"
+" charts owned by other people."
+msgstr ""
+"Бұл параметрлерді өзгерту осы деректер жиынын пайдаланатын барлық "
+"диаграммаларға, соның ішінде басқа адамдарға тиесілі диаграммаларға әсер "
+"етеді."
+
+msgid "Changing this Dashboard is forbidden"
+msgstr "Бұл дашбордты өзгертуге тыйым салынады"
+
+msgid "Changing this chart is forbidden"
+msgstr "Бұл диаграмманы өзгертуге тыйым салынады"
+
+msgid "Changing this control takes effect instantly"
+msgstr "Бұл басқару элементін өзгерту бірден күшіне енеді"
+
+msgid "Changing this dataset is forbidden"
+msgstr "Бұл деректер жиынын өзгертуге тыйым салынады"
+
+msgid "Changing this dataset is forbidden."
+msgstr "Бұл деректер жиынын өзгертуге тыйым салынады."
+
+msgid "Changing this datasource is forbidden"
+msgstr "Бұл дереккөзді өзгертуге тыйым салынады"
+
+msgid "Changing this report is forbidden"
+msgstr "Бұл есепті өзгертуге тыйым салынады"
+
+msgid "Character to interpret as decimal point"
+msgstr "Ондық нүкте ретінде түсіндірілетін таңба"
+
+msgid "Chart"
+msgstr "Диаграмма"
+
+#, python-format
+msgid "Chart %(id)s not found"
+msgstr "Диаграмма %(id)s табылмады"
+
+#, fuzzy
+msgid "Chart Customization"
+msgstr "Диаграмманы баптау"
+
+#, fuzzy, python-format
+msgid "Chart Customization (%d)"
+msgstr "Диаграмманы баптау (%d)"
+
+#, python-format
+msgid "Chart Data: %s"
+msgstr "Диаграмма деректері: %s"
+
+msgid "Chart ID"
+msgstr "Диаграмма ID"
+
+msgid "Chart Options"
+msgstr "Диаграмма параметрлері"
+
+msgid "Chart Orientation"
+msgstr "Диаграмма бағдары"
+
+#, python-format
+msgid "Chart Owner: %s"
+msgid_plural "Chart Owners: %s"
+msgstr[0] "Владелец диаграммы: %s"
+msgstr[1] "Владельцы диаграммы: %s"
+msgstr[2] "Владельцы диаграммы: %s"
+
+msgid "Chart Source"
+msgstr "Диаграмма көзі"
+
+msgid "Chart Title"
+msgstr "Диаграмма тақырыбы"
+
+msgid "Chart Type"
+msgstr "Диаграмма түрі"
+
+#, python-format
+msgid "Chart [%s] has been overwritten"
+msgstr "Диаграмма [%s] қайта жазылды"
+
+#, python-format
+msgid "Chart [%s] has been saved"
+msgstr "Диаграмма [%s] сақталды"
+
+#, python-format
+msgid "Chart [%s] was added to dashboard [%s]"
+msgstr "Диаграмма [%s] дашбордқа [%s] қосылды"
+
+msgid "Chart cache timeout"
+msgstr "Диаграмма кэшінің күту уақыты"
+
+msgid "Chart changes"
+msgstr "Диаграмма өзгерістері"
+
+msgid "Chart could not be created."
+msgstr "Диаграмма жасалмады."
+
+msgid "Chart could not be updated."
+msgstr "Диаграмма жаңартылмады."
+
+#, fuzzy
+msgid "Chart customization"
+msgstr "Диаграмманы баптау"
+
+msgid "Chart does not exist"
+msgstr "Диаграмма жоқ"
+
+msgid "Chart has no query context saved. Please save the chart again."
+msgstr ""
+"Диаграммада сақталған сұрау контексті жоқ. Диаграмманы қайта сақтаңыз."
+
+msgid "Chart height"
+msgstr "Диаграмма биіктігі"
+
+msgid "Chart imported"
+msgstr "Диаграмма импортталды"
+
+msgid "Chart name"
+msgstr "Диаграмма атауы"
+
+msgid "Chart name is required"
+msgstr "Диаграмма атауы қажет"
+
+msgid "Chart not found"
+msgstr "Диаграмма табылмады"
+
+msgid "Chart options"
+msgstr "Диаграмма параметрлері"
+
+msgid "Chart owners"
+msgstr "Диаграмма иелері"
+
+msgid "Chart parameters are invalid."
+msgstr "Диаграмма параметрлері жарамсыз."
+
+msgid "Chart properties"
+msgstr "Диаграмма қасиеттері"
+
+msgid "Chart properties updated"
+msgstr "Диаграмма қасиеттері жаңартылды"
+
+msgid "Chart size"
+msgstr "Диаграмма өлшемі"
+
+msgid "Chart title"
+msgstr "Диаграмма тақырыбы"
+
+msgid "Chart type"
+msgstr "Диаграмма түрі"
+
+msgid "Chart type requires a dataset"
+msgstr "Диаграмма түрі деректер жиынын қажет етеді"
+
+msgid "Chart width"
+msgstr "Диаграмма ені"
+
+msgid "Charts"
+msgstr "Диаграммалар"
+
+msgid "Charts could not be deleted."
+msgstr "Диаграммаларды жою мүмкін болмады."
+
+msgid "Charts per row"
+msgstr "Бір жолдағы диаграммалар"
+
+msgid "Check for sorting ascending"
+msgstr "Өсу ретімен сұрыптау үшін белгілеңіз"
+
+msgid ""
+"Check if the Rose Chart should use segment area instead of segment radius "
+"for proportioning"
+msgstr ""
+"Роза диаграммасы пропорциялау үшін сегмент радиусының орнына сегмент аймағын"
+" пайдалану керектігін тексеріңіз"
+
+msgid "Check out this chart in dashboard:"
+msgstr "Бұл диаграмманы дашбордта қараңыз:"
+
+msgid "Check out this chart: "
+msgstr "Бұл диаграмманы қараңыз: "
+
+msgid "Check out this dashboard: "
+msgstr "Бұл дашбордты қараңыз: "
+
+msgid "Check to force date partitions to have the same height"
+msgstr "Күн бөлімдерінің биіктігі бірдей болуын мәжбүрлеу үшін белгілеңіз"
+
+msgid "Child label position"
+msgstr "Еншілес белгінің орны"
+
+msgid "Choice of [Label] must be present in [Group By]"
+msgstr "[Белгі] таңдауы [Топтастыру] ішінде болуы керек"
+
+msgid "Choice of [Point Radius] must be present in [Group By]"
+msgstr "[Нүкте радиусы] таңдауы [Топтастыру] ішінде болуы керек"
+
+msgid "Choose a chart for displaying on the map"
+msgstr "Картада көрсету үшін диаграмманы таңдаңыз"
+
+msgid "Choose a chart or dashboard not both"
+msgstr "Диаграмманы немесе дашбордты таңдаңыз, екеуін емес"
+
+msgid "Choose a database..."
+msgstr "Дерекқорды таңдаңыз..."
+
+msgid "Choose a dataset"
+msgstr "Деректер жиынын таңдаңыз"
+
+msgid "Choose a delimiter"
+msgstr "Ажыратқышты таңдаңыз"
+
+msgid "Choose a metric for right axis"
+msgstr "Оң жақ ось үшін өлшемді таңдаңыз"
+
+msgid "Choose a number format"
+msgstr "Сан пішімін таңдаңыз"
+
+msgid "Choose a source"
+msgstr "Дереккөзді таңдаңыз"
+
+msgid "Choose a target"
+msgstr "Мақсатты таңдаңыз"
+
+msgid "Choose already exists"
+msgstr "Бар болса таңдаңыз"
+
+msgid "Choose chart type"
+msgstr "Диаграмма түрін таңдаңыз"
+
+msgid "Choose columns to be parsed as dates"
+msgstr "Күндер ретінде талданатын бағандарды таңдаңыз"
+
+msgid "Choose columns to read"
+msgstr "Оқылатын бағандарды таңдаңыз"
+
+msgid ""
+"Choose from existing dashboard filters and select a value to refine your "
+"report results."
+msgstr ""
+"Бар дашборд сүзгілерінен таңдап, есеп нәтижелерін нақтылау үшін мәнді "
+"таңдаңыз."
+
+msgid "Choose how many X-Axis labels to show"
+msgstr "Көрсетілетін X осі белгілерінің санын таңдаңыз"
+
+msgid "Choose index column"
+msgstr "Индекс бағанын таңдаңыз"
+
+msgid "Choose notification method and recipients."
+msgstr "Хабарландыру әдісін және алушыларды таңдаңыз."
+
+#, python-format
+msgid "Choose numbers between %(min)s and %(max)s"
+msgstr "%(min)s және %(max)s арасындағы сандарды таңдаңыз"
+
+msgid "Choose one of the available databases from the panel on the left."
+msgstr "Сол жақтағы панельден қолжетімді дерекқорлардың бірін таңдаңыз."
+
+msgid "Choose one of the available databases on the left panel."
+msgstr "Сол жақ панельдегі қолжетімді дерекқорлардың бірін таңдаңыз."
+
+msgid "Choose sheet name"
+msgstr "Парақ атауын таңдаңыз"
+
+msgid "Choose the annotation layer type"
+msgstr "Аннотация қабатының түрін таңдаңыз"
+
+msgid "Choose the format for legend values"
+msgstr "Шартты белгілер мәндерінің пішімін таңдаңыз"
+
+msgid "Choose the position of the legend"
+msgstr "Шартты белгілердің орнын таңдаңыз"
+
+msgid "Choose the source of your annotations"
+msgstr "Аннотацияларыңыздың дереккөзін таңдаңыз"
+
+msgid ""
+"Choose values that should be treated as null. Warning: Hive database "
+"supports only a single value"
+msgstr ""
+"Null ретінде қарастырылатын мәндерді таңдаңыз. Ескерту: Hive дерекқоры тек "
+"бір мәнді қолдайды"
+
+msgid ""
+"Choose whether a country should be shaded by the metric, or assigned a color"
+" based on a categorical color palette"
+msgstr ""
+"Елдің өлшем бойынша көлеңкеленуін немесе категориялық түстер палитрасы "
+"негізінде түс тағайындалуын таңдаңыз"
+
+msgid "Choose..."
+msgstr "Таңдаңыз..."
+
+msgid "Chord Diagram"
+msgstr "Хордалық диаграмма"
+
+msgid "Chosen non-numeric column"
+msgstr "Сандық емес баған таңдалды"
+
+msgid "Circle"
+msgstr "Шеңбер"
+
+msgid "Circle -> Arrow"
+msgstr "Шеңбер -> Көрсеткі"
+
+msgid "Circle -> Circle"
+msgstr "Шеңбер -> Шеңбер"
+
+msgid "Circle radar shape"
+msgstr "Дөңгелек рада пішіні"
+
+msgid "Circular"
+msgstr "Дөңгелек"
+
+msgid ""
+"Classic row-by-column spreadsheet like view of a dataset. Use tables to "
+"showcase a view into the underlying data or to show aggregated metrics."
+msgstr ""
+"Деректер жиынының классикалық жол-баған кестесі тәрізді көрінісі. Негізгі "
+"деректерді көрсету немесе жиынтық көрсеткіштерді көрсету үшін кестелерді "
+"пайдаланыңыз."
+
+msgid "Clause"
+msgstr "Талап"
+
+msgid "Clear"
+msgstr "Тазалау"
+
+msgid "Clear Sort"
+msgstr "Сұрыптауды тазалау"
+
+msgid "Clear all"
+msgstr "Барлығын тазалау"
+
+msgid "Clear all data"
+msgstr "Барлық деректерді тазалау"
+
+msgid "Clear form"
+msgstr "Пішінді тазалау"
+
+msgid "Clear local theme"
+msgstr "Жергілікті тақырыпты тазалау"
+
+msgid "Clear the selection to revert to the system default theme"
+msgstr "Жүйелік әдепкі тақырыпқа қайту үшін таңдауды тазалаңыз"
+
+msgid ""
+"Click on \"Add or Edit Filters\" option in Settings to create new dashboard "
+"filters"
+msgstr ""
+"Жаңа дашборд сүзгілерін жасау үшін Параметрлердегі \"Сүзгілерді қосу немесе "
+"өңдеу\" опциясын басыңыз"
+
+msgid ""
+"Click on \"Create chart\" button in the control panel on the left to preview"
+" a visualization or"
+msgstr ""
+"Визуализацияны алдын ала қарау үшін сол жақтағы басқару панеліндегі "
+"\"Диаграмма құру\" түймесін басыңыз немесе"
+
+msgid "Click the lock to make changes."
+msgstr "Өзгерістер енгізу үшін құлыпты басыңыз."
+
+msgid "Click the lock to prevent further changes."
+msgstr "Әрі қарай өзгертулерді болдырмау үшін құлыпты басыңыз."
+
+msgid ""
+"Click this link to switch to an alternate form that allows you to input the "
+"SQLAlchemy URL for this database manually."
+msgstr ""
+"Осы дерекқор үшін SQLAlchemy URL мекенжайын қолмен енгізуге мүмкіндік "
+"беретін балама пішінге ауысу үшін осы сілтемені басыңыз."
+
+msgid ""
+"Click this link to switch to an alternate form that exposes only the "
+"required fields needed to connect this database."
+msgstr ""
+"Осы дерекқорды қосу үшін қажетті өрістерді ғана көрсететін балама пішінге "
+"ауысу үшін осы сілтемені басыңыз."
+
+msgid "Click to add a contour"
+msgstr "Контур қосу үшін басыңыз"
+
+msgid "Click to add new breakpoint"
+msgstr "Жаңа үзіліс нүктесін қосу үшін басыңыз"
+
+msgid "Click to add new layer"
+msgstr "Жаңа қабат қосу үшін басыңыз"
+
+msgid "Click to cancel sorting"
+msgstr "Сұрыптаудан бас тарту үшін басыңыз"
+
+msgid "Click to edit"
+msgstr "Өңдеу үшін басыңыз"
+
+#, python-format
+msgid "Click to edit %s."
+msgstr "%s өңдеу үшін басыңыз."
+
+msgid "Click to edit chart."
+msgstr "Диаграмманы өңдеу үшін басыңыз."
+
+msgid "Click to edit label"
+msgstr "Белгіні өңдеу үшін басыңыз"
+
+msgid "Click to favorite/unfavorite"
+msgstr "Таңдаулыларға қосу/алу үшін басыңыз"

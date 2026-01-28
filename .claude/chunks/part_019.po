@@ -1,0 +1,498 @@
+#
+msgid ""
+msgstr ""
+
+msgid "Point Radius Scale"
+msgstr "Нүкте радиусының шкаласы"
+
+msgid "Point Radius Unit"
+msgstr "Нүкте радиусының өлшем бірлігі"
+
+msgid "Point Size"
+msgstr "Нүкте өлшемі"
+
+msgid "Point Unit"
+msgstr "Нүкте өлшем бірлігі"
+
+msgid "Point to your spatial columns"
+msgstr "Кеңістіктік бағандарды көрсетіңіз"
+
+msgid "Points"
+msgstr "Нүктелер"
+
+msgid "Points and clusters will update as the viewport is being changed"
+msgstr "Көру аймағы өзгерген сайын нүктелер мен кластерлер жаңартылады"
+
+msgid "Polygon Column"
+msgstr "Полигон бағаны"
+
+msgid "Polygon Encoding"
+msgstr "Полигонды кодтау"
+
+msgid "Polygon Settings"
+msgstr "Полигон параметрлері"
+
+msgid "Polyline"
+msgstr "Сынық сызық"
+
+msgid "Populate \"Default value\" to enable this control"
+msgstr "Бұл басқару элементін қосу үшін \"Әдепкі мән\" өрісін толтырыңыз"
+
+msgid "Port"
+msgstr "Порт"
+
+#, python-format
+msgid "Port %(port)s on hostname \"%(hostname)s\" refused the connection."
+msgstr "\"%(hostname)s\" хостындағы %(port)s порты қосылудан бас тартты."
+
+msgid "Port out of range 0-65535"
+msgstr "Порт 0-65535 ауқымынан тыс"
+
+msgid "Position JSON"
+msgstr "Орын (JSON)"
+
+msgid "Position of child node label on tree"
+msgstr "Ағаштағы еншілес түйін белгісінің орны"
+
+msgid "Position of column level subtotal"
+msgstr "Баған деңгейіндегі аралық қорытындының орны"
+
+msgid "Position of intermediate node label on tree"
+msgstr "Ағаштағы аралық түйін белгісінің орны"
+
+msgid "Position of row level subtotal"
+msgstr "Жол деңгейіндегі аралық қорытындының орны"
+
+msgid "Powered by Apache Superset"
+msgstr "Apache Superset негізінде"
+
+msgid "Pre-filter"
+msgstr "Алдын ала сүзу"
+
+msgid "Pre-filter available values"
+msgstr "Қолжетімді мәндерді алдын ала сүзу"
+
+msgid "Pre-filter is required"
+msgstr "Алдын ала сүзу қажет"
+
+msgid "Predictive"
+msgstr "Болжамды"
+
+msgid "Predictive Analytics"
+msgstr "Болжамды аналитика"
+
+msgid "Prefix"
+msgstr "Префикс"
+
+msgid "Prefix or suffix"
+msgstr "Префикс немесе суффикс"
+
+msgid "Preview"
+msgstr "Алдын ала қарау"
+
+msgid "Preview uploaded file"
+msgstr "Жүктелген файлды алдын ала қарау"
+
+msgid "Previous"
+msgstr "Алдыңғы"
+
+msgid "Previous Line"
+msgstr "Алдыңғы жол"
+
+msgid "Primary"
+msgstr "Бастапқы"
+
+msgid "Primary Metric"
+msgstr "Негізгі өлшем"
+
+msgid "Primary key"
+msgstr "Бастапқы кілт"
+
+msgid "Primary or secondary y-axis"
+msgstr "Бастапқы немесе қосалқы y осі"
+
+msgid "Primary y-axis Bounds"
+msgstr "Бастапқы y осінің шекаралары"
+
+msgid "Primary y-axis format"
+msgstr "Бастапқы y осінің пішімі"
+
+msgid "Private Channels (Bot in channel)"
+msgstr "Жеке арналар (арнадағы бот)"
+
+msgid "Private Key"
+msgstr "Жеке кілт"
+
+msgid "Private Key & Password"
+msgstr "Жеке кілт және құпия сөз"
+
+msgid "Private Key Password"
+msgstr "Жеке кілт құпия сөзі"
+
+msgid "Proceed"
+msgstr "Жалғастыру"
+
+msgid "Progress"
+msgstr "Прогресс"
+
+msgid "Progressive"
+msgstr "Прогрессивті"
+
+msgid "Project Id"
+msgstr "Жоба ID"
+
+msgid "Proportional"
+msgstr "Пропорционалды"
+
+msgid "Published"
+msgstr "Жарияланған"
+
+msgid "Purple"
+msgstr "Күлгін"
+
+msgid "Put labels outside"
+msgstr "Белгілерді сыртқа шығару"
+
+msgid "Put the labels outside of the pie?"
+msgstr "Белгілерді дөңгелек диаграмманың сыртына шығару керек пе?"
+
+msgid "Put your code here"
+msgstr "Кодыңызды осында енгізіңіз"
+
+msgid "Python datetime string pattern"
+msgstr "Python datetime жол үлгісі"
+
+msgid "Quarter"
+msgstr "Тоқсан"
+
+#, python-format
+msgid "Quarters %s"
+msgstr "%s тоқсан"
+
+msgid "Queries"
+msgstr "Сұраулар"
+
+msgid "Query"
+msgstr "Сұрау"
+
+#, python-format
+msgid "Query %s: %s"
+msgstr "Сұрау %s: %s"
+
+msgid "Query A"
+msgstr "A сұрауы"
+
+msgid "Query B"
+msgstr "B сұрауы"
+
+msgid "Query History"
+msgstr "Сұраулар тарихы"
+
+msgid "Query cannot be loaded."
+msgstr "Сұрау жүктелмеді."
+
+msgid "Query data in SQL Lab"
+msgstr "SQL Lab-та деректерді сұрау"
+
+msgid "Query does not exist"
+msgstr "Сұрау жоқ"
+
+msgid "Query history"
+msgstr "Сұраулар тарихы"
+
+msgid "Query imported"
+msgstr "Сұрау импортталды"
+
+msgid "Query in a new tab"
+msgstr "Жаңа қойындыдағы сұрау"
+
+msgid "Query is too complex and takes too long to run."
+msgstr "Сұрау тым күрделі және орындалуы тым көп уақытты алады."
+
+msgid "Query mode"
+msgstr "Сұрау режимі"
+
+msgid "Query name"
+msgstr "Сұрау атауы"
+
+msgid "Query preview"
+msgstr "Сұрауды алдын ала қарау"
+
+msgid "Query was stopped"
+msgstr "Сұрау тоқтатылды"
+
+msgid "Query was stopped."
+msgstr "Сұрау тоқтатылды."
+
+msgid "RGB Color"
+msgstr "RGB түсі"
+
+msgid "RLS Rule not found."
+msgstr "RLS ережесі табылмады."
+
+msgid "RLS rules could not be deleted."
+msgstr "RLS ережелері жойылмады."
+
+msgid "Radar"
+msgstr "Радар"
+
+msgid "Radar Chart"
+msgstr "Радар диаграммасы"
+
+msgid "Radar render type, whether to display 'circle' shape."
+msgstr "Радарды көрсету түрі, 'шеңбер' пішінін көрсету керек пе."
+
+msgid "Radial"
+msgstr "Радиалды"
+
+msgid "Radius"
+msgstr "Радиус"
+
+msgid "Radius in kilometers"
+msgstr "Километрмен радиус"
+
+msgid "Radius in meters"
+msgstr "Метрмен радиус"
+
+msgid "Radius in miles"
+msgstr "Мильмен радиус"
+
+msgid "Range"
+msgstr "Ауқым"
+
+msgid "Range Inputs"
+msgstr "Ауқымды енгізу өрістері"
+
+msgid "Range Type"
+msgstr "Ауқым түрі"
+
+msgid "Range filter"
+msgstr "Ауқым сүзгісі"
+
+msgid "Range filter plugin using AntD"
+msgstr "AntD қолданатын ауқым сүзгі плагині"
+
+msgid "Range labels"
+msgstr "Ауқым белгілері"
+
+msgid "Range type"
+msgstr "Ауқым түрі"
+
+msgid "Ranges"
+msgstr "Ауқымдар"
+
+msgid "Ranges to highlight with shading"
+msgstr "Көлеңкелеу арқылы ерекшеленетін ауқымдар"
+
+msgid "Ranking"
+msgstr "Ранжирлеу"
+
+msgid "Ratio"
+msgstr "Қатынас"
+
+msgid "Raw records"
+msgstr "Өңделмеген жазбалар"
+
+msgid "Recently modified"
+msgstr "Жақында өзгертілген"
+
+msgid "Recents"
+msgstr "Соңғылар"
+
+msgid "Recipients are separated by \",\" or \";\""
+msgstr "Алушылар \",\" немесе \";\" арқылы бөлінеді"
+
+msgid "Rectangle"
+msgstr "Тіктөртбұрыш"
+
+msgid "Recurring (every)"
+msgstr "Қайталанатын (әрбір)"
+
+msgid "Red for increase, green for decrease"
+msgstr "Өсу үшін қызыл, кему үшін жасыл"
+
+msgid "Redo the action"
+msgstr "Әрекетті қайталау"
+
+msgid "Reduce X ticks"
+msgstr "X белгілерін азайту"
+
+msgid ""
+"Reduces the number of X-axis ticks to be rendered. If true, the x-axis will "
+"not overflow and labels may be missing. If false, a minimum width will be "
+"applied to columns and the width may overflow into an horizontal scroll."
+msgstr ""
+"Көрсетілетін X осінің белгілерін азайтады. Егер қосулы болса, x осі толып "
+"кетпейді және белгілер жоқ болуы мүмкін. Егер өшірулі болса, бағандарға "
+"минималды ен қолданылады және ені көлденең айналдыруға ауысуы мүмкін."
+
+msgid "Refer to the"
+msgstr "Сілтеме:"
+
+msgid "Referenced columns not available in DataFrame."
+msgstr "Сілтенген бағандар DataFrame-де қолжетімсіз."
+
+msgid "Referrer"
+msgstr "Реферер"
+
+msgid "Refetch results"
+msgstr "Нәтижелерді қайта алу"
+
+msgid "Refresh dashboard"
+msgstr "Дашбордты жаңарту"
+
+msgid "Refresh frequency"
+msgstr "Жаңарту жиілігі"
+
+#, python-format
+msgid "Refresh frequency must be at least %s seconds"
+msgstr "Жаңарту жиілігі кемінде %s секунд болуы керек"
+
+msgid "Refresh interval"
+msgstr "Жаңарту интервалы"
+
+msgid "Refresh interval saved"
+msgstr "Жаңарту интервалы сақталды"
+
+msgid "Refresh interval set for this session"
+msgstr "Осы сессия үшін жаңарту интервалы орнатылды"
+
+msgid "Refresh settings"
+msgstr "Жаңарту параметрлері"
+
+msgid "Refresh table schema"
+msgstr "Кесте схемасын жаңарту"
+
+msgid "Refresh the default values"
+msgstr "Әдепкі мәндерді жаңарту"
+
+msgid "Refreshing charts"
+msgstr "Диаграммалар жаңартылуда"
+
+msgid "Refreshing columns"
+msgstr "Бағандар жаңартылуда"
+
+msgid "Register"
+msgstr "Тіркелу"
+
+msgid "Registration date"
+msgstr "Тіркелген күні"
+
+msgid "Registration hash"
+msgstr "Тіркеу хеші"
+
+msgid "Regular"
+msgstr "Қалыпты"
+
+msgid ""
+"Regular filters add where clauses to queries if a user belongs to a role "
+"referenced in the filter, base filters apply filters to all queries except "
+"the roles defined in the filter, and can be used to define what users can "
+"see if no RLS filters within a filter group apply to them."
+msgstr ""
+"Қалыпты сүзгілер, егер пайдаланушы сүзгіде көрсетілген рөлге жататын болса, "
+"сұрауларға WHERE шарттарын қосады, базалық сүзгілер сүзгіде анықталған "
+"рөлдерден басқа барлық сұрауларға қолданылады және егер оларға сүзгі "
+"тобындағы RLS сүзгілері қолданылмаса, пайдаланушылар не көре алатынын "
+"анықтау үшін пайдаланылуы мүмкін."
+
+msgid "Relational"
+msgstr "Реляциялық"
+
+msgid "Relationships between community channels"
+msgstr "Қауымдастық арналары арасындағы байланыстар"
+
+msgid "Relative Date/Time"
+msgstr "Салыстырмалы Күн/Уақыт"
+
+msgid "Relative period"
+msgstr "Салыстырмалы кезең"
+
+msgid "Relative quantity"
+msgstr "Салыстырмалы мөлшер"
+
+msgid "Reload"
+msgstr "Қайта жүктеу"
+
+msgid "Remove"
+msgstr "Жою"
+
+msgid "Remove System Dark Theme"
+msgstr "Жүйелік қараңғы тақырыпты өшіру"
+
+msgid "Remove System Default Theme"
+msgstr "Жүйелік әдепкі тақырыпты өшіру"
+
+msgid "Remove as system dark theme"
+msgstr "Жүйелік қараңғы тақырып ретінде өшіру"
+
+msgid "Remove as system default theme"
+msgstr "Жүйелік әдепкі тақырып ретінде өшіру"
+
+msgid "Remove cross-filter"
+msgstr "Кросс-сүзгіні жою"
+
+msgid "Remove group by"
+msgstr "Топтауды алып тастау"
+
+msgid "Remove item"
+msgstr "Элементті жою"
+
+msgid "Remove query from log"
+msgstr "Сұрауды журналдан жою"
+
+msgid "Remove table preview"
+msgstr "Кестені алдын ала қарауды алып тастау"
+
+#, python-format
+msgid "Removed 1 column from the virtual dataset"
+msgid_plural "Removed %s columns from the virtual dataset"
+msgstr[0] "Виртуалды датасеттен 1 баған жойылды"
+msgstr[1] "Виртуалды датасеттен %s баған жойылды"
+msgstr[2] "Виртуалды датасеттен %s баған жойылды"
+
+msgid "Rename tab"
+msgstr "Қойынды атын өзгерту"
+
+msgid "Render HTML"
+msgstr "HTML көрсету"
+
+msgid "Render columns in HTML format"
+msgstr "Бағандарды HTML пішімінде көрсету"
+
+msgid ""
+"Renders table cells as HTML when applicable. For example, HTML <a> tags will"
+" be rendered as hyperlinks."
+msgstr ""
+"Қажет болған жағдайда кесте ұяшықтарын HTML ретінде көрсетеді. Мысалы, HTML "
+"<a> тегтері гиперсілтемелер ретінде көрсетіледі."
+
+msgid "Replace"
+msgstr "Ауыстыру"
+
+msgid "Report"
+msgstr "Есеп"
+
+msgid "Report Name"
+msgstr "Есеп атауы"
+
+msgid "Report Schedule could not be created."
+msgstr "Есеп кестесі жасалмады."
+
+msgid "Report Schedule could not be updated."
+msgstr "Есеп кестесі жаңартылмады."
+
+msgid "Report Schedule delete failed."
+msgstr "Есеп кестесін жою сәтсіз аяқталды."
+
+msgid "Report Schedule execution failed when generating a csv."
+msgstr "CSV генерациялау кезінде есеп кестесін орындау сәтсіз аяқталды."
+
+msgid "Report Schedule execution failed when generating a dataframe."
+msgstr "Датафрейм генерациялау кезінде есеп кестесін орындау сәтсіз аяқталды."
+
+msgid "Report Schedule execution failed when generating a pdf."
+msgstr "PDF генерациялау кезінде есеп кестесін орындау сәтсіз аяқталды."
+
+msgid "Report Schedule execution failed when generating a screenshot."
+msgstr "Скриншот генерациялау кезінде есеп кестесін орындау сәтсіз аяқталды."

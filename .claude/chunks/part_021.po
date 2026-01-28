@@ -1,0 +1,510 @@
+#
+msgid ""
+msgstr ""
+
+msgid "Saved Queries"
+msgstr "Сақталған сұраулар"
+
+msgid "Saved expressions"
+msgstr "Сақталған өрнектер"
+
+msgid "Saved metric"
+msgstr "Сақталған өлшем"
+
+msgid "Saved queries"
+msgstr "Сақталған сұраулар"
+
+msgid "Saved queries could not be deleted."
+msgstr "Сақталған сұраулар жойылмады."
+
+msgid "Saved query not found."
+msgstr "Сақталған сұрау табылмады."
+
+msgid "Saved query parameters are invalid."
+msgstr "Сақталған сұрау параметрлері жарамсыз."
+
+msgid "Saving..."
+msgstr "Сақталуда..."
+
+msgid "Scale and Move"
+msgstr "Масштабтау және Жылжыту"
+
+msgid "Scale only"
+msgstr "Тек масштабтау"
+
+msgid "Scatter"
+msgstr "Шашыраңқы"
+
+msgid "Scatter Plot"
+msgstr "Нүктелік диаграмма"
+
+msgid ""
+"Scatter Plot has the horizontal axis in linear units, and the points are "
+"connected in order. It shows a statistical relationship between two "
+"variables."
+msgstr ""
+"Нүктелік диаграммада көлденең ось сызықтық бірліктерде болады және нүктелер "
+"ретімен қосылады. Ол екі айнымалы арасындағы статистикалық байланысты "
+"көрсетеді."
+
+msgid "Schedule"
+msgstr "Кесте"
+
+msgid "Schedule a new email report"
+msgstr "Жаңа email есебін жоспарлау"
+
+msgid "Schedule query"
+msgstr "Сұрауды жоспарлау"
+
+msgid "Schedule the query periodically"
+msgstr "Сұрауды мерзімді түрде жоспарлау"
+
+msgid "Schedule type"
+msgstr "Кесте түрі"
+
+msgid "Scheduled"
+msgstr "Жоспарланған"
+
+msgid "Scheduled at (UTC)"
+msgstr "Жоспарланған уақыты (UTC)"
+
+msgid "Scheduled task executor not found"
+msgstr "Жоспарланған тапсырма орындаушысы табылмады"
+
+msgid "Schema"
+msgstr "Схема"
+
+msgid "Schema cache timeout"
+msgstr "Схема кэшінің уақыты"
+
+msgid "Schemas allowed for File upload"
+msgstr "Файл жүктеуге рұқсат етілген схемалар"
+
+msgid "Scope"
+msgstr "Ауқым"
+
+msgid "Scoping"
+msgstr "Ауқымдау"
+
+msgid "Screenshot width"
+msgstr "Скриншот ені"
+
+#, python-format
+msgid "Screenshot width must be between %(min)spx and %(max)spx"
+msgstr "Скриншот ені %(min)spx және %(max)spx арасында болуы керек"
+
+msgid "Scroll"
+msgstr "Айналдыру"
+
+msgid "Scroll down to the bottom to enable overwriting changes. "
+msgstr "Өзгертулерді қайта жазуды қосу үшін төмен қарай жылжытыңыз. "
+
+msgid "Search"
+msgstr "Іздеу"
+
+#, python-format
+msgid "Search %s records"
+msgstr "%s жазбаны іздеу"
+
+msgid "Search / Filter"
+msgstr "Іздеу / Сүзу"
+
+msgid "Search Metrics & Columns"
+msgstr "Өлшемдер мен бағандарды іздеу"
+
+msgid "Search all charts"
+msgstr "Барлық диаграммалардан іздеу"
+
+msgid "Search box"
+msgstr "Іздеу өрісі"
+
+msgid "Search by query text"
+msgstr "Сұрау мәтіні бойынша іздеу"
+
+msgid "Search columns"
+msgstr "Іздеу бағандары"
+
+msgid "Search columns..."
+msgstr "Бағандарды іздеу..."
+
+msgid "Search in filters"
+msgstr "Сүзгілерден іздеу"
+
+msgid "Search owners"
+msgstr "Иелерін іздеу"
+
+msgid "Search roles"
+msgstr "Рөлдерді іздеу"
+
+msgid "Search tags"
+msgstr "Тегтерді іздеу"
+
+msgid "Search..."
+msgstr "Іздеу..."
+
+msgid "Second"
+msgstr "Секунд"
+
+msgid "Secondary"
+msgstr "Қосалқы"
+
+msgid "Secondary Metric"
+msgstr "Қосалқы өлшем"
+
+msgid "Secondary currency format"
+msgstr "Қосалқы валюта пішімі"
+
+msgid "Secondary y-axis Bounds"
+msgstr "Қосалқы y осінің шекаралары"
+
+msgid "Secondary y-axis format"
+msgstr "Қосалқы y осінің пішімі"
+
+msgid "Secondary y-axis title"
+msgstr "Қосалқы y осінің атауы"
+
+#, python-format
+msgid "Seconds %s"
+msgstr "%s секунд"
+
+msgid "Secure extra"
+msgstr "Қосымша қауіпсіздік"
+
+msgid "Security"
+msgstr "Қауіпсіздік"
+
+#, python-format
+msgid "See all %(tableName)s"
+msgstr "Барлық %(tableName)s көру"
+
+msgid "See less"
+msgstr "Азырақ көру"
+
+msgid "See more"
+msgstr "Толығырақ көру"
+
+msgid "See query details"
+msgstr "Сұрау мәліметтерін көру"
+
+msgid "See table schema"
+msgstr "Кесте схемасын көру"
+
+msgid "Select"
+msgstr "Таңдау"
+
+msgid "Select ..."
+msgstr "Таңдау ..."
+
+msgid "Select All"
+msgstr "Барлығын таңдау"
+
+msgid "Select Column"
+msgstr "Бағанды таңдау"
+
+msgid "Select Delivery Method"
+msgstr "Жеткізу әдісін таңдау"
+
+msgid "Select Filter"
+msgstr "Сүзгіні таңдау"
+
+msgid "Select Tags"
+msgstr "Тегтерді таңдау"
+
+msgid "Select Value"
+msgstr "Мәнді таңдау"
+
+msgid "Select a CSS template"
+msgstr "CSS шаблонын таңдаңыз"
+
+msgid "Select a column"
+msgstr "Бағанды таңдаңыз"
+
+msgid "Select a dashboard"
+msgstr "Дашбордты таңдаңыз"
+
+msgid "Select a database"
+msgstr "Дерекқорды таңдаңыз"
+
+msgid "Select a database table and create dataset"
+msgstr "Дерекқор кестесін таңдап, деректер жиынын жасаңыз"
+
+msgid "Select a database table."
+msgstr "Дерекқор кестесін таңдаңыз."
+
+msgid "Select a database to connect"
+msgstr "Қосылу үшін дерекқорды таңдаңыз"
+
+msgid "Select a database to upload the file to"
+msgstr "Файлды жүктеу үшін дерекқорды таңдаңыз"
+
+msgid "Select a database to write a query"
+msgstr "Сұрау жазу үшін дерекқорды таңдаңыз"
+
+msgid "Select a dataset"
+msgstr "Деректер жиынын таңдаңыз"
+
+msgid "Select a delimiter for this data"
+msgstr "Бұл деректер үшін ажыратқышты таңдаңыз"
+
+msgid "Select a dimension"
+msgstr "Өлшемді таңдаңыз"
+
+msgid "Select a linear color scheme"
+msgstr "Сызықтық түс схемасын таңдаңыз"
+
+msgid "Select a metric to display on the right axis"
+msgstr "Оң жақ осьте көрсету үшін өлшемді таңдаңыз"
+
+msgid ""
+"Select a metric to display. You can use an aggregation function on a column "
+"or write custom SQL to create a metric."
+msgstr ""
+"Көрсету үшін өлшемді таңдаңыз. Өлшем жасау үшін бағанда агрегаттау "
+"функциясын қолдануға немесе пайдаланушы SQL жазуға болады."
+
+msgid "Select a predefined CSS template to apply to your dashboard"
+msgstr "Дашбордқа қолдану үшін алдын ала анықталған CSS шаблонын таңдаңыз"
+
+msgid "Select a schema"
+msgstr "Схеманы таңдаңыз"
+
+msgid "Select a schema if the database supports this"
+msgstr "Егер дерекқор қолдаса, схеманы таңдаңыз"
+
+msgid "Select a sheet name from the uploaded file"
+msgstr "Жүктелген файлдан парақ атын таңдаңыз"
+
+msgid "Select a tab"
+msgstr "Қойындыны таңдаңыз"
+
+msgid "Select a theme"
+msgstr "Тақырыпты таңдаңыз"
+
+msgid ""
+"Select a time grain for the visualization. The grain is the time interval "
+"represented by a single point on the chart."
+msgstr ""
+"Визуализация үшін уақыт қадамын таңдаңыз. Қадам - бұл диаграммадағы бір "
+"нүктемен көрсетілген уақыт аралығы."
+
+msgid "Select a visualization type"
+msgstr "Визуализация түрін таңдау"
+
+msgid "Select aggregate options"
+msgstr "Агрегаттау опцияларын таңдаңыз"
+
+msgid "Select all data"
+msgstr "Барлық деректерді таңдау"
+
+msgid "Select all items"
+msgstr "Барлық элементтерді таңдау"
+
+msgid "Select catalog or type to search catalogs"
+msgstr "Каталогты таңдаңыз немесе іздеу үшін теріңіз"
+
+msgid "Select channels"
+msgstr "Арналарды таңдаңыз"
+
+msgid "Select chart"
+msgstr "Диаграмманы таңдаңыз"
+
+msgid "Select chart to use"
+msgstr "Қолданылатын диаграмманы таңдаңыз"
+
+msgid "Select chart type"
+msgstr "Диаграмма түрін таңдаңыз"
+
+msgid "Select charts"
+msgstr "Диаграммаларды таңдаңыз"
+
+msgid "Select color scheme"
+msgstr "Түс схемасын таңдаңыз"
+
+msgid "Select column"
+msgstr "Бағанды таңдаңыз"
+
+msgid ""
+"Select columns that will be displayed in the table. You can multiselect "
+"columns."
+msgstr ""
+"Кестеде көрсетілетін бағандарды таңдаңыз. Бірнеше бағанды таңдауға болады."
+
+msgid "Select content type"
+msgstr "Мазмұн түрін таңдау"
+
+msgid "Select current page"
+msgstr "Ағымдағы бетті таңдау"
+
+msgid "Select dashboard"
+msgstr "Дашбордты таңдаңыз"
+
+msgid "Select dashboard to use"
+msgstr "Қолданылатын дашбордты таңдаңыз"
+
+msgid "Select dashboards"
+msgstr "Дашбордтарды таңдаңыз"
+
+msgid "Select database"
+msgstr "Дерекқорды таңдаңыз"
+
+msgid "Select database or type to search databases"
+msgstr "Дерекқорды таңдаңыз немесе іздеу үшін теріңіз"
+
+msgid ""
+"Select databases require additional fields to be completed in the Advanced "
+"tab to successfully connect the database. Learn what requirements your "
+"databases has "
+msgstr ""
+"Таңдалған дерекқорлар сәтті қосылу үшін \"Кеңейтілген\" қойындысында қосымша"
+" өрістерді толтыруды талап етеді. Дерекқорларыңыздың қандай талаптары бар "
+"екенін біліңіз "
+
+msgid "Select dataset source"
+msgstr "Деректер жиынының көзін таңдаңыз"
+
+msgid "Select dimension"
+msgstr "Өлшемді таңдаңыз"
+
+msgid "Select dimension and values"
+msgstr "Өлшем мен мәндерді таңдаңыз"
+
+msgid "Select dimension for Top N"
+msgstr "Top N үшін өлшемді таңдаңыз"
+
+msgid "Select dimension values"
+msgstr "Өлшем мәндерін таңдаңыз"
+
+msgid "Select file"
+msgstr "Файлды таңдау"
+
+msgid "Select filter"
+msgstr "Сүзгіні таңдау"
+
+msgid "Select filter plugin using AntD"
+msgstr "AntD қолданатын сүзгі плагинін таңдаңыз"
+
+msgid "Select first filter value by default"
+msgstr "Әдепкі бойынша бірінші сүзгі мәнін таңдау"
+
+msgid "Select format"
+msgstr "Пішімді таңдау"
+
+msgid "Select groups"
+msgstr "Топтарды таңдаңыз"
+
+msgid ""
+"Select one or many metrics to display, that will be displayed in the "
+"percentages of total. Percentage metrics will be calculated only from data "
+"within the row limit. You can use an aggregation function on a column or "
+"write custom SQL to create a percentage metric."
+msgstr ""
+"Жалпы пайыздық үлесте көрсетілетін бір немесе бірнеше өлшемді таңдаңыз. "
+"Пайыздық өлшемдер тек жол шегіндегі деректерден есептеледі. Пайыздық өлшемді"
+" жасау үшін бағанда агрегаттау функциясын қолдануға немесе пайдаланушы SQL "
+"жазуға болады."
+
+msgid ""
+"Select one or many metrics to display. You can use an aggregation function "
+"on a column or write custom SQL to create a metric."
+msgstr ""
+"Көрсету үшін бір немесе бірнеше өлшемді таңдаңыз. Өлшем жасау үшін бағанда "
+"агрегаттау функциясын қолдануға немесе пайдаланушы SQL жазуға болады."
+
+msgid "Select operator"
+msgstr "Операторды таңдау"
+
+msgid "Select or type a custom value..."
+msgstr "Таңдаңыз немесе мәнді енгізіңіз..."
+
+msgid "Select or type currency symbol"
+msgstr "Валюта таңбасын таңдаңыз немесе енгізіңіз"
+
+msgid "Select or type dataset name"
+msgstr "Деректер жиынының атын таңдаңыз немесе енгізіңіз"
+
+msgid "Select owners"
+msgstr "Иелерін таңдаңыз"
+
+msgid "Select page size"
+msgstr "Бет өлшемін таңдаңыз"
+
+msgid "Select roles"
+msgstr "Рөлдерді таңдаңыз"
+
+msgid "Select saved metrics"
+msgstr "Сақталған өлшемдерді таңдаңыз"
+
+msgid "Select saved queries"
+msgstr "Сақталған сұрауларды таңдаңыз"
+
+msgid "Select schema or type to search schemas"
+msgstr "Схеманы таңдаңыз немесе іздеу үшін теріңіз"
+
+msgid "Select scheme"
+msgstr "Схеманы таңдаңыз"
+
+msgid ""
+"Select shape for computing values. \"FIXED\" sets all zoom levels to the "
+"same size. \"LINEAR\" increases sizes linearly based on specified slope. "
+"\"EXP\" increases sizes exponentially based on specified exponent"
+msgstr ""
+"Мәндерді есептеу үшін пішінді таңдаңыз. \"FIXED\" барлық масштабтау "
+"деңгейлерін бірдей өлшемге орнатады. \"LINEAR\" көрсетілген еңіс негізінде "
+"өлшемдерді сызықтық түрде арттырады. \"EXP\" көрсетілген дәреже көрсеткіші "
+"негізінде өлшемдерді экспоненциалды түрде арттырады."
+
+msgid "Select subject"
+msgstr "Тақырыпты таңдаңыз"
+
+msgid "Select tab"
+msgstr "Қойындыны таңдаңыз"
+
+msgid "Select table or type to search tables"
+msgstr "Кестені таңдаңыз немесе іздеу үшін теріңіз"
+
+msgid "Select the Annotation Layer you would like to use."
+msgstr "Қолданғыңыз келетін аннотация қабатын таңдаңыз."
+
+msgid ""
+"Select the charts to which you want to apply cross-filters in this "
+"dashboard. Deselecting a chart will exclude it from being filtered when "
+"applying cross-filters from any chart on the dashboard. You can select \"All"
+" charts\" to apply cross-filters to all charts that use the same dataset or "
+"contain the same column name in the dashboard."
+msgstr ""
+"Осы дашбордта кросс-сүзгілерді қолданғыңыз келетін диаграммаларды таңдаңыз. "
+"Диаграмманы таңдаудан бас тарту оны дашбордтағы кез келген диаграммадан "
+"кросс-сүзгілерді қолдану кезінде сүзуден шығарады. Бір деректер жиынын "
+"пайдаланатын немесе дашбордта бірдей баған атауын қамтитын барлық "
+"диаграммаларға кросс-сүзгілерді қолдану үшін \"Барлық диаграммалар\" "
+"опциясын таңдауға болады."
+
+msgid ""
+"Select the charts to which you want to apply cross-filters when interacting "
+"with this chart. You can select \"All charts\" to apply filters to all "
+"charts that use the same dataset or contain the same column name in the "
+"dashboard."
+msgstr ""
+"Осы диаграммамен әрекеттесу кезінде кросс-сүзгілерді қолданғыңыз келетін "
+"диаграммаларды таңдаңыз. Бір деректер жиынын пайдаланатын немесе дашбордта "
+"бірдей баған атауын қамтитын барлық диаграммаларға сүзгілерді қолдану үшін "
+"\"Барлық диаграммалар\" опциясын таңдауға болады."
+
+msgid ""
+"Select the color used for values that indicate an increase in the chart"
+msgstr ""
+"Диаграммадағы өсуді көрсететін мәндер үшін қолданылатын түсті таңдаңыз"
+
+msgid ""
+"Select the color used for values that represent total bars in the chart"
+msgstr ""
+"Диаграммадағы жалпы бағандарды білдіретін мәндер үшін қолданылатын түсті "
+"таңдаңыз"
+
+msgid ""
+"Select the color used for values ​​that indicate a decrease in the chart."
+msgstr ""
+"Диаграммадағы кемуді көрсететін мәндер үшін қолданылатын түсті таңдаңыз."
+
+msgid "Select the dataset this group by will use"
+msgstr "Осы топтау қолданатын деректер жиынын таңдаңыз"

@@ -1,0 +1,502 @@
+#
+msgid ""
+msgstr ""
+
+msgid "Dynamic group by has a default value"
+msgstr "Динамикалық топтаудың әдепкі мәні бар"
+
+msgid "Dynamic group by name"
+msgstr "Аты бойынша динамикалық топтау"
+
+msgid "Dynamic group by value is required"
+msgstr "Динамикалық топтау мәні қажет"
+
+msgid "Dynamically search all filter values"
+msgstr "Барлық сүзгі мәндерін динамикалық іздеу"
+
+# Не переводить
+msgid "ECharts"
+msgstr "ECharts"
+
+# Не переводить
+msgid "EMAIL_REPORTS_CTA"
+msgstr "EMAIL_REPORTS_CTA"
+
+msgid "ERROR"
+msgstr "ҚАТЕ"
+
+msgid "Edge length"
+msgstr "Қырдың ұзындығы"
+
+msgid "Edge length between nodes"
+msgstr "Түйіндер арасындағы қырдың ұзындығы"
+
+msgid "Edge symbols"
+msgstr "Қыр таңбалары"
+
+msgid "Edge width"
+msgstr "Қырдың ені"
+
+msgid "Edit"
+msgstr "Өңдеу"
+
+msgid "Edit CSS template properties"
+msgstr "CSS үлгісінің қасиеттерін өңдеу"
+
+msgid "Edit Dashboard"
+msgstr "Дашбордты өңдеу"
+
+msgid "Edit Dataset "
+msgstr "Деректер жиынын өңдеу "
+
+msgid "Edit Group"
+msgstr "Топты өңдеу"
+
+msgid "Edit Log"
+msgstr "Журналды өңдеу"
+
+msgid "Edit Plugin"
+msgstr "Плагинді өңдеу"
+
+msgid "Edit Role"
+msgstr "Рөлді өңдеу"
+
+msgid "Edit Rule"
+msgstr "Ережені өңдеу"
+
+msgid "Edit Tag"
+msgstr "Тегті өңдеу"
+
+msgid "Edit User"
+msgstr "Пайдаланушыны өңдеу"
+
+msgid "Edit alert"
+msgstr "Ескертуді өңдеу"
+
+msgid "Edit annotation"
+msgstr "Аннотацияны өңдеу"
+
+msgid "Edit annotation layer"
+msgstr "Аннотация қабатын өңдеу"
+
+msgid "Edit annotation layer properties"
+msgstr "Аннотация қабатының қасиеттерін өңдеу"
+
+msgid "Edit chart"
+msgstr "Диаграмманы өңдеу"
+
+msgid "Edit chart properties"
+msgstr "Диаграмма қасиеттерін өңдеу"
+
+msgid "Edit dashboard"
+msgstr "Дашбордты өңдеу"
+
+msgid "Edit database"
+msgstr "Дерекқорды өңдеу"
+
+msgid "Edit dataset"
+msgstr "Деректер жиынын өңдеу"
+
+msgid "Edit email report"
+msgstr "Электрондық пошта есебін өңдеу"
+
+msgid "Edit formatter"
+msgstr "Пішімдеуішті өңдеу"
+
+msgid "Edit group"
+msgstr "Топты өңдеу"
+
+msgid "Edit properties"
+msgstr "Қасиеттерді өңдеу"
+
+msgid "Edit query"
+msgstr "Сұрауды өңдеу"
+
+msgid "Edit report"
+msgstr "Есепті өңдеу"
+
+msgid "Edit role"
+msgstr "Рөлді өңдеу"
+
+msgid "Edit tag"
+msgstr "Тегті өңдеу"
+
+msgid "Edit template"
+msgstr "Үлгіні өңдеу"
+
+msgid "Edit template parameters"
+msgstr "Үлгі параметрлерін өңдеу"
+
+msgid "Edit the dashboard"
+msgstr "Дашбордты өңдеу"
+
+msgid "Edit theme"
+msgstr "Тақырыпты өңдеу"
+
+msgid "Edit theme properties"
+msgstr "Тақырып қасиеттерін өңдеу"
+
+msgid "Edit time range"
+msgstr "Уақыт ауқымын өңдеу"
+
+msgid "Edit user"
+msgstr "Пайдаланушыны өңдеу"
+
+msgid "Edited"
+msgstr "Өңделді"
+
+msgid "Editing 1 filter:"
+msgstr "1 сүзгі өңделуде:"
+
+msgid "Either the database is spelled incorrectly or does not exist."
+msgstr "Дерекқор атауы қате жазылған немесе ол жоқ."
+
+#, python-format
+msgid "Either the username \"%(username)s\" or the password is incorrect."
+msgstr "\"%(username)s\" пайдаланушы аты немесе құпия сөз қате."
+
+#, python-format
+msgid ""
+"Either the username \"%(username)s\", password, or database name "
+"\"%(database)s\" is incorrect."
+msgstr ""
+"\"%(username)s\" пайдаланушы аты, құпия сөз немесе \"%(database)s\" дерекқор"
+" атауы қате."
+
+msgid "Either the username or the password is wrong."
+msgstr "Пайдаланушы аты немесе құпия сөз қате."
+
+msgid "Elevation"
+msgstr "Биіктік"
+
+msgid "Email"
+msgstr "Электрондық пошта"
+
+msgid "Email is required"
+msgstr "Электрондық пошта қажет"
+
+msgid "Email reports active"
+msgstr "Электрондық пошта есептері белсенді"
+
+msgid "Email subject name (optional)"
+msgstr "Электрондық пошта тақырыбының атауы (міндетті емес)"
+
+msgid "Embed"
+msgstr "Ендіру"
+
+msgid "Embed code"
+msgstr "Ендіру коды"
+
+msgid "Embed dashboard"
+msgstr "Дашбордты ендіру"
+
+msgid "Embedded dashboard could not be deleted."
+msgstr "Ендірілген дашбордты жою мүмкін емес."
+
+msgid "Embedding deactivated."
+msgstr "Ендіру өшірілді."
+
+msgid "Emphasis"
+msgstr "Екпін"
+
+msgid "Empty circle"
+msgstr "Бос шеңбер"
+
+msgid "Empty collection"
+msgstr "Бос топтама"
+
+msgid "Empty column"
+msgstr "Бос баған"
+
+msgid "Empty query result"
+msgstr "Бос сұрау нәтижесі"
+
+msgid "Empty query?"
+msgstr "Бос сұрау ма?"
+
+msgid "Empty row"
+msgstr "Бос жол"
+
+msgid "Enable 'Allow file uploads to database' in any database's settings"
+msgstr ""
+"Кез келген дерекқор параметрлерінде 'Дерекқорға файл жүктеп салуға рұқсат "
+"ету' мүмкіндігін қосыңыз"
+
+msgid "Enable Matrixify"
+msgstr "Матрицалауды қосу"
+
+msgid "Enable cross-filtering"
+msgstr "Кросс-сүзгілеуді қосу"
+
+msgid "Enable data zooming controls"
+msgstr "Деректерді масштабтауды басқару элементтерін қосу"
+
+msgid "Enable embedding"
+msgstr "Ендіруді қосу"
+
+msgid "Enable forecast"
+msgstr "Болжамды қосу"
+
+msgid "Enable forecasting"
+msgstr "Болжауды қосу"
+
+msgid "Enable graph roaming"
+msgstr "График бойынша роумингті қосу"
+
+msgid "Enable horizontal layout (columns)"
+msgstr "Көлденең орналасуды қосу (бағандар)"
+
+msgid "Enable node dragging"
+msgstr "Түйіндерді сүйреуді қосу"
+
+msgid "Enable query cost estimation"
+msgstr "Сұрау құнын бағалауды қосу"
+
+msgid "Enable row expansion in schemas"
+msgstr "Схемаларда жолдарды кеңейтуді қосу"
+
+msgid "Enable server side pagination of results (experimental feature)"
+msgstr ""
+"Нәтижелердің сервер жағындағы пагинациясын қосу (эксперименттік мүмкіндік)"
+
+msgid "Enable vertical layout (rows)"
+msgstr "Тік орналасуды қосу (жолдар)"
+
+msgid ""
+"Encountered invalid NULL spatial entry,"
+"                                        please consider filtering those out"
+msgstr ""
+"Неожиданный NULL в гео-координатах. Попробуйте отфильтровать такие значения."
+
+msgid "End"
+msgstr "Соңы"
+
+msgid "End (Longitude, Latitude): "
+msgstr "Соңы (Бойлық, Ендік): "
+
+msgid "End (exclusive)"
+msgstr "Соңы (қоспағанда)"
+
+msgid "End Longitude & Latitude"
+msgstr "Соңғы Бойлық және Ендік"
+
+msgid "End Time"
+msgstr "Аяқталу уақыты"
+
+msgid "End angle"
+msgstr "Соңғы бұрыш"
+
+msgid "End date"
+msgstr "Аяқталу күні"
+
+msgid "End date excluded from time range"
+msgstr "Аяқталу күні уақыт ауқымынан шығарылды"
+
+msgid "End date must be after start date"
+msgstr "Аяқталу күні басталу күнінен кейін болуы керек"
+
+msgid "Ends With"
+msgstr "Аяқталады"
+
+#, python-format
+msgid "Engine \"%(engine)s\" cannot be configured through parameters."
+msgstr ""
+"\"%(engine)s\" қозғалтқышын параметрлер арқылы конфигурациялау мүмкін емес."
+
+msgid "Engine Parameters"
+msgstr "Қозғалтқыш параметрлері"
+
+msgid ""
+"Engine spec \"InvalidEngine\" does not support being configured via "
+"individual parameters."
+msgstr ""
+"\"InvalidEngine\" қозғалтқыш сипаттамасы жеке параметрлер арқылы "
+"конфигурациялауды қолдамайды."
+
+msgid "Enter CA_BUNDLE"
+msgstr "CA_BUNDLE енгізіңіз"
+
+msgid "Enter Primary Credentials"
+msgstr "Негізгі тіркелгі деректерін енгізіңіз"
+
+msgid "Enter a name for this sheet"
+msgstr "Осы параққа атау енгізіңіз"
+
+msgid "Enter a new title for the tab"
+msgstr "Қойындыға жаңа тақырып енгізіңіз"
+
+msgid "Enter alert name"
+msgstr "Ескерту атауын енгізіңіз"
+
+msgid "Enter duration in seconds"
+msgstr "Ұзақтығын секундпен енгізіңіз"
+
+msgid "Enter fullscreen"
+msgstr "Толық экранға өту"
+
+msgid "Enter minimum and maximum values for the range filter"
+msgstr "Ауқым сүзгісі үшін минималды және максималды мәндерді енгізіңіз"
+
+msgid "Enter report name"
+msgstr "Есеп атауын енгізіңіз"
+
+msgid "Enter the group's description"
+msgstr "Топ сипаттамасын енгізіңіз"
+
+msgid "Enter the group's label"
+msgstr "Топ белгісін енгізіңіз"
+
+msgid "Enter the group's name"
+msgstr "Топ атауын енгізіңіз"
+
+#, python-format
+msgid "Enter the required %(dbModelName)s credentials"
+msgstr "Қажетті %(dbModelName)s тіркелгі деректерін енгізіңіз"
+
+msgid "Enter the unique project id for your database."
+msgstr "Дерекқорыңыз үшін бірегей жоба идентификаторын енгізіңіз."
+
+msgid "Enter the user's email"
+msgstr "Пайдаланушының электрондық поштасын енгізіңіз"
+
+msgid "Enter the user's first name"
+msgstr "Пайдаланушының атын енгізіңіз"
+
+msgid "Enter the user's last name"
+msgstr "Пайдаланушының тегін енгізіңіз"
+
+msgid "Enter the user's username"
+msgstr "Пайдаланушының логинін енгізіңіз"
+
+msgid "Enter theme name"
+msgstr "Тақырып атауын енгізіңіз"
+
+msgid "Enter your login and password below:"
+msgstr "Төменде логин мен құпия сөзді енгізіңіз:"
+
+msgid "Entity"
+msgstr "Нысан"
+
+msgid "Equal Date Sizes"
+msgstr "Тең күн өлшемдері"
+
+msgid "Equal to (=)"
+msgstr "Тең (=)"
+
+msgid "Equals"
+msgstr "Тең"
+
+msgid "Error"
+msgstr "Қате"
+
+msgid "Error Fetching Tagged Objects"
+msgstr "Тегтелген нысандарды алу қатесі"
+
+#, python-format
+msgid "Error deleting %s"
+msgstr "%s жою қатесі"
+
+msgid "Error executing query. "
+msgstr "Сұрауды орындау қатесі. "
+
+msgid "Error faving chart"
+msgstr "Диаграмманы таңдаулыларға қосу қатесі"
+
+msgid "Error fetching charts"
+msgstr "Диаграммаларды алу қатесі"
+
+msgid "Error importing theme."
+msgstr "Тақырыпты импорттау қатесі."
+
+#, python-format
+msgid "Error in jinja expression in RLS filters: %(msg)s"
+msgstr "RLS сүзгілеріндегі jinja өрнегіндегі қате: %(msg)s"
+
+#, python-format
+msgid "Error in jinja expression in WHERE clause: %(msg)s"
+msgstr "WHERE шартындағы jinja өрнегіндегі қате: %(msg)s"
+
+#, python-format
+msgid "Error in jinja expression in column expression: %(msg)s"
+msgstr "Баған өрнегіндегі jinja өрнегіндегі қате: %(msg)s"
+
+#, python-format
+msgid "Error in jinja expression in datetime column: %(msg)s"
+msgstr "Күн-уақыт бағанындағы jinja өрнегіндегі қате: %(msg)s"
+
+#, python-format
+msgid "Error in jinja expression in fetch values predicate: %(msg)s"
+msgstr "Мәндерді алу предикатындағы jinja өрнегіндегі қате: %(msg)s"
+
+#, python-format
+msgid "Error in jinja expression in metric expression: %(msg)s"
+msgstr "Өлшем өрнегіндегі jinja өрнегіндегі қате: %(msg)s"
+
+msgid "Error loading chart datasources. Filters may not work correctly."
+msgstr ""
+"Диаграмма дереккөздерін жүктеу қатесі. Сүзгілер дұрыс жұмыс істемеуі мүмкін."
+
+msgid "Error message"
+msgstr "Қате туралы хабарлама"
+
+msgid "Error parsing"
+msgstr "Талдау қатесі"
+
+msgid "Error reading CSV file"
+msgstr "CSV файлын оқу қатесі"
+
+msgid "Error reading Columnar file"
+msgstr "Бағандық файлды оқу қатесі"
+
+msgid "Error reading Excel file"
+msgstr "Excel файлын оқу қатесі"
+
+msgid "Error saving dataset"
+msgstr "Деректер жиынын сақтау қатесі"
+
+msgid "Error unfaving chart"
+msgstr "Диаграмманы таңдаулылардан алып тастау қатесі"
+
+msgid "Error while fetching charts"
+msgstr "Диаграммаларды алу кезіндегі қате"
+
+#, python-format
+msgid "Error while fetching data: %s"
+msgstr "Деректерді алу кезіндегі қате: %s"
+
+msgid "Error while fetching groups"
+msgstr "Топтарды алу кезіндегі қате"
+
+msgid "Error while fetching roles"
+msgstr "Рөлдерді алу кезіндегі қате"
+
+#, python-format
+msgid "Error while rendering virtual dataset query: %(msg)s"
+msgstr "Виртуалды деректер жиыны сұрауын көрсету кезіндегі қате: %(msg)s"
+
+#, python-format
+msgid "Error: %(error)s"
+msgstr "Қате: %(error)s"
+
+#, python-format
+msgid "Error: %(msg)s"
+msgstr "Қате: %(msg)s"
+
+#, python-format
+msgid "Error: %s"
+msgstr "Қате: %s"
+
+msgid "Error: permalink state not found"
+msgstr "Қате: тұрақты сілтеме күйі табылмады"
+
+msgid "Estimate cost"
+msgstr "Құнды бағалау"
+
+msgid "Estimate selected query cost"
+msgstr "Таңдалған сұрау құнын бағалау"
+
+msgid "Estimate the cost before running a query"
+msgstr "Сұрауды орындамас бұрын құнды бағалау"
+
+msgid "Event"
+msgstr "Оқиға"

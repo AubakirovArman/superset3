@@ -1,0 +1,508 @@
+#
+msgid ""
+msgstr ""
+
+msgid "Select the fixed color"
+msgstr "Тұрақты түсті таңдаңыз"
+
+msgid "Select the geojson column"
+msgstr "Geojson бағанын таңдаңыз"
+
+msgid "Select the type of color scheme to use."
+msgstr "Қолданылатын түс схемасының түрін таңдаңыз."
+
+msgid "Select users"
+msgstr "Пайдаланушыларды таңдаңыз"
+
+msgid "Select values"
+msgstr "Мәндерді таңдаңыз"
+
+#, python-format
+msgid ""
+"Select values in highlighted field(s) in the control panel. Then run the "
+"query by clicking on the %s button."
+msgstr ""
+"Басқару панеліндегі ерекшеленген өрістердегі мәндерді таңдаңыз. Содан кейін "
+"%s түймесін басу арқылы сұрауды іске қосыңыз."
+
+msgid "Selecting a database is required"
+msgstr "Дерекқорды таңдау қажет"
+
+msgid "Selection method"
+msgstr "Таңдау әдісі"
+
+msgid "Send as CSV"
+msgstr "CSV ретінде жіберу"
+
+msgid "Send as PDF"
+msgstr "PDF ретінде жіберу"
+
+msgid "Send as PNG"
+msgstr "PNG ретінде жіберу"
+
+msgid "Send as text"
+msgstr "Мәтін ретінде жіберу"
+
+msgid "September"
+msgstr "Қыркүйек"
+
+msgid "Sequential"
+msgstr "Тізбектелген"
+
+msgid "Series"
+msgstr "Серия"
+
+msgid "Series Height"
+msgstr "Серия биіктігі"
+
+msgid "Series Order"
+msgstr "Серия тәртібі"
+
+msgid "Series Style"
+msgstr "Серия стилі"
+
+msgid "Series chart type (line, bar etc)"
+msgstr "Серия диаграммасының түрі (сызық, баған және т.б.)"
+
+msgid "Series decrease setting"
+msgstr "Серияны азайту параметрі"
+
+msgid "Series increase setting"
+msgstr "Серияны көбейту параметрі"
+
+msgid "Series limit"
+msgstr "Серия шегі"
+
+msgid "Series settings"
+msgstr "Серия параметрлері"
+
+msgid "Series total setting"
+msgstr "Серия жиынтығы параметрі"
+
+msgid "Series type"
+msgstr "Серия түрі"
+
+msgid "Server Page Length"
+msgstr "Серверлік бет ұзындығы"
+
+msgid "Server pagination"
+msgstr "Серверлік беттеу"
+
+#, python-format
+msgid "Server pagination needs to be enabled for values over %s"
+msgstr "%s-ден асатын мәндер үшін серверлік беттеуді қосу керек"
+
+msgid "Service Account"
+msgstr "Қызметтік аккаунт"
+
+msgid "Service version"
+msgstr "Қызмет нұсқасы"
+
+#, python-format
+msgid "Set %s as default datetime column"
+msgstr "%s әдепкі күн/уақыт бағаны ретінде орнату"
+
+msgid "Set System Dark Theme"
+msgstr "Жүйелік қараңғы тақырыпты орнату"
+
+msgid "Set System Default Theme"
+msgstr "Жүйелік әдепкі тақырыпты орнату"
+
+msgid "Set a default value for this filter"
+msgstr "Осы сүзгі үшін әдепкі мәнді орнату"
+
+msgid "Set as system dark theme"
+msgstr "Жүйелік қараңғы тақырып ретінде орнату"
+
+msgid "Set as system default theme"
+msgstr "Жүйелік әдепкі тақырып ретінде орнату"
+
+msgid "Set auto-refresh"
+msgstr "Автоматты жаңартуды орнату"
+
+msgid "Set filter mapping"
+msgstr "Сүзгі сәйкестігін орнату"
+
+msgid "Set local theme for testing (preview only)"
+msgstr "Тестілеу үшін жергілікті тақырыпты орнату (тек алдын ала қарау)"
+
+msgid "Set local theme. Will be applied to your session until unset."
+msgstr ""
+"Жергілікті тақырыпты орнату. Алып тасталғанша сессияңызға қолданылады."
+
+msgid "Set refresh frequency for current session only."
+msgstr "Жаңарту жиілігін тек ағымдағы сессия үшін орнату."
+
+msgid "Set the automatic refresh frequency for this dashboard."
+msgstr "Осы дашборд үшін автоматты жаңарту жиілігін орнатыңыз."
+
+msgid ""
+"Set the automatic refresh frequency for this dashboard. The dashboard will "
+"reload its data at the specified interval."
+msgstr ""
+"Осы дашборд үшін автоматты жаңарту жиілігін орнатыңыз. Дашборд көрсетілген "
+"аралықта деректерін қайта жүктейді."
+
+msgid "Set up an email report"
+msgstr "Email есебін баптау"
+
+msgid "Set up basic details, such as name and description."
+msgstr "Аты және сипаттамасы сияқты негізгі мәліметтерді орнатыңыз."
+
+msgid ""
+"Sets the hierarchy levels of the chart. Each level is\n"
+"        represented by one ring with the innermost circle as the top of the hierarchy."
+msgstr ""
+"Определяет уровни иерархии на диаграмме. Каждый уровень представлен одним "
+"кольцом, а внутреннее кольцо соответствует верхнему уровню иерархии."
+
+msgid "Settings"
+msgstr "Баптаулар"
+
+msgid "Settings for time series"
+msgstr "Уақыттық қатарлар параметрлері"
+
+msgid "Shape"
+msgstr "Пішін"
+
+msgid "Share"
+msgstr "Бөлісу"
+
+msgid "Share chart by email"
+msgstr "Диаграмманы email арқылы бөлісу"
+
+msgid "Share permalink by email"
+msgstr "Тұрақты сілтемені email арқылы бөлісу"
+
+msgid "Shared query"
+msgstr "Ортақ сұрау"
+
+msgid "Shared query fields"
+msgstr "Ортақ сұрау өрістері"
+
+msgid "Sheet name"
+msgstr "Парақ аты"
+
+msgid "Shift + Click to sort by multiple columns"
+msgstr "Бірнеше баған бойынша сұрыптау үшін Shift + Басу"
+
+msgid "Shift start date"
+msgstr "Басталу күнін жылжыту"
+
+msgid "Short description must be unique for this layer"
+msgstr "Қысқаша сипаттама осы қабат үшін бірегей болуы керек"
+
+msgid ""
+"Should daily seasonality be applied. An integer value will specify Fourier "
+"order of seasonality."
+msgstr ""
+"Күнделікті маусымдылық қолданылуы керек пе. Бүтін сан маусымдылықтың Фурье "
+"ретін көрсетеді."
+
+msgid ""
+"Should weekly seasonality be applied. An integer value will specify Fourier "
+"order of seasonality."
+msgstr ""
+"Апталық маусымдылық қолданылуы керек пе. Бүтін сан маусымдылықтың Фурье "
+"ретін көрсетеді."
+
+msgid ""
+"Should yearly seasonality be applied. An integer value will specify Fourier "
+"order of seasonality."
+msgstr ""
+"Жылдық маусымдылық қолданылуы керек пе. Бүтін сан маусымдылықтың Фурье ретін"
+" көрсетеді."
+
+msgid "Show"
+msgstr "Көрсету"
+
+#, python-format
+msgid "Show %s entries"
+msgstr "%s жазбаны көрсету"
+
+msgid "Show Bubbles"
+msgstr "Көпіршіктерді көрсету"
+
+msgid "Show CREATE VIEW statement"
+msgstr "CREATE VIEW операторын көрсету"
+
+msgid "Show Dashboard"
+msgstr "Дашбордты көрсету"
+
+msgid "Show Labels"
+msgstr "Белгілерді көрсету"
+
+msgid "Show Log"
+msgstr "Журналды көрсету"
+
+msgid "Show Markers"
+msgstr "Маркерлерді көрсету"
+
+msgid "Show Metric Name"
+msgstr "Өлшем атын көрсету"
+
+msgid "Show Metric Names"
+msgstr "Өлшем аттарын көрсету"
+
+msgid "Show Range Filter"
+msgstr "Ауқым сүзгісін көрсету"
+
+msgid "Show Timestamp"
+msgstr "Уақыт белгісін көрсету"
+
+msgid "Show Tooltip Labels"
+msgstr "Кеңес белгілерін көрсету"
+
+msgid "Show Total"
+msgstr "Жалпы жиынтықты көрсету"
+
+msgid "Show Trend Line"
+msgstr "Тренд сызығын көрсету"
+
+msgid "Show Upper Labels"
+msgstr "Жоғарғы белгілерді көрсету"
+
+msgid "Show Values"
+msgstr "Мәндерді көрсету"
+
+msgid "Show X-axis"
+msgstr "X осін көрсету"
+
+msgid "Show Y-axis"
+msgstr "Y осін көрсету"
+
+msgid ""
+"Show Y-axis on the sparkline. Will display the manually set min/max if set "
+"or min/max values in the data otherwise."
+msgstr ""
+"Спарклайнде Y осін көрсету. Егер орнатылса, қолмен орнатылған min/max "
+"мәндерін, әйтпесе деректердегі min/max мәндерін көрсетеді."
+
+msgid "Show all columns"
+msgstr "Барлық бағандарды көрсету"
+
+msgid "Show axis line ticks"
+msgstr "Ось бөліктерін көрсету"
+
+msgid "Show cell bars"
+msgstr "Ұяшық жолақтарын көрсету"
+
+msgid "Show chart description"
+msgstr "Диаграмма сипаттамасын көрсету"
+
+msgid "Show column headers"
+msgstr "Баған тақырыптарын көрсету"
+
+msgid "Show columns subtotal"
+msgstr "Бағандардың аралық қорытындысын көрсету"
+
+msgid "Show columns total"
+msgstr "Бағандардың жалпы қорытындысын көрсету"
+
+msgid "Show data points as circle markers on the lines"
+msgstr "Деректер нүктелерін сызықтардағы дөңгелек маркерлер ретінде көрсету"
+
+msgid "Show empty columns"
+msgstr "Бос бағандарды көрсету"
+
+msgid "Show entries per page"
+msgstr "Беттегі жазбаларды көрсету"
+
+msgid ""
+"Show hierarchical relationships of data, with the value represented by area,"
+" showing proportion and contribution to the whole."
+msgstr ""
+"Ауданмен көрсетілген мәнмен, пропорцияны және тұтасқа қосқан үлесін көрсете "
+"отырып, деректердің иерархиялық қатынастарын көрсету."
+
+msgid "Show info tooltip"
+msgstr "Ақпараттық кеңесті көрсету"
+
+msgid "Show label"
+msgstr "Белгіні көрсету"
+
+msgid "Show labels when the node has children."
+msgstr "Түйіннің еншілес элементтері болғанда белгілерді көрсету."
+
+msgid "Show legend"
+msgstr "Легенданы көрсету"
+
+msgid "Show less columns"
+msgstr "Азырақ бағандарды көрсету"
+
+msgid "Show min/max axis labels"
+msgstr "Осьтегі min/max белгілерін көрсету"
+
+msgid "Show minor ticks on axes."
+msgstr "Осьтердегі кіші бөліктерді көрсету."
+
+msgid "Show only my charts"
+msgstr "Тек менің диаграммаларымды көрсету"
+
+msgid "Show password."
+msgstr "Құпия сөзді көрсету."
+
+msgid "Show percentage"
+msgstr "Пайызды көрсету"
+
+msgid "Show pointer"
+msgstr "Нұсқағышты көрсету"
+
+msgid "Show progress"
+msgstr "Прогресті көрсету"
+
+msgid "Show query identifiers"
+msgstr "Сұрау идентификаторларын көрсету"
+
+msgid "Show row labels"
+msgstr "Жол белгілерін көрсету"
+
+msgid "Show rows subtotal"
+msgstr "Жолдардың аралық қорытындысын көрсету"
+
+msgid "Show rows total"
+msgstr "Жолдардың жалпы қорытындысын көрсету"
+
+msgid "Show series values on the chart"
+msgstr "Диаграммада серия мәндерін көрсету"
+
+msgid "Show split lines"
+msgstr "Бөлу сызықтарын көрсету"
+
+msgid "Show summary"
+msgstr "Қорытындыны көрсету"
+
+msgid "Show the value on top of the bar"
+msgstr "Мәнді бағанның үстінде көрсету"
+
+msgid "Show total"
+msgstr "Жалпы жиынтықты көрсету"
+
+msgid ""
+"Show total aggregations of selected metrics. Note that row limit does not "
+"apply to the result."
+msgstr ""
+"Таңдалған өлшемдердің жалпы агрегацияларын көрсету. Жол шегі нәтижеге "
+"қолданылмайтынын ескеріңіз."
+
+msgid "Show value"
+msgstr "Мәнді көрсету"
+
+msgid ""
+"Showcases a single metric front-and-center. Big number is best used to call "
+"attention to a KPI or the one thing you want your audience to focus on."
+msgstr ""
+"Бір өлшемді орталықта көрсетеді. Үлкен санды KPI-ға немесе аудиторияңыздың "
+"назарын аударғыңыз келетін бір нәрсеге назар аудару үшін қолданған дұрыс."
+
+msgid ""
+"Showcases a single number accompanied by a simple line chart, to call "
+"attention to an important metric along with its change over time or other "
+"dimension."
+msgstr ""
+"Уақыт өте келе немесе басқа өлшем бойынша өзгеруімен бірге маңызды метрикаға"
+" назар аудару үшін қарапайым сызықтық диаграммамен сүйемелденетін бір санды "
+"көрсетеді."
+
+msgid ""
+"Showcases how a metric changes as the funnel progresses. This classic chart "
+"is useful for visualizing drop-off between stages in a pipeline or "
+"lifecycle."
+msgstr ""
+"Шұңқыр ілгерілеген сайын метриканың қалай өзгеретінін көрсетеді. Бұл "
+"классикалық диаграмма құбырдағы немесе өмірлік циклдегі кезеңдер арасындағы "
+"төмендеуді визуализациялау үшін пайдалы."
+
+msgid ""
+"Showcases the flow or link between categories using thickness of chords. The"
+" value and corresponding thickness can be different for each side."
+msgstr ""
+"Хордалардың қалыңдығын пайдаланып санаттар арасындағы ағынды немесе "
+"байланысты көрсетеді. Мән және сәйкес қалыңдық әр жақ үшін әртүрлі болуы "
+"мүмкін."
+
+msgid ""
+"Showcases the progress of a single metric against a given target. The higher"
+" the fill, the closer the metric is to the target."
+msgstr ""
+"Берілген мақсатқа қатысты бір өлшемнің орындалу барысын көрсетеді. Толтыру "
+"неғұрлым жоғары болса, көрсеткіш мақсатқа соғұрлым жақын болады."
+
+#, python-format
+msgid "Showing %s of %s items"
+msgstr "%s / %s элемент көрсетілуде"
+
+msgid "Shows a list of all series available at that point in time"
+msgstr "Осы уақытта қолжетімді барлық сериялардың тізімін көрсетеді"
+
+msgid "Shows or hides markers for the time series"
+msgstr "Уақыттық қатарлар үшін маркерлерді көрсетеді немесе жасырады"
+
+msgid "Sign in"
+msgstr "Кіру"
+
+msgid "Sign in with"
+msgstr "Арқылы кіру"
+
+msgid "Significance Level"
+msgstr "Маңыздылық деңгейі"
+
+msgid "Simple"
+msgstr "Қарапайым"
+
+msgid "Simple ad-hoc metrics are not enabled for this dataset"
+msgstr "Бұл деректер жиыны үшін қарапайым арнайы метрикалар қосылмаған"
+
+msgid "Single"
+msgstr "Жалғыз"
+
+msgid "Single Metric"
+msgstr "Жалғыз өлшем"
+
+msgid "Single Value"
+msgstr "Жалғыз мән"
+
+msgid "Single value"
+msgstr "Жалғыз мән"
+
+msgid "Single value type"
+msgstr "Жалғыз мән түрі"
+
+msgid "Size in pixels"
+msgstr "Пиксельмен өлшем"
+
+msgid "Size of edge symbols"
+msgstr "Жиек таңбаларының өлшемі"
+
+msgid "Size of marker. Also applies to forecast observations."
+msgstr "Маркер өлшемі. Сондай-ақ болжамды бақылауларға қолданылады."
+
+msgid "Skip blank lines rather than interpreting them as Not A Number values"
+msgstr ""
+"Бос жолдарды Сан емес (NaN) мәндері ретінде түсіндірудің орнына өткізіп "
+"жіберу"
+
+msgid "Skip rows"
+msgstr "Жолдарды өткізіп жіберу"
+
+msgid "Skip spaces after delimiter"
+msgstr "Ажыратқыштан кейінгі бос орындарды өткізіп жіберу"
+
+#, python-format
+msgid "Skipped %d system themes that cannot be deleted"
+msgstr "Жоюға болмайтын %d жүйелік тақырып өткізіп жіберілді"
+
+msgid "Slice Id"
+msgstr "Срез ID"
+
+msgid "Slider"
+msgstr "Слайдер"
+
+msgid "Slider and range input"
+msgstr "Слайдер және ауқымды енгізу"
+
+msgid "Slug"
+msgstr "Slug"
+
+msgid "Small"
+msgstr "Кішкентай"

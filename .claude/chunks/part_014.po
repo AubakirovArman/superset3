@@ -1,0 +1,503 @@
+#
+msgid ""
+msgstr ""
+
+msgid "Import saved query failed for an unknown reason."
+msgstr "Сақталған сұрауды импорттау белгісіз себеппен сәтсіз аяқталды."
+
+msgid "Import themes"
+msgstr "Тақырыптарды импорттау"
+
+msgid "In"
+msgstr "Ішінде"
+
+msgid "In Range"
+msgstr "Аралығында"
+
+msgid ""
+"In order to connect to non-public sheets you need to either provide a "
+"service account or configure an OAuth2 client."
+msgstr ""
+"Жалпыға қолжетімсіз парақтарға қосылу үшін қызметтік тіркелгіні ұсынуыңыз "
+"немесе OAuth2 клиентін теңшеуіңіз керек."
+
+msgid "In this view you can preview the first 25 rows. "
+msgstr "Бұл көріністе алғашқы 25 жолды алдын ала қарай аласыз. "
+
+msgid "Include Series"
+msgstr "Серияларды қосу"
+
+msgid "Include Template Parameters"
+msgstr "Үлгі параметрлерін қосу"
+
+msgid "Include a description that will be sent with your report"
+msgstr "Есебіңізбен бірге жіберілетін сипаттаманы қосыңыз"
+
+#, python-format
+msgid "Include description to be sent with %s"
+msgstr "%s бірге жіберілетін сипаттаманы қосыңыз"
+
+msgid "Include series name as an axis"
+msgstr "Серия атын ось ретінде қосу"
+
+msgid "Include time"
+msgstr "Уақытты қосу"
+
+msgid "Increase"
+msgstr "Өсу"
+
+msgid "Increase color"
+msgstr "Өсу түсі"
+
+msgid "Increase label"
+msgstr "Өсу белгісі"
+
+msgid "Index"
+msgstr "Индекс"
+
+msgid "Index column"
+msgstr "Индекс бағаны"
+
+msgid "Index label"
+msgstr "Индекс белгісі"
+
+#, python-format
+msgid "Indexes (%s)"
+msgstr "Индекстер (%s)"
+
+msgid "Info"
+msgstr "Ақпарат"
+
+msgid "Inherit range from time filter"
+msgstr "Уақыт сүзгісінен ауқымды мұралау"
+
+msgid "Inner Radius"
+msgstr "Ішкі радиус"
+
+msgid "Inner radius of donut hole"
+msgstr "Пончик тесігінің ішкі радиусы"
+
+msgid "Input custom width in pixels"
+msgstr "Енін пиксельмен енгізіңіз"
+
+msgid "Input field supports custom rotation. e.g. 30 for 30°"
+msgstr "Енгізу өрісі реттелетін бұруды қолдайды. мысалы, 30° үшін 30"
+
+msgid "Insert Layer URL"
+msgstr "Қабат URL мекенжайын енгізіңіз"
+
+msgid "Insert Layer title"
+msgstr "Қабат тақырыбын енгізіңіз"
+
+msgid "Intensity"
+msgstr "Қарқындылық"
+
+msgid "Intensity Radius"
+msgstr "Қарқындылық радиусы"
+
+msgid "Intensity Radius is the radius at which the weight is distributed"
+msgstr "Қарқындылық радиусы - бұл салмақ таратылатын радиус"
+
+msgid ""
+"Intensity is the value multiplied by the weight to obtain the final weight"
+msgstr "Қарқындылық - бұл соңғы салмақты алу үшін салмаққа көбейтілетін мән"
+
+msgid "Interval"
+msgstr "Интервал"
+
+msgid "Interval End column"
+msgstr "Интервалдың аяқталу бағаны"
+
+msgid "Interval bounds"
+msgstr "Интервал шекаралары"
+
+msgid "Interval colors"
+msgstr "Интервал түстері"
+
+msgid "Interval start column"
+msgstr "Интервалдың басталу бағаны"
+
+msgid "Intervals"
+msgstr "Интервалдар"
+
+msgid ""
+"Invalid Connection String: Expecting String of the form "
+"'ocient://user:pass@host:port/database'."
+msgstr ""
+"Жарамсыз қосылым жолы: 'ocient://user:pass@host:port/database' пішіміндегі "
+"жол күтілуде."
+
+msgid "Invalid JSON"
+msgstr "Жарамсыз JSON"
+
+msgid "Invalid JSON metadata"
+msgstr "Жарамсыз JSON метадеректері"
+
+#, python-format
+msgid "Invalid SQL: %(error)s"
+msgstr "Жарамсыз SQL: %(error)s"
+
+#, python-format
+msgid "Invalid advanced data type: %(advanced_data_type)s"
+msgstr "Жарамсыз кеңейтілген деректер түрі: %(advanced_data_type)s"
+
+msgid "Invalid certificate"
+msgstr "Жарамсыз сертификат"
+
+msgid "Invalid color"
+msgstr "Жарамсыз түс"
+
+msgid ""
+"Invalid connection string, a valid string usually follows: "
+"backend+driver://user:password@database-host/database-name"
+msgstr ""
+"Жарамсыз қосылым жолы, жарамды жол әдетте келесідей болады: "
+"backend+driver://user:password@database-host/database-name"
+
+msgid ""
+"Invalid connection string, a valid string usually "
+"follows:'DRIVER://USER:PASSWORD@DB-HOST/DATABASE-"
+"NAME'<p>Example:'postgresql://user:password@your-postgres-db/database'</p>"
+msgstr ""
+"Жарамсыз қосылым жолы, жарамды жол әдетте келесідей "
+"болады:'DRIVER://USER:PASSWORD@DB-HOST/DATABASE-"
+"NAME'<p>Мысалы:'postgresql://user:password@your-postgres-db/database'</p>"
+
+msgid "Invalid cron expression"
+msgstr "Жарамсыз cron өрнегі"
+
+#, python-format
+msgid "Invalid cumulative operator: %(operator)s"
+msgstr "Жарамсыз жинақтаушы оператор: %(operator)s"
+
+msgid "Invalid currency code in saved metrics"
+msgstr "Сақталған өлшемдердегі жарамсыз валюта коды"
+
+msgid "Invalid date/timestamp format"
+msgstr "Жарамсыз күн/уақыт белгісі пішімі"
+
+msgid "Invalid executor type"
+msgstr "Жарамсыз орындаушы түрі"
+
+msgid "Invalid expression"
+msgstr "Жарамсыз өрнек"
+
+#, python-format
+msgid "Invalid filter operation type: %(op)s"
+msgstr "Жарамсыз сүзгі операциясының түрі: %(op)s"
+
+msgid "Invalid geodetic string"
+msgstr "Жарамсыз геодезиялық жол"
+
+msgid "Invalid geohash string"
+msgstr "Жарамсыз geohash жолы"
+
+msgid "Invalid input"
+msgstr "Жарамсыз енгізу"
+
+msgid "Invalid lat/long configuration."
+msgstr "Жарамсыз ендік/бойлық конфигурациясы."
+
+msgid "Invalid longitude/latitude"
+msgstr "Жарамсыз бойлық/ендік"
+
+#, python-format
+msgid "Invalid metric object: %(metric)s"
+msgstr "Жарамсыз өлшем объектісі: %(metric)s"
+
+#, python-format
+msgid "Invalid numpy function: %(operator)s"
+msgstr "Жарамсыз numpy функциясы: %(operator)s"
+
+#, python-format
+msgid "Invalid options for %(rolling_type)s: %(options)s"
+msgstr "%(rolling_type)s үшін жарамсыз опциялар: %(options)s"
+
+msgid "Invalid permalink key"
+msgstr "Жарамсыз тұрақты сілтеме кілті"
+
+#, python-format
+msgid "Invalid reference to column: \"%(column)s\""
+msgstr "Бағанға жарамсыз сілтеме: \"%(column)s\""
+
+#, python-format
+msgid "Invalid result type: %(result_type)s"
+msgstr "Жарамсыз нәтиже түрі: %(result_type)s"
+
+#, python-format
+msgid "Invalid rolling_type: %(type)s"
+msgstr "Жарамсыз rolling_type: %(type)s"
+
+#, python-format
+msgid "Invalid spatial point encountered: %(latlong)s"
+msgstr "Жарамсыз кеңістіктік нүкте табылды: %(latlong)s"
+
+msgid "Invalid state."
+msgstr "Жарамсыз күй."
+
+#, python-format
+msgid "Invalid tab ids: %s(tab_ids)"
+msgstr "Жарамсыз қойынды идентификаторлары: %s(tab_ids)"
+
+msgid "Invalid username or password"
+msgstr "Пайдаланушы аты немесе құпия сөз жарамсыз"
+
+msgid "Inverse selection"
+msgstr "Кері таңдау"
+
+msgid "Invert current page"
+msgstr "Ағымдағы бетті кері айналдыру"
+
+msgid "Is Active?"
+msgstr "Белсенді ме?"
+
+msgid "Is active?"
+msgstr "Белсенді ме?"
+
+msgid "Is certified"
+msgstr "Сертификатталған"
+
+msgid "Is custom tag"
+msgstr "Пайдаланушы тегі"
+
+msgid "Is dimension"
+msgstr "Өлшем"
+
+msgid "Is false"
+msgstr "Жалған"
+
+msgid "Is favorite"
+msgstr "Таңдаулы"
+
+msgid "Is filterable"
+msgstr "Сүзуге болады"
+
+msgid "Is not null"
+msgstr "Is not null"
+
+msgid "Is null"
+msgstr "Is null"
+
+msgid "Is tagged"
+msgstr "Тегтелген"
+
+msgid "Is temporal"
+msgstr "Уақытша"
+
+msgid "Is true"
+msgstr "Шын"
+
+msgid "Isoband"
+msgstr "Изожолақ"
+
+msgid "Isoline"
+msgstr "Изосызық"
+
+msgid "Issue 1000 - The dataset is too large to query."
+msgstr "Мәселе 1000 - Деректер жиыны сұрау үшін тым үлкен."
+
+msgid "Issue 1001 - The database is under an unusual load."
+msgstr "Мәселе 1001 - Дерекқор әдеттен тыс жүктеме астында."
+
+msgid "It’s not recommended to truncate axis in Bar chart."
+msgstr "Бағандық диаграммада осьті қысқарту ұсынылмайды."
+
+msgid "JAN"
+msgstr "ҚАҢ"
+
+msgid "JSON"
+msgstr "JSON"
+
+msgid "JSON Configuration"
+msgstr "JSON конфигурациясы"
+
+msgid "JSON Metadata"
+msgstr "JSON метадеректері"
+
+msgid "JSON metadata"
+msgstr "JSON метадеректері"
+
+msgid "JSON metadata and advanced configuration"
+msgstr "JSON метадеректері және қосымша конфигурация"
+
+msgid "JSON metadata is invalid!"
+msgstr "JSON метадеректері жарамсыз!"
+
+msgid ""
+"JSON string containing additional connection configuration. This is used to "
+"provide connection information for systems like Hive, Presto and BigQuery "
+"which do not conform to the username:password syntax normally used by "
+"SQLAlchemy."
+msgstr ""
+"Қосымша қосылым конфигурациясын қамтитын JSON жолы. Бұл SQLAlchemy әдетте "
+"қолданатын пайдаланушы аты:құпия сөз синтаксисіне сәйкес келмейтін Hive, "
+"Presto және BigQuery сияқты жүйелер үшін қосылым ақпаратын беру үшін "
+"қолданылады."
+
+msgid "JUL"
+msgstr "ШІЛ"
+
+msgid "JUN"
+msgstr "МАУ"
+
+msgid "January"
+msgstr "Қаңтар"
+
+msgid "JavaScript data interceptor"
+msgstr "JavaScript деректер ұстаушысы"
+
+msgid "JavaScript onClick href"
+msgstr "JavaScript onClick href"
+
+msgid "JavaScript tooltip generator"
+msgstr "JavaScript кеңес генераторы"
+
+msgid "Jinja templating"
+msgstr "Jinja үлгілеу"
+
+msgid "July"
+msgstr "Шілде"
+
+msgid "June"
+msgstr "Маусым"
+
+msgid "KPI"
+msgstr "KPI"
+
+msgid "Keep control settings?"
+msgstr "Басқару параметрлерін сақтау керек пе?"
+
+msgid "Keep editing"
+msgstr "Өңдеуді жалғастыру"
+
+msgid "Key"
+msgstr "Кілт"
+
+msgid "Keyboard shortcuts"
+msgstr "Пернетақта тіркесімдері"
+
+msgid "Keys for table"
+msgstr "Кесте кілттері"
+
+msgid "Kilometers"
+msgstr "Километрлер"
+
+msgid "LIMIT"
+msgstr "ШЕКТЕУ"
+
+msgid "Label"
+msgstr "Белгі"
+
+msgid "Label Contents"
+msgstr "Белгі мазмұны"
+
+msgid "Label Line"
+msgstr "Белгі сызығы"
+
+msgid "Label Template"
+msgstr "Белгі үлгісі"
+
+msgid "Label Type"
+msgstr "Белгі түрі"
+
+msgid "Label already exists"
+msgstr "Белгі қазірдің өзінде бар"
+
+msgid "Label ascending"
+msgstr "Белгі өсуі бойынша"
+
+msgid "Label descending"
+msgstr "Белгі кемуі бойынша"
+
+msgid "Label for the index column. Don't use an existing column name."
+msgstr "Индекс бағанына арналған белгі. Бар баған атын пайдаланбаңыз."
+
+msgid "Label for your query"
+msgstr "Сұрауыңызға арналған белгі"
+
+msgid "Label position"
+msgstr "Белгі орны"
+
+msgid "Label threshold"
+msgstr "Белгі табалдырығы"
+
+msgid "Labelling"
+msgstr "Белгілеу"
+
+msgid "Labels"
+msgstr "Белгілер"
+
+msgid "Labels for the marker lines"
+msgstr "Маркер сызықтарына арналған белгілер"
+
+msgid "Labels for the markers"
+msgstr "Маркерлерге арналған белгілер"
+
+msgid "Labels for the ranges"
+msgstr "Ауқымдарға арналған белгілер"
+
+msgid "Languages"
+msgstr "Тілдер"
+
+msgid "Large"
+msgstr "Үлкен"
+
+msgid "Last"
+msgstr "Соңғы"
+
+msgid "Last Name"
+msgstr "Тегі"
+
+#, python-format
+msgid "Last Updated %s"
+msgstr "Соңғы жаңартылған %s"
+
+#, python-format
+msgid "Last Updated %s by %s"
+msgstr "Соңғы жаңартылған %s, авторы %s"
+
+#, python-format
+msgid "Last available value seen on %s"
+msgstr "Соңғы қолжетімді мән %s күні көрінді"
+
+msgid "Last day"
+msgstr "Соңғы күн"
+
+msgid "Last login"
+msgstr "Соңғы кіру"
+
+msgid "Last modified"
+msgstr "Соңғы өзгертілген"
+
+msgid "Last month"
+msgstr "Өткен ай"
+
+msgid "Last name"
+msgstr "Тегі"
+
+msgid "Last name is required"
+msgstr "Тегі қажет"
+
+msgid "Last quarter"
+msgstr "Өткен тоқсан"
+
+msgid "Last run"
+msgstr "Соңғы іске қосу"
+
+msgid "Last week"
+msgstr "Өткен апта"
+
+msgid "Last year"
+msgstr "Өткен жылы"
+
+msgid "Lat"
+msgstr "Ендік"
+
+msgid "Latitude"
+msgstr "Ендік"
+
+msgid "Latitude of default viewport"
+msgstr "Әдепкі көрініс аймағының ендігі"
+
+msgid "Layer"
+msgstr "Қабат"

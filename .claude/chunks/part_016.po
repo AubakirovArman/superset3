@@ -1,0 +1,501 @@
+#
+msgid ""
+msgstr ""
+
+msgid "Metadata has been synced"
+msgstr "Метадеректер синхрондалды"
+
+msgid "Method"
+msgstr "Әдіс"
+
+msgid ""
+"Method to compute the displayed value. \"Overall value\" calculates a single"
+" metric across the entire filtered time period, ideal for non-additive "
+"metrics like ratios, averages, or distinct counts. Other methods operate "
+"over the time series data points."
+msgstr ""
+"Көрсетілетін мәнді есептеу әдісі. \"Жалпы мән\" қатынастар, орташа мәндер "
+"немесе бірегей сандар сияқты қосылмайтын көрсеткіштер үшін өте қолайлы бүкіл"
+" сүзгіден өткен уақыт кезеңі бойынша бір метриканы есептейді. Басқа әдістер "
+"уақыт қатарының деректер нүктелерімен жұмыс істейді."
+
+msgid "Metric"
+msgstr "Метрика"
+
+#, python-format
+msgid "Metric '%(metric)s' does not exist"
+msgstr "'%(metric)s' метрикасы жоқ"
+
+msgid "Metric Key"
+msgstr "Метрика кілті"
+
+#, python-format
+msgid "Metric ``%(metric_name)s`` not found in %(dataset_name)s."
+msgstr "``%(metric_name)s`` метрикасы %(dataset_name)s ішінен табылмады."
+
+msgid "Metric ascending"
+msgstr "Метрика өсу ретімен"
+
+msgid "Metric assigned to the [X] axis"
+msgstr "[X] осіне тағайындалған метрика"
+
+msgid "Metric assigned to the [Y] axis"
+msgstr "[Y] осіне тағайындалған метрика"
+
+msgid "Metric change in value from `since` to `until`"
+msgstr "`since` және `until` арасындағы метрика мәнінің өзгеруі"
+
+msgid "Metric currency"
+msgstr "Метрика валютасы"
+
+msgid "Metric descending"
+msgstr "Метрика кему ретімен"
+
+msgid "Metric factor change from `since` to `until`"
+msgstr "`since` және `until` арасындағы метрика факторының өзгеруі"
+
+msgid "Metric for node values"
+msgstr "Түйін мәндеріне арналған метрика"
+
+msgid "Metric for ordering"
+msgstr "Реттеуге арналған метрика"
+
+msgid "Metric name"
+msgstr "Метрика аты"
+
+#, python-format
+msgid "Metric name [%s] is duplicated"
+msgstr "Метрика аты [%s] қайталанады"
+
+msgid "Metric percent change in value from `since` to `until`"
+msgstr "`since` және `until` арасындағы метрика мәнінің пайыздық өзгеруі"
+
+msgid "Metric that defines the size of the bubble"
+msgstr "Көпіршік өлшемін анықтайтын метрика"
+
+msgid "Metric to display bottom title"
+msgstr "Төменгі тақырыпты көрсетуге арналған метрика"
+
+msgid "Metric to use for ordering Top N values"
+msgstr "Жоғарғы N мәндерді реттеу үшін қолданылатын метрика"
+
+msgid "Metric used as a weight for the grid's coloring"
+msgstr "Торды бояу үшін салмақ ретінде қолданылатын метрика"
+
+msgid "Metric used to calculate bubble size"
+msgstr "Көпіршік өлшемін есептеу үшін қолданылатын метрика"
+
+msgid "Metric used to control height"
+msgstr "Биіктікті басқару үшін қолданылатын метрика"
+
+msgid ""
+"Metric used to define how the top series are sorted if a series or cell "
+"limit is present. If undefined reverts to the first metric (where "
+"appropriate)."
+msgstr ""
+"Егер серия немесе ұяшық шегі бар болса, жоғарғы сериялардың қалай "
+"сұрыпталатынын анықтау үшін қолданылатын метрика. Егер анықталмаса, бірінші "
+"метрикаға қайтарылады (қажет болған жағдайда)."
+
+msgid ""
+"Metric used to define how the top series are sorted if a series or row limit"
+" is present. If undefined reverts to the first metric (where appropriate)."
+msgstr ""
+"Егер серия немесе жол шегі бар болса, жоғарғы сериялардың қалай "
+"сұрыпталатынын анықтау үшін қолданылатын метрика. Егер анықталмаса, бірінші "
+"метрикаға қайтарылады (қажет болған жағдайда)."
+
+msgid "Metrics"
+msgstr "Метрикалар"
+
+msgid "Metrics / Dimensions"
+msgstr "Метрикалар / Өлшемдер"
+
+msgid "Metrics to show in the tooltip."
+msgstr "Қалқымалы көмекшіде көрсетілетін метрикалар."
+
+msgid "Middle"
+msgstr "Ортасы"
+
+msgid "Midnight"
+msgstr "Түн ортасы"
+
+msgid "Miles"
+msgstr "Миль"
+
+msgid "Min"
+msgstr "Мин"
+
+msgid "Min Periods"
+msgstr "Мин кезеңдер"
+
+msgid "Min Width"
+msgstr "Мин ені"
+
+msgid "Min periods"
+msgstr "Мин кезеңдер"
+
+msgid "Min value"
+msgstr "Мин мәні"
+
+msgid "Min value cannot be greater than max value"
+msgstr "Мин мәні макс мәнінен үлкен бола алмайды"
+
+msgid "Min value should be smaller or equal to max value"
+msgstr "Мин мәні макс мәнінен кіші немесе тең болуы керек"
+
+msgid "Min/max (no outliers)"
+msgstr "Мин/макс (ауытқуларсыз)"
+
+msgid "Mine"
+msgstr "Менікі"
+
+msgid "Minimum"
+msgstr "Минимум"
+
+msgid "Minimum Font Size"
+msgstr "Минималды қаріп өлшемі"
+
+msgid "Minimum Radius"
+msgstr "Минималды радиус"
+
+msgid "Minimum must be strictly less than maximum"
+msgstr "Минимум максимумнан қатаң түрде кіші болуы керек"
+
+msgid ""
+"Minimum radius size of the circle, in pixels. As the zoom level changes, "
+"this insures that the circle respects this minimum radius."
+msgstr ""
+"Шеңбердің пиксельмен минималды радиус өлшемі. Масштабтау деңгейі өзгерген "
+"кезде, бұл шеңбердің осы минималды радиусты сақтауын қамтамасыз етеді."
+
+msgid "Minimum threshold in percentage points for showing labels."
+msgstr "Белгілерді көрсету үшін пайыздық тармақтардағы минималды шек."
+
+msgid "Minimum value"
+msgstr "Минималды мән"
+
+msgid "Minimum value for label to be displayed on graph."
+msgstr "Графикте көрсетілетін белгінің минималды мәні."
+
+msgid "Minimum value on the gauge axis"
+msgstr "Өлшеуіш осіндегі минималды мән"
+
+msgid "Minor Split Line"
+msgstr "Қосымша бөлу сызығы"
+
+msgid "Minor ticks"
+msgstr "Қосымша белгілер"
+
+msgid "Minute"
+msgstr "Минут"
+
+#, python-format
+msgid "Minutes %s"
+msgstr "%s минут"
+
+msgid "Missing OAuth2 token"
+msgstr "OAuth2 токені жоқ"
+
+msgid "Missing URL parameters"
+msgstr "URL параметрлері жоқ"
+
+msgid "Missing dataset"
+msgstr "Деректер жиыны жоқ"
+
+msgid "Mixed Chart"
+msgstr "Аралас диаграмма"
+
+msgid "Modified"
+msgstr "Өзгертілді"
+
+#, python-format
+msgid "Modified %s"
+msgstr "%s өзгертілді"
+
+#, python-format
+msgid "Modified 1 column in the virtual dataset"
+msgid_plural "Modified %s columns in the virtual dataset"
+msgstr[0] "Виртуалды датасетте %s баған өзгертілді"
+msgstr[1] "Виртуалды датасетте %s баған өзгертілді"
+msgstr[2] "Виртуалды датасетте %s баған өзгертілді"
+
+msgid "Modified by"
+msgstr "Өзгерткен"
+
+#, python-format
+msgid "Modified by: %s"
+msgstr "Өзгерткен: %s"
+
+#, python-format
+msgid "Modified from \"%s\" template"
+msgstr "\"%s\" үлгісінен өзгертілді"
+
+msgid "Monday"
+msgstr "Дүйсенбі"
+
+msgid "Month"
+msgstr "Ай"
+
+#, python-format
+msgid "Months %s"
+msgstr "%s ай"
+
+msgid "More"
+msgstr "Толығырақ"
+
+msgid "More filters"
+msgstr "Қосымша сүзгілер"
+
+msgid "MotherDuck token"
+msgstr "MotherDuck токені"
+
+msgid "Move only"
+msgstr "Тек жылжыту"
+
+msgid "Moves the given set of dates by a specified interval."
+msgstr "Берілген күндер жиынын көрсетілген интервалға жылжытады."
+
+msgid "Multi-Dimensions"
+msgstr "Көп өлшемді"
+
+msgid "Multi-Layers"
+msgstr "Көп қабатты"
+
+msgid "Multi-Levels"
+msgstr "Көп деңгейлі"
+
+msgid "Multi-Variables"
+msgstr "Көп айнымалы"
+
+msgid "Multiple"
+msgstr "Бірнеше"
+
+msgid ""
+"Multiple formats accepted, look the geopy.points Python library for more "
+"details"
+msgstr ""
+"Бірнеше пішім қабылданады, толығырақ ақпарат алу үшін geopy.points Python "
+"кітапханасын қараңыз"
+
+msgid "Multiplier"
+msgstr "Көбейткіш"
+
+msgid "Must be unique"
+msgstr "Бірегей болуы керек"
+
+msgid "Must choose either a chart or a dashboard"
+msgstr "Диаграмма немесе дашборд таңдалуы керек"
+
+msgid "Must have a [Group By] column to have 'count' as the [Label]"
+msgstr "[Белгі] ретінде 'count' болуы үшін [Топтау] бағаны болуы керек"
+
+msgid "Must provide credentials for the SSH Tunnel"
+msgstr "SSH туннелі үшін тіркелгі деректерін ұсыну керек"
+
+msgid "Must specify a value for filters with comparison operators"
+msgstr "Салыстыру операторлары бар сүзгілер үшін мән көрсетілуі керек"
+
+msgid "My beautiful colors"
+msgstr "Менің әдемі түстерім"
+
+msgid "My column"
+msgstr "Менің бағаным"
+
+msgid "My metric"
+msgstr "Менің метрикам"
+
+msgid "N/A"
+msgstr "Қ/Ж"
+
+# Не переводить
+msgid "NOT GROUPED BY"
+msgstr "ТОПТАСТЫРЫЛМАҒАН"
+
+msgid "NOV"
+msgstr "ҚАР"
+
+msgid "NUMERIC"
+msgstr "САНДЫҚ"
+
+msgid "Name"
+msgstr "Аты"
+
+msgid "Name is required"
+msgstr "Аты міндетті"
+
+msgid "Name must be unique"
+msgstr "Аты бірегей болуы керек"
+
+msgid "Name of table to be created"
+msgstr "Жасалатын кесте аты"
+
+msgid "Name of the column containing the id of the parent node"
+msgstr "Ата-аналық түйін идентификаторы бар баған аты"
+
+msgid "Name of the id column"
+msgstr "Идентификатор бағанының аты"
+
+msgid "Name of the source nodes"
+msgstr "Бастапқы түйіндер аты"
+
+msgid "Name of the target nodes"
+msgstr "Мақсатты түйіндер аты"
+
+msgid "Name of your tag"
+msgstr "Тег аты"
+
+msgid "Name your database"
+msgstr "Дерекқорға ат қойыңыз"
+
+msgid "Name your dynamic group by"
+msgstr "Динамикалық топтауға ат қойыңыз"
+
+msgid "Native filter column is required"
+msgstr "Жергілікті сүзгі бағаны қажет"
+
+msgid "Native filter values has no values"
+msgstr "Жергілікті сүзгі мәндерінде мәндер жоқ"
+
+msgid "Need help? Learn how to connect your database"
+msgstr "Көмек керек пе? Дерекқорды қалай қосу керектігін біліңіз"
+
+msgid "Need help? Learn more about"
+msgstr "Көмек керек пе? Толығырақ біліңіз"
+
+msgid "Network Error"
+msgstr "Желі қатесі"
+
+msgid "Network error"
+msgstr "Желі қатесі"
+
+msgid "Network error while attempting to fetch resource"
+msgstr "Ресурсты алу кезінде желі қатесі болды"
+
+msgid "Network error."
+msgstr "Желі қатесі."
+
+msgid "New chart"
+msgstr "Жаңа диаграмма"
+
+msgid "New dataset"
+msgstr "Жаңа деректер жиыны"
+
+msgid "New dataset name"
+msgstr "Жаңа деректер жиынының аты"
+
+msgid "New header"
+msgstr "Жаңа тақырып"
+
+msgid "New tab"
+msgstr "Жаңа қойынды"
+
+msgid "New tab (Ctrl + q)"
+msgstr "Жаңа қойынды (Ctrl + q)"
+
+msgid "New tab (Ctrl + t)"
+msgstr "Жаңа қойынды (Ctrl + t)"
+
+msgid "Next"
+msgstr "Келесі"
+
+msgid "Nightingale"
+msgstr "Nightingale"
+
+msgid "Nightingale Rose Chart"
+msgstr "Nightingale раушан диаграммасы"
+
+msgid "No"
+msgstr "Жоқ"
+
+#, python-format
+msgid "No %s yet"
+msgstr "Әзірге %s жоқ"
+
+msgid "No Data"
+msgstr "Деректер жоқ"
+
+msgid "No Logs yet"
+msgstr "Әзірге журналдар жоқ"
+
+msgid "No Results"
+msgstr "Нәтижелер жоқ"
+
+msgid "No Rules yet"
+msgstr "Әзірге ережелер жоқ"
+
+msgid "No Tags created"
+msgstr "Тегтер жасалмады"
+
+msgid "No actions"
+msgstr "Әрекеттер жоқ"
+
+msgid "No annotation layers"
+msgstr "Аннотация қабаттары жоқ"
+
+msgid "No annotation layers yet"
+msgstr "Әзірге аннотация қабаттары жоқ"
+
+msgid "No annotation yet"
+msgstr "Әзірге аннотация жоқ"
+
+msgid "No applied filters"
+msgstr "Қолданылған сүзгілер жоқ"
+
+msgid "No available filters."
+msgstr "Қолжетімді сүзгілер жоқ."
+
+msgid "No columns found"
+msgstr "Бағандар табылмады"
+
+msgid "No compatible catalog found"
+msgstr "Үйлесімді каталог табылмады"
+
+msgid "No compatible columns found"
+msgstr "Үйлесімді бағандар табылмады"
+
+msgid "No compatible datasets found"
+msgstr "Үйлесімді деректер жиындары табылмады"
+
+msgid "No compatible schema found"
+msgstr "Үйлесімді схема табылмады"
+
+msgid "No data"
+msgstr "Деректер жоқ"
+
+msgid "No data after filtering or data is NULL for the latest time record"
+msgstr ""
+"Сүзгілеуден кейін деректер жоқ немесе соңғы уақыт жазбасы үшін деректер NULL"
+
+msgid "No data in file"
+msgstr "Файлда деректер жоқ"
+
+msgid "No databases available"
+msgstr "Қолжетімді дерекқорлар жоқ"
+
+msgid "No databases match your search"
+msgstr "Іздеуіңізге сәйкес келетін дерекқорлар жоқ"
+
+msgid "No description available."
+msgstr "Сипаттама жоқ."
+
+msgid "No entities have this tag currently assigned"
+msgstr "Бұл тег қазіргі уақытта ешқандай нысанға тағайындалмаған"
+
+msgid "No filter"
+msgstr "Сүзгі жоқ"
+
+msgid "No filter is selected."
+msgstr "Сүзгі таңдалмады."
+
+msgid "No filters"
+msgstr "Сүзгілер жоқ"
+
+msgid "No filters are currently added to this dashboard."
+msgstr "Бұл дашбордқа қазіргі уақытта ешқандай сүзгі қосылмаған."
+
+msgid "No form settings were maintained"
+msgstr "Пішін параметрлері сақталмады"
+
+msgid "No global filters are currently added"
+msgstr "Қазіргі уақытта жаһандық сүзгілер қосылмаған"

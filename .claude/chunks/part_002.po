@@ -1,0 +1,509 @@
+#
+msgid ""
+msgstr ""
+
+msgid "156 weeks"
+msgstr "156 апта"
+
+msgid "156 weeks ago"
+msgstr "156 апта бұрын"
+
+msgid "1AS"
+msgstr "1ЖБ"
+
+msgid "1D"
+msgstr "1К"
+
+msgid "1H"
+msgstr "1С"
+
+msgid "1M"
+msgstr "1А"
+
+msgid "1T"
+msgstr "1МИН"
+
+msgid "2 years"
+msgstr "2 жыл"
+
+msgid "2 years ago"
+msgstr "2 жыл бұрын"
+
+msgid "2/98 percentiles"
+msgstr "2/98 процентильдер"
+
+msgid "22"
+msgstr "22"
+
+msgid "24 hours"
+msgstr "24 сағат"
+
+msgid "28 days"
+msgstr "28 күн"
+
+msgid "28 days ago"
+msgstr "28 күн бұрын"
+
+msgid "2D"
+msgstr "2D"
+
+msgid "3 letter code of the country"
+msgstr "елдің 3 әріпті коды"
+
+msgid "3 years"
+msgstr "3 жыл"
+
+msgid "3 years ago"
+msgstr "3 жыл бұрын"
+
+msgid "30 days"
+msgstr "30 күн"
+
+msgid "30 days ago"
+msgstr "30 күн бұрын"
+
+msgid "30 minute"
+msgstr "30 минут"
+
+msgid "30 minutes"
+msgstr "30 минут"
+
+msgid "30 second"
+msgstr "30 секунд"
+
+msgid "30 seconds"
+msgstr "30 секунд"
+
+msgid "3D"
+msgstr "3D"
+
+msgid "4 weeks (freq=4W-MON)"
+msgstr "4 апта (жиілік=4W-MON)"
+
+msgid "5 minute"
+msgstr "5 минут"
+
+msgid "5 minutes"
+msgstr "5 минут"
+
+msgid "5 second"
+msgstr "5 секунд"
+
+msgid "5 seconds"
+msgstr "5 секунд"
+
+msgid "5/95 percentiles"
+msgstr "5/95 процентильдер"
+
+msgid "52 weeks"
+msgstr "52 апта"
+
+msgid "52 weeks ago"
+msgstr "52 апта бұрын"
+
+msgid "52 weeks starting Monday (freq=52W-MON)"
+msgstr "Дүйсенбіден басталатын 52 апта (жиілік=52W-MON)"
+
+msgid "6 hour"
+msgstr "6 сағат"
+
+msgid "6 hours"
+msgstr "6 сағат"
+
+msgid "60 days"
+msgstr "60 күн"
+
+msgid "7 calendar day frequency"
+msgstr "7 күнтізбелік күн жиілігі"
+
+msgid "7 days"
+msgstr "7 күн"
+
+msgid "7D"
+msgstr "7К"
+
+msgid "9/91 percentiles"
+msgstr "9/91 процентильдер"
+
+msgid "90 days"
+msgstr "90 күн"
+
+msgid ":"
+msgstr ":"
+
+msgid "< (Smaller than)"
+msgstr "< (Кіші)"
+
+msgid "<= (Smaller or equal)"
+msgstr "<= (Кіші немесе тең)"
+
+msgid "<enter SQL expression here>"
+msgstr "<SQL өрнегін осында енгізіңіз>"
+
+msgid "<new column>"
+msgstr "<жаңа баған>"
+
+msgid "<new metric>"
+msgstr "<жаңа өлшем>"
+
+msgid "<new spatial>"
+msgstr "<жаңа кеңістік>"
+
+msgid "<no type>"
+msgstr "<түрі жоқ>"
+
+msgid "== (Is equal)"
+msgstr "== (Тең)"
+
+msgid "> (Larger than)"
+msgstr "> (Үлкен)"
+
+msgid ">= (Larger or equal)"
+msgstr ">= (Үлкен немесе тең)"
+
+msgid "A Big Number"
+msgstr "Үлкен сан"
+
+msgid "A comma separated list of columns that should be parsed as dates"
+msgstr "Күндер ретінде талдануы керек үтірмен ажыратылған бағандар тізімі"
+
+msgid "A comma-separated list of schemas that files are allowed to upload to."
+msgstr ""
+"Файлдарды жүктеуге рұқсат етілген үтірмен ажыратылған схемалар тізімі."
+
+msgid "A database port is required when connecting via SSH Tunnel."
+msgstr "SSH туннелі арқылы қосылу кезінде дерекқор порты қажет."
+
+msgid "A database with the same name already exists."
+msgstr "Осы атаумен дерекқор бұрыннан бар."
+
+msgid "A date is required when using custom date shift"
+msgstr "Пайдаланушы күнін ауыстыруды пайдалану кезінде күн қажет"
+
+#, python-brace-format
+msgid ""
+"A dictionary with column names and their data types if you need to change "
+"the defaults. Example: {\"user_id\":\"int\"}. Check Python's Pandas library "
+"for supported data types."
+msgstr ""
+"Әдепкі мәндерді өзгерту қажет болса, баған атаулары мен олардың деректер "
+"түрлері бар сөздік. Мысалы: {\"user_id\":\"int\"}. Қолдау көрсетілетін "
+"деректер түрлері үшін Python Pandas кітапханасын тексеріңіз."
+
+msgid ""
+"A full URL pointing to the location of the built plugin (could be hosted on "
+"a CDN for example)"
+msgstr ""
+"Құрастырылған плагиннің орналасқан жерін көрсететін толық URL (мысалы, CDN-"
+"де орналасуы мүмкін)"
+
+msgid "A handlebars template that is applied to the data"
+msgstr "Деректерге қолданылатын handlebars шаблоны"
+
+msgid "A human-friendly name"
+msgstr "Адамға түсінікті атау"
+
+msgid ""
+"A list of domain names that can embed this dashboard. Leaving this field "
+"empty will allow embedding from any domain."
+msgstr ""
+"Осы дашбордты енгізе алатын домен атауларының тізімі. Бұл өрісті бос қалдыру"
+" кез келген доменнен ендіруге мүмкіндік береді."
+
+msgid "A list of tags that have been applied to this chart."
+msgstr "Осы диаграммаға қолданылған тегтер тізімі."
+
+msgid "A list of tags that have been applied to this dashboard."
+msgstr "Осы дашбордқа қолданылған тегтер тізімі."
+
+msgid ""
+"A list of users who can alter the chart. Searchable by name or username."
+msgstr ""
+"Диаграмманы өзгерте алатын пайдаланушылар тізімі. Аты немесе логині бойынша "
+"іздеуге болады."
+
+msgid "A map of the world, that can indicate values in different countries."
+msgstr "Әртүрлі елдердегі мәндерді көрсете алатын әлем картасы."
+
+msgid ""
+"A map that takes rendering circles with a variable radius at "
+"latitude/longitude coordinates"
+msgstr ""
+"Ендік/бойлық координаттарында айнымалы радиусы бар шеңберлерді көрсететін "
+"карта"
+
+msgid "A metric to use for color"
+msgstr "Түс үшін қолданылатын өлшем"
+
+msgid "A new chart and dashboard will be created."
+msgstr "Жаңа диаграмма мен дашборд жасалады."
+
+msgid "A new chart will be created."
+msgstr "Жаңа диаграмма жасалады."
+
+msgid "A new dashboard will be created."
+msgstr "Жаңа дашборд жасалады."
+
+msgid ""
+"A polar coordinate chart where the circle is broken into wedges of equal "
+"angle, and the value represented by any wedge is illustrated by its area, "
+"rather than its radius or sweep angle."
+msgstr ""
+"Шеңбер тең бұрышты сыналарға бөлінген полярлық координаталар диаграммасы "
+"және кез келген сынамен ұсынылған мән оның радиусы немесе бұрышы емес, оның "
+"ауданымен суреттеледі."
+
+msgid "A readable URL for your dashboard"
+msgstr "Дашбордыңызың оқылатын URL мекенжайы"
+
+msgid ""
+"A reference to the [Time] configuration, taking granularity into account"
+msgstr "[Уақыт] конфигурациясына сілтеме, түйіршіктілікті ескере отырып"
+
+#, python-format
+msgid "A report named \"%(name)s\" already exists"
+msgstr "\"%(name)s\" атты есеп бұрыннан бар"
+
+msgid "A reusable dataset will be saved with your chart."
+msgstr "Қайта пайдаланылатын деректер жиыны диаграммаңызбен бірге сақталады."
+
+msgid ""
+"A set of parameters that become available in the query using Jinja "
+"templating syntax"
+msgstr ""
+"Jinja шаблон синтаксисін пайдаланып сұрауда қолжетімді болатын параметрлер "
+"жиынтығы"
+
+msgid "A timeout occurred while executing the query."
+msgstr "Сұрауды орындау кезінде күту уақыты аяқталды."
+
+msgid "A timeout occurred while generating a csv."
+msgstr "CSV жасау кезінде күту уақыты аяқталды."
+
+msgid "A timeout occurred while generating a dataframe."
+msgstr "Деректер фреймін жасау кезінде күту уақыты аяқталды."
+
+msgid "A timeout occurred while taking a screenshot."
+msgstr "Скриншот түсіру кезінде күту уақыты аяқталды."
+
+msgid "A valid color scheme is required"
+msgstr "Жарамды түс схемасы қажет"
+
+msgid ""
+"A waterfall chart is a form of data visualization that helps in understanding\n"
+"          the cumulative effect of sequentially introduced positive or negative values.\n"
+"          These intermediate values can either be time based or category based."
+msgstr ""
+"Сарқырама диаграммасы - дәйекті түрде енгізілген оң немесе теріс мәндердің "
+"жиынтық әсерін түсінуге көмектесетін деректерді визуализациялау түрі. Бұл "
+"аралық мәндер уақытқа немесе санатқа негізделген болуы мүмкін."
+
+msgid "AND"
+msgstr "ЖӘНЕ"
+
+msgid "APPLY"
+msgstr "ҚОЛДАНУ"
+
+msgid "APR"
+msgstr "СӘУ"
+
+msgid "AQE"
+msgstr "AQE"
+
+msgid "AUG"
+msgstr "ТАМ"
+
+msgid "About"
+msgstr "Туралы"
+
+msgid "Access & ownership"
+msgstr "Қолжетімділік және иелік"
+
+msgid "Access token"
+msgstr "Қолжетімділік токені"
+
+msgid "Action"
+msgstr "Әрекет"
+
+msgid "Action Log"
+msgstr "Әрекеттер журналы"
+
+msgid "Action Logs"
+msgstr "Әрекеттер журналдары"
+
+msgid "Actions"
+msgstr "Әрекеттер"
+
+msgid "Active"
+msgstr "Белсенді"
+
+msgid "Actual Values"
+msgstr "Нақты мәндер"
+
+msgid "Actual range for comparison"
+msgstr "Салыстыру үшін нақты ауқым"
+
+msgid "Actual time range"
+msgstr "Нақты уақыт ауқымы"
+
+msgid "Actual value"
+msgstr "Нақты мән"
+
+msgid "Actual values"
+msgstr "Нақты мәндер"
+
+msgid "Adaptive formatting"
+msgstr "Адаптивті пішімдеу"
+
+msgid "Add"
+msgstr "Қосу"
+
+msgid "Add BCC Recipients"
+msgstr "BCC алушыларын қосу"
+
+msgid "Add CC Recipients"
+msgstr "CC алушыларын қосу"
+
+msgid "Add CSS template"
+msgstr "CSS шаблонын қосу"
+
+msgid "Add Dashboard"
+msgstr "Дашборд қосу"
+
+msgid "Add Group"
+msgstr "Топ қосу"
+
+msgid "Add Layer"
+msgstr "Қабат қосу"
+
+msgid "Add Log"
+msgstr "Жазба қосу"
+
+msgid ""
+"Add Query A and Query B identifiers to tooltips to help differentiate series"
+msgstr ""
+"Серияларды ажыратуға көмектесу үшін кеңестерге А сұрауы және В сұрауы "
+"идентификаторларын қосыңыз"
+
+msgid "Add Role"
+msgstr "Рөл қосу"
+
+msgid "Add Rule"
+msgstr "Ереже қосу"
+
+msgid "Add Tag"
+msgstr "Тег қосу"
+
+msgid "Add User"
+msgstr "Пайдаланушы қосу"
+
+msgid "Add a Plugin"
+msgstr "Плагин қосу"
+
+msgid "Add a dataset"
+msgstr "Деректер жиынын қосу"
+
+msgid "Add a new tab"
+msgstr "Жаңа қойынды қосу"
+
+msgid "Add a new tab to create SQL Query"
+msgstr "SQL сұрауын жасау үшін жаңа қойынды қосыңыз"
+
+msgid "Add additional custom parameters"
+msgstr "Қосымша реттелетін параметрлерді қосу"
+
+msgid "Add alert"
+msgstr "Ескерту қосу"
+
+msgid "Add an annotation layer"
+msgstr "Аннотация қабатын қосу"
+
+msgid "Add an item"
+msgstr "Элемент қосу"
+
+msgid "Add and edit filters"
+msgstr "Сүзгілерді қосу және өңдеу"
+
+msgid "Add annotation"
+msgstr "Аннотация қосу"
+
+msgid "Add annotation layer"
+msgstr "Аннотация қабатын қосу"
+
+msgid "Add another notification method"
+msgstr "Басқа хабарлау әдісін қосу"
+
+msgid "Add calculated columns to dataset in \"Edit datasource\" modal"
+msgstr ""
+"\"Дереккөзді өңдеу\" терезесінде деректер жиынына есептелген бағандарды "
+"қосыңыз"
+
+msgid "Add calculated temporal columns to dataset in \"Edit datasource\" modal"
+msgstr ""
+"\"Дереккөзді өңдеу\" терезесінде деректер жиынына есептелген уақытша "
+"бағандарды қосыңыз"
+
+msgid "Add certification details for this dashboard"
+msgstr "Осы дашборд үшін сертификаттау мәліметтерін қосу"
+
+msgid "Add color for positive/negative change"
+msgstr "Оң/теріс өзгеріс үшін түс қосу"
+
+msgid "Add colors to cell bars for +/-"
+msgstr "+/- үшін ұяшық жолақтарына түстер қосу"
+
+msgid "Add cross-filter"
+msgstr "Кросс-сүзгі қосу"
+
+msgid "Add custom scoping"
+msgstr "Арнайы ауқымды қосу"
+
+msgid "Add dataset columns here to group the pivot table columns."
+msgstr ""
+"Жиынтық кесте бағандарын топтау үшін осы жерге деректер жиыны бағандарын "
+"қосыңыз."
+
+msgid "Add delivery method"
+msgstr "Жеткізу әдісін қосу"
+
+msgid "Add description of your tag"
+msgstr "Тегіңіздің сипаттамасын қосыңыз"
+
+msgid "Add description that will be displayed when hovering over the label..."
+msgstr "Белгінің үстіне барғанда көрсетілетін сипаттаманы қосыңыз..."
+
+# Если переводить дословно "Добавить разделитель", то поедет верстка
+msgid "Add divider"
+msgstr "Бөлгішті қосу"
+
+msgid "Add dynamic group by"
+msgstr "Динамикалық топтауды қосу"
+
+msgid "Add extra connection information."
+msgstr "Қосымша байланыс ақпаратын қосу."
+
+# Если переводить дословно "Добавить фильтр", то поедет верстка
+msgid "Add filter"
+msgstr "Сүзгі қосу"
+
+msgid ""
+"Add filter clauses to control the filter's source query,\n"
+"                    though only in the context of the autocomplete i.e., these conditions\n"
+"                    do not impact how the filter is applied to the dashboard. This is useful\n"
+"                    when you want to improve the query's performance by only scanning a subset\n"
+"                    of the underlying data or limit the available values displayed in the filter."
+msgstr ""
+"Сүзгінің бастапқы сұрауын басқару үшін сүзгі шарттарын қосыңыз, бірақ тек "
+"автоматты толтыру контекстінде, яғни бұл шарттар сүзгінің бақылау тақтасына "
+"қалай қолданылатынына әсер етпейді. Бұл негізгі деректердің ішкі жиынын ғана"
+" сканерлеу немесе сүзгіде көрсетілетін қолжетімді мәндерді шектеу арқылы "
+"сұраудың өнімділігін жақсартқыңыз келгенде пайдалы."
+
+msgid "Add item"
+msgstr "Элемент қосу"
+
+msgid "Add metric"
+msgstr "Өлшем қосу"
+
+msgid "Add metrics to dataset in \"Edit datasource\" modal"
+msgstr "\"Дереккөзді өңдеу\" терезесінде деректер жиынына өлшемдер қосыңыз"

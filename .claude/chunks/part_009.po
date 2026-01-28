@@ -1,0 +1,516 @@
+#
+msgid ""
+msgstr ""
+
+msgid "Database error"
+msgstr "Дерекқор қатесі"
+
+msgid "Database is offline."
+msgstr "Дерекқор қазір оффлайн."
+
+msgid "Database is required for alerts"
+msgstr "Ескертулер үшін дерекқор қажет"
+
+msgid "Database name"
+msgstr "Дерекқор атауы"
+
+msgid "Database not found."
+msgstr "Дерекқор табылмады."
+
+msgid "Database parameters are invalid."
+msgstr "Дерекқор параметрлері жарамсыз."
+
+msgid "Database passwords"
+msgstr "Дерекқор құпия сөздері"
+
+msgid "Database port"
+msgstr "Дерекқор порты"
+
+msgid "Database schema is not allowed for csv uploads."
+msgstr "Бұл дерекқор схемасына CSV файлдарын жүктеуге рұқсат етілмейді."
+
+msgid "Database settings updated"
+msgstr "Дерекқор параметрлері жаңартылды"
+
+msgid "Database type does not support file uploads."
+msgstr "Дерекқор түрі файлдарды жүктеуді қолдамайды."
+
+msgid "Database upload file failed"
+msgstr "Дерекқорға файлды жүктеу сәтсіз аяқталды"
+
+msgid "Database upload file failed, while saving metadata"
+msgstr ""
+"Метадеректерді сақтау кезінде дерекқорға файлды жүктеу сәтсіз аяқталды"
+
+msgid "Databases"
+msgstr "Дерекқорлар"
+
+msgid "Dataset"
+msgstr "Деректер жиыны"
+
+#, python-format
+msgid "Dataset %(table)s already exists"
+msgstr "Деректер жиыны %(table)s қазірдің өзінде бар"
+
+msgid "Dataset Name"
+msgstr "Деректер жиынының атауы"
+
+msgid "Dataset column delete failed."
+msgstr "Деректер жиынының бағанын жою сәтсіз аяқталды."
+
+msgid "Dataset column not found."
+msgstr "Деректер жиынының бағаны табылмады."
+
+msgid "Dataset could not be created."
+msgstr "Деректер жиыны жасалмады."
+
+msgid "Dataset could not be duplicated."
+msgstr "Деректер жиынын көшіру мүмкін болмады."
+
+msgid "Dataset could not be updated."
+msgstr "Деректер жиыны жаңартылмады."
+
+msgid "Dataset does not exist"
+msgstr "Деректер жиыны жоқ"
+
+msgid "Dataset imported"
+msgstr "Деректер жиыны импортталды"
+
+msgid "Dataset is required"
+msgstr "Деректер жиыны қажет"
+
+msgid "Dataset metric delete failed."
+msgstr "Деректер жиынының өлшемін жою сәтсіз аяқталды."
+
+msgid "Dataset metric not found."
+msgstr "Деректер жиынының өлшемі табылмады."
+
+#, fuzzy
+msgid ""
+"Dataset must be selected when \"Dynamic group by value is required\" is "
+"enabled"
+msgstr ""
+"\"Мән бойынша динамикалық топтастыру қажет\" қосылған кезде деректер жиыны "
+"таңдалуы керек"
+
+msgid "Dataset name"
+msgstr "Деректер жиынының атауы"
+
+msgid "Dataset parameters are invalid."
+msgstr "Деректер жиынының параметрлері жарамсыз."
+
+#, python-format
+msgid "Dataset schema is invalid, caused by: %(error)s"
+msgstr "Деректер жиынының схемасы жарамсыз, себебі: %(error)s"
+
+msgid "Datasets"
+msgstr "Деректер жиындары"
+
+msgid ""
+"Datasets can be created from database tables or SQL queries. Select a "
+"database table to the left or "
+msgstr ""
+"Деректер жиындарын дерекқор кестелерінен немесе SQL сұрауларынан жасауға "
+"болады. Сол жақтағы дерекқор кестесін таңдаңыз немесе "
+
+msgid "Datasets could not be deleted."
+msgstr "Деректер жиындарын жою мүмкін болмады."
+
+msgid "Datasets do not contain a temporal column"
+msgstr "Деректер жиындарында уақыт бағаны жоқ"
+
+msgid "Datasource"
+msgstr "Дереккөз"
+
+msgid "Datasource & Chart Type"
+msgstr "Дереккөз және диаграмма түрі"
+
+msgid "Datasource does not exist"
+msgstr "Дереккөз жоқ"
+
+msgid "Datasource is required for validation"
+msgstr "Тексеру үшін дереккөз қажет"
+
+msgid "Datasource type is invalid"
+msgstr "Дереккөз түрі жарамсыз"
+
+msgid "Datasource type is required when datasource_id is given"
+msgstr "Datasource_id берілген кезде дереккөз түрі қажет"
+
+msgid "Date Time Format"
+msgstr "Күн-уақыт пішімі"
+
+msgid "Date format"
+msgstr "Күн пішімі"
+
+msgid "Date format string"
+msgstr "Күн пішімінің жолы"
+
+msgid "Date/Time"
+msgstr "Күн/Уақыт"
+
+msgid ""
+"Datetime column not provided as part table configuration and is required by "
+"this type of chart"
+msgstr ""
+"Күн-уақыт бағаны кесте конфигурациясының бөлігі ретінде берілмеген және "
+"диаграмманың бұл түрі үшін қажет"
+
+msgid "Datetime format"
+msgstr "Күн-уақыт пішімі"
+
+msgid "Day"
+msgstr "Күн"
+
+msgid "Day (freq=D)"
+msgstr "Күн (жиілік=D)"
+
+#, python-format
+msgid "Days %s"
+msgstr "Күндер %s"
+
+msgid "Db engine did not return all queried columns"
+msgstr "Дерекқор қозғалтқышы барлық сұралған бағандарды қайтармады"
+
+msgid "Deactivate"
+msgstr "Өшіру"
+
+msgid "December"
+msgstr "Желтоқсан"
+
+msgid "Decides which column or measure to sort the base axis by."
+msgstr ""
+"Негізгі осьті қай баған немесе өлшем бойынша сұрыптау керектігін шешеді."
+
+msgid "Decimal character"
+msgstr "Ондық таңба"
+
+msgid "Deck.gl - 3D Grid"
+msgstr "Deck.gl - 3D торы"
+
+msgid "Deck.gl - 3D HEX"
+msgstr "Deck.gl - 3D алтыбұрыш"
+
+msgid "Deck.gl - Arc"
+msgstr "Deck.gl - Доға"
+
+msgid "Deck.gl - Contour"
+msgstr "Deck.gl - Контур"
+
+msgid "Deck.gl - GeoJSON"
+msgstr "Deck.gl - GeoJSON"
+
+msgid "Deck.gl - Heatmap"
+msgstr "Deck.gl - Жылу картасы"
+
+msgid "Deck.gl - Multiple Layers"
+msgstr "Deck.gl - Бірнеше қабаттар"
+
+msgid "Deck.gl - Paths"
+msgstr "Deck.gl - Жолдар"
+
+msgid "Deck.gl - Polygon"
+msgstr "Deck.gl - Полигон"
+
+msgid "Deck.gl - Scatter plot"
+msgstr "Deck.gl - Шашыраңқы диаграмма"
+
+msgid "Deck.gl - Screen Grid"
+msgstr "Deck.gl - Экран торы"
+
+msgid "Decrease"
+msgstr "Азайту"
+
+msgid "Decrease color"
+msgstr "Азайту түсі"
+
+msgid "Decrease label"
+msgstr "Азайту белгісі"
+
+msgid "Default"
+msgstr "Әдепкі"
+
+msgid "Default Catalog"
+msgstr "Әдепкі каталог"
+
+msgid "Default Schema"
+msgstr "Әдепкі схема"
+
+msgid "Default URL"
+msgstr "Әдепкі URL"
+
+msgid ""
+"Default URL to redirect to when accessing from the dataset list page. "
+"Accepts relative URLs such as"
+msgstr ""
+"Деректер жиынының тізім бетінен кірген кезде қайта бағытталатын әдепкі URL. "
+"Мынадай салыстырмалы URL мекенжайларын қабылдайды"
+
+msgid "Default Value"
+msgstr "Әдепкі мән"
+
+msgid "Default color"
+msgstr "Әдепкі түс"
+
+msgid "Default datetime"
+msgstr "Әдепкі күн-уақыт"
+
+msgid "Default latitude"
+msgstr "Әдепкі ендік"
+
+msgid "Default longitude"
+msgstr "Әдепкі бойлық"
+
+msgid ""
+"Default minimal column width in pixels, actual width may still be larger "
+"than this if other columns don't need much space"
+msgstr ""
+"Пиксельдегі әдепкі минималды баған ені, егер басқа бағандар көп орынды қажет"
+" етпесе, нақты ені бұдан үлкен болуы мүмкін"
+
+#, fuzzy
+msgid ""
+"Default value is required when \"Dynamic group by value is required\" is "
+"enabled"
+msgstr ""
+"\"Мән бойынша динамикалық топтастыру қажет\" қосылған кезде әдепкі мән қажет"
+
+#, fuzzy
+msgid ""
+"Default value must be set when \"Dynamic group by has a default value\" is "
+"checked"
+msgstr ""
+"\"Динамикалық топтастыруда әдепкі мән бар\" белгіленген кезде әдепкі мән "
+"орнатылуы керек"
+
+#, fuzzy
+msgid ""
+"Default value must be set when \"Dynamic group by value is required\" is "
+"checked"
+msgstr ""
+"\"Мән бойынша динамикалық топтастыру қажет\" белгіленген кезде әдепкі мән "
+"орнатылуы керек"
+
+msgid "Default value must be set when \"Filter has default value\" is checked"
+msgstr "\"Сүзгіде әдепкі мән бар\" белгіленген кезде әдепкі мән орнатылуы керек"
+
+msgid "Default value must be set when \"Filter value is required\" is checked"
+msgstr "\"Сүзгі мәні қажет\" белгіленген кезде әдепкі мән орнатылуы керек"
+
+msgid ""
+"Default value set automatically when \"Select first filter value by "
+"default\" is checked"
+msgstr ""
+"\"Әдепкі бойынша бірінші сүзгі мәнін таңдау\" белгіленген кезде әдепкі мән "
+"автоматты түрде орнатылады"
+
+msgid ""
+"Define a function that receives the input and outputs the content for a "
+"tooltip"
+msgstr ""
+"Кірісті қабылдайтын және кеңес үшін мазмұнды шығаратын функцияны анықтаңыз"
+
+msgid "Define a function that returns a URL to navigate to when user clicks"
+msgstr ""
+"Пайдаланушы басқан кезде өту үшін URL мекенжайын қайтаратын функцияны "
+"анықтаңыз"
+
+msgid ""
+"Define a javascript function that receives the data array used in the "
+"visualization and is expected to return a modified version of that array. "
+"This can be used to alter properties of the data, filter, or enrich the "
+"array."
+msgstr ""
+"Визуализацияда пайдаланылатын деректер массивін қабылдайтын және сол "
+"массивтің өзгертілген нұсқасын қайтарады деп күтілетін javascript функциясын"
+" анықтаңыз. Мұны деректердің қасиеттерін өзгерту, сүзу немесе массивті "
+"байыту үшін пайдалануға болады."
+
+msgid "Define color breakpoints for the data"
+msgstr "Деректер үшін түс үзіліс нүктелерін анықтаңыз"
+
+msgid ""
+"Define contour layers. Isolines represent a collection of line segments that"
+" serparate the area above and below a given threshold. Isobands represent a "
+"collection of polygons that fill the are containing values in a given "
+"threshold range."
+msgstr ""
+"Контурлық қабаттарды анықтаңыз. Изосызықтар берілген табалдырықтан жоғары "
+"және төмен аймақты бөлетін сызық сегменттерінің жиынтығын білдіреді. "
+"Изожолақтар берілген табалдырық диапазонындағы мәндерді қамтитын аймақты "
+"толтыратын көпбұрыштар жиынтығын білдіреді."
+
+msgid "Define delivery schedule, timezone, and frequency settings."
+msgstr "Жеткізу кестесін, уақыт белдеуін және жиілік параметрлерін анықтаңыз."
+
+msgid "Define the database, SQL query, and triggering conditions for alert."
+msgstr ""
+"Ескерту үшін дерекқорды, SQL сұрауын және іске қосу шарттарын анықтаңыз."
+
+msgid "Defined through system configuration."
+msgstr "Жүйе конфигурациясы арқылы анықталған."
+
+msgid ""
+"Defines a rolling window function to apply, works along with the [Periods] "
+"text box"
+msgstr ""
+"Қолданылатын жылжымалы терезе функциясын анықтайды, [Кезеңдер] мәтіндік "
+"жолағымен бірге жұмыс істейді"
+
+msgid "Defines the grid size in pixels"
+msgstr "Тор өлшемін пиксельмен анықтайды"
+
+msgid ""
+"Defines the grouping of entities. Each series is represented by a specific "
+"color in the chart."
+msgstr ""
+"Нысандарды топтастыруды анықтайды. Әрбір қатар диаграммада белгілі бір "
+"түспен ұсынылған."
+
+msgid ""
+"Defines the grouping of entities. Each series is shown as a specific color "
+"on the chart and has a legend toggle"
+msgstr ""
+"Нысандарды топтастыруды анықтайды. Әрбір қатар диаграммада белгілі бір "
+"түспен көрсетілген және шартты белгілер қосқышы бар"
+
+msgid ""
+"Defines the size of the rolling window function, relative to the time "
+"granularity selected"
+msgstr ""
+"Таңдалған уақыт түйіршіктілігіне қатысты жылжымалы терезе функциясының "
+"өлшемін анықтайды"
+
+msgid ""
+"Defines the value that determines the boundary between different regions or "
+"levels in the data "
+msgstr ""
+"Деректердегі әртүрлі аймақтар немесе деңгейлер арасындағы шекараны "
+"анықтайтын мәнді анықтайды "
+
+msgid ""
+"Defines whether the step should appear at the beginning, middle or end "
+"between two data points"
+msgstr ""
+"Қадамның екі деректер нүктесінің басында, ортасында немесе соңында пайда "
+"болуы керектігін анықтайды"
+
+msgid "Delete"
+msgstr "Жою"
+
+#, python-format
+msgid "Delete %s?"
+msgstr "%s жою керек пе?"
+
+msgid "Delete Annotation?"
+msgstr "Аннотацияны жою керек пе?"
+
+msgid "Delete Database?"
+msgstr "Дерекқорды жою керек пе?"
+
+msgid "Delete Dataset?"
+msgstr "Деректер жиынын жою керек пе?"
+
+msgid "Delete Group?"
+msgstr "Топты жою керек пе?"
+
+msgid "Delete Layer?"
+msgstr "Қабатты жою керек пе?"
+
+msgid "Delete Query?"
+msgstr "Сұрауды жою керек пе?"
+
+msgid "Delete Report?"
+msgstr "Есепті жою керек пе?"
+
+msgid "Delete Role?"
+msgstr "Рөлді жою керек пе?"
+
+msgid "Delete Template?"
+msgstr "Шаблонды жою керек пе?"
+
+msgid "Delete Theme?"
+msgstr "Тақырыпты жою керек пе?"
+
+msgid "Delete User?"
+msgstr "Пайдаланушыны жою керек пе?"
+
+msgid "Delete all Really?"
+msgstr "Шынымен барлығын жою керек пе?"
+
+msgid "Delete annotation"
+msgstr "Аннотацияны жою"
+
+msgid "Delete dashboard tab?"
+msgstr "Дашборд қойындысын жою керек пе?"
+
+msgid "Delete database"
+msgstr "Дерекқорды жою"
+
+msgid "Delete email report"
+msgstr "Email есебін жою"
+
+msgid "Delete group"
+msgstr "Топты жою"
+
+msgid "Delete query"
+msgstr "Сұрауды жою"
+
+msgid "Delete role"
+msgstr "Рөлді жою"
+
+msgid "Delete template"
+msgstr "Шаблонды жою"
+
+msgid "Delete theme"
+msgstr "Тақырыпты жою"
+
+msgid "Delete this container and save to remove this message."
+msgstr "Бұл хабарды алып тастау үшін осы контейнерді жойып, сақтаңыз."
+
+msgid "Delete user"
+msgstr "Пайдаланушыны жою"
+
+msgid "Delete user registration"
+msgstr "Пайдаланушы тіркеуін жою"
+
+msgid "Delete user registration?"
+msgstr "Пайдаланушы тіркеуін жою керек пе?"
+
+msgid "Deleted"
+msgstr "Жойылды"
+
+#, python-format
+msgid "Deleted %(num)d annotation"
+msgid_plural "Deleted %(num)d annotations"
+msgstr[0] "%(num)d аннотация жойылды"
+msgstr[1] "%(num)d аннотация жойылды"
+msgstr[2] "%(num)d аннотация жойылды"
+
+#, python-format
+msgid "Deleted %(num)d annotation layer"
+msgid_plural "Deleted %(num)d annotation layers"
+msgstr[0] "%(num)d аннотация қабаты жойылды"
+msgstr[1] "%(num)d аннотация қабаты жойылды"
+msgstr[2] "%(num)d аннотация қабаты жойылды"
+
+#, python-format
+msgid "Deleted %(num)d chart"
+msgid_plural "Deleted %(num)d charts"
+msgstr[0] "%(num)d диаграмма жойылды"
+msgstr[1] "%(num)d диаграмма жойылды"
+msgstr[2] "%(num)d диаграмма жойылды"
+
+#, python-format
+msgid "Deleted %(num)d css template"
+msgid_plural "Deleted %(num)d css templates"
+msgstr[0] "%(num)d CSS үлгісі жойылды"
+msgstr[1] "%(num)d CSS үлгісі жойылды"
+msgstr[2] "%(num)d CSS үлгісі жойылды"
+
+#, python-format
+msgid "Deleted %(num)d dashboard"
+msgid_plural "Deleted %(num)d dashboards"
+msgstr[0] "Удален %(num)d дашборд"
+msgstr[1] "Удалены %(num)d дашборда"
+msgstr[2] "Удалено %(num)d дашбордов"

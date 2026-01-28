@@ -1,0 +1,500 @@
+#
+msgid ""
+msgstr ""
+
+msgid "No groups"
+msgstr "Топтар жоқ"
+
+msgid "No groups yet"
+msgstr "Әзірше топтар жоқ"
+
+msgid "No items"
+msgstr "Элементтер жоқ"
+
+msgid "No matching records found"
+msgstr "Сәйкес жазбалар табылмады"
+
+msgid "No records found"
+msgstr "Жазбалар табылмады"
+
+msgid "No results"
+msgstr "Нәтижелер жоқ"
+
+msgid "No results found"
+msgstr "Нәтижелер табылмады"
+
+msgid "No results match your filter criteria"
+msgstr "Сүзгі шарттарына сәйкес нәтижелер табылмады"
+
+msgid "No results were returned for this query"
+msgstr "Бұл сұрау бойынша нәтижелер қайтарылмады"
+
+msgid ""
+"No results were returned for this query. If you expected results to be "
+"returned, ensure any filters are configured properly and the datasource "
+"contains data for the selected time range."
+msgstr ""
+"Бұл сұрау бойынша нәтижелер қайтарылмады. Егер сіз нәтижелерді күтсеңіз, "
+"сүзгілердің дұрыс бапталғанын және дереккөзде таңдалған уақыт аралығы үшін "
+"деректер бар екенін тексеріңіз."
+
+msgid "No roles"
+msgstr "Рөлдер жоқ"
+
+msgid "No roles yet"
+msgstr "Әзірше рөлдер жоқ"
+
+msgid "No rows were returned for this dataset"
+msgstr "Бұл датасет үшін жолдар қайтарылмады"
+
+msgid "No samples were returned for this dataset"
+msgstr "Бұл датасет үшін үлгілер қайтарылмады"
+
+msgid "No saved expressions found"
+msgstr "Сақталған өрнектер табылмады"
+
+msgid "No saved metrics found"
+msgstr "Сақталған өлшемдер табылмады"
+
+msgid "No stored results found, you need to re-run your query"
+msgstr "Сақталған нәтижелер табылмады, сұрауды қайта іске қосу керек"
+
+msgid "No such column found. To filter on a metric, try the Custom SQL tab."
+msgstr ""
+"Мұндай баған табылмады. Өлшем бойынша сүзу үшін Custom SQL қойындысын "
+"қолданып көріңіз."
+
+msgid "No table columns"
+msgstr "Кесте бағандары жоқ"
+
+msgid "No temporal columns found"
+msgstr "Уақыт бағандары табылмады"
+
+msgid "No time columns"
+msgstr "Уақыт бағандары жоқ"
+
+msgid "No user registrations yet"
+msgstr "Әзірше тіркелген пайдаланушылар жоқ"
+
+msgid "No users yet"
+msgstr "Әзірше пайдаланушылар жоқ"
+
+msgid "No validator found (configured for the engine)"
+msgstr "Валидатор табылмады (қозғалтқыш үшін бапталған)"
+
+#, python-format
+msgid ""
+"No validator named %(validator_name)s found (configured for the "
+"%(engine_spec)s engine)"
+msgstr ""
+"%(validator_name)s атты валидатор табылмады (%(engine_spec)s қозғалтқышы "
+"үшін бапталған)"
+
+msgid "Node label position"
+msgstr "Түйін белгісінің орны"
+
+msgid "Node select mode"
+msgstr "Түйінді таңдау режимі"
+
+msgid "Node size"
+msgstr "Түйін өлшемі"
+
+msgid "None"
+msgstr "Жоқ"
+
+msgid "None -> Arrow"
+msgstr "Жоқ -> Көрсеткі"
+
+msgid "None -> None"
+msgstr "Жоқ -> Жоқ"
+
+msgid "Normal"
+msgstr "Қалыпты"
+
+msgid "Normalize"
+msgstr "Нормалау"
+
+msgid "Normalize Across"
+msgstr "Бойынша нормалау"
+
+msgid "Normalize column names"
+msgstr "Баған атауларын нормалау"
+
+msgid "Normalized"
+msgstr "Нормаланған"
+
+msgid "Not Contains"
+msgstr "Құрамында жоқ"
+
+msgid "Not Equal"
+msgstr "Тең емес"
+
+msgid "Not Time Series"
+msgstr "Уақыттық қатар емес"
+
+msgid "Not a valid ZIP file"
+msgstr "Жарамсыз ZIP файлы"
+
+msgid "Not added to any dashboard"
+msgstr "Ешбір дашбордқа қосылмаған"
+
+msgid "Not all required fields are complete. Please provide the following:"
+msgstr "Барлық міндетті өрістер толтырылмаған. Келесіні қамтамасыз етіңіз:"
+
+msgid "Not available"
+msgstr "Қолжетімсіз"
+
+msgid "Not defined"
+msgstr "Анықталмаған"
+
+msgid "Not equal to (≠)"
+msgstr "Тең емес (≠)"
+
+msgid "Not in"
+msgstr "Ішінде емес"
+
+msgid "Not null"
+msgstr "Null емес"
+
+msgid "Not set"
+msgstr "Орнатылмаған"
+
+msgid "Not triggered"
+msgstr "Іске қосылмаған"
+
+msgid "Not up to date"
+msgstr "Өзекті емес"
+
+msgid "Nothing here yet"
+msgstr "Мұнда әзірше ештеңе жоқ"
+
+msgid "Nothing triggered"
+msgstr "Ештеңе іске қосылмаған"
+
+msgid "Notification Method"
+msgstr "Хабарландыру әдісі"
+
+msgid "Notification method"
+msgstr "Хабарландыру әдісі"
+
+msgid "November"
+msgstr "Қараша"
+
+msgid "Now"
+msgstr "Қазір"
+
+msgid "Null Values"
+msgstr "Null мәндері"
+
+msgid "Null imputation"
+msgstr "Null мәндерін толтыру"
+
+msgid "Null or Empty"
+msgstr "Null немесе Бос"
+
+msgid "Number Format"
+msgstr "Сан пішімі"
+
+msgid ""
+"Number bounds used for color encoding from red to blue.\n"
+"               Reverse the numbers for blue to red. To get pure red or blue,\n"
+"               you can enter either only min or max."
+msgstr ""
+"Қызылдан көкке дейін түсті кодтау үшін қолданылатын сандық шектер.\n"
+"               Көктен қызылға ауысу үшін сандарды керісінше өзгертіңіз. Таза қызыл немесе көк түсті алу үшін,\n"
+"               тек min немесе max мәндерін енгізуге болады."
+
+msgid "Number format"
+msgstr "Сан пішімі"
+
+msgid "Number format string"
+msgstr "Сан пішімінің жолы"
+
+msgid "Number formatting"
+msgstr "Сандарды пішімдеу"
+
+msgid "Number of buckets to group data"
+msgstr "Деректерді топтауға арналған себеттер саны"
+
+msgid "Number of charts per row when not fitting dynamically"
+msgstr "Динамикалық сыймаған жағдайда бір жолдағы диаграммалар саны"
+
+msgid "Number of charts to display per row"
+msgstr "Бір жолда көрсетілетін диаграммалар саны"
+
+msgid "Number of decimal digits to round numbers to"
+msgstr "Сандарды дөңгелектеуге арналған ондық разрядтар саны"
+
+msgid "Number of decimal places with which to display lift values"
+msgstr "Lift мәндерін көрсетуге арналған ондық таңбалар саны"
+
+msgid "Number of decimal places with which to display p-values"
+msgstr "p-мәндерін көрсетуге арналған ондық таңбалар саны"
+
+msgid ""
+"Number of periods to compare against. You can use negative numbers to "
+"compare from the beginning of the time range."
+msgstr ""
+"Салыстыруға арналған кезеңдер саны. Уақыт ауқымының басынан салыстыру үшін "
+"теріс сандарды қолдануға болады."
+
+msgid "Number of periods to ratio against"
+msgstr "Қатынас жасауға арналған кезеңдер саны"
+
+msgid "Number of rows of file to read. Leave empty (default) to read all rows"
+msgstr ""
+"Оқылатын файл жолдарының саны. Барлық жолдарды оқу үшін бос қалдырыңыз "
+"(әдепкі)"
+
+msgid "Number of rows to skip at start of file."
+msgstr "Файл басында өткізіп жіберетін жолдар саны."
+
+msgid "Number of split segments on the axis"
+msgstr "Остегі бөлінген сегменттер саны"
+
+msgid "Number of steps to take between ticks when displaying the X scale"
+msgstr "X шкаласын көрсету кезінде белгілер арасындағы қадамдар саны"
+
+msgid "Number of steps to take between ticks when displaying the Y scale"
+msgstr "Y шкаласын көрсету кезінде белгілер арасындағы қадамдар саны"
+
+msgid "Number of top values"
+msgstr "Ең жоғарғы мәндер саны"
+
+#, python-format
+msgid "Numbers must be within %(min)s and %(max)s"
+msgstr "Сандар %(min)s және %(max)s аралығында болуы керек"
+
+msgid "Numeric column used to calculate the histogram."
+msgstr "Гистограмманы есептеу үшін қолданылатын сандық баған."
+
+msgid "Numerical range"
+msgstr "Сандық ауқым"
+
+msgid "OCT"
+msgstr "ҚАЗ"
+
+msgid "OK"
+msgstr "ОК"
+
+msgid "OR"
+msgstr "НЕМЕСЕ"
+
+# Не переводить
+msgid "OVERWRITE"
+msgstr "ҮСТІНЕН ЖАЗУ"
+
+msgid "October"
+msgstr "Қазан"
+
+msgid "Offline"
+msgstr "Оффлайн"
+
+msgid "On Grace"
+msgstr "Үзілісте"
+
+msgid "On dashboards"
+msgstr "Дашбордтарда"
+
+msgid ""
+"One or many columns to group by. High cardinality groupings should include a"
+" series limit to limit the number of fetched and rendered series."
+msgstr ""
+"Топтауға арналған бір немесе бірнеше баған. Жоғары кардиналды топтаулар "
+"алынатын және көрсетілетін сериялар санын шектеу үшін серия лимитін қамтуы "
+"керек."
+
+msgid ""
+"One or many controls to group by. If grouping, latitude and longitude "
+"columns must be present."
+msgstr ""
+"Топтауға арналған бір немесе бірнеше басқару элементі. Егер топтау болса, "
+"ендік және бойлық бағандары болуы керек."
+
+msgid "One or many controls to pivot as columns"
+msgstr "Баған ретінде жинақтауға арналған бір немесе бірнеше басқару элементі"
+
+msgid "One or many metrics to display"
+msgstr "Көрсетуге арналған бір немесе бірнеше өлшем"
+
+msgid "One or more annotation layers failed loading."
+msgstr "Бір немесе бірнеше аннотация қабаты жүктелмеді."
+
+msgid "One or more columns already exist"
+msgstr "Бір немесе бірнеше баған қазірдің өзінде бар"
+
+msgid "One or more columns are duplicated"
+msgstr "Бір немесе бірнеше баған қайталанған"
+
+msgid "One or more columns do not exist"
+msgstr "Бір немесе бірнеше баған жоқ"
+
+msgid "One or more metrics already exist"
+msgstr "Бір немесе бірнеше өлшем қазірдің өзінде бар"
+
+msgid "One or more metrics are duplicated"
+msgstr "Бір немесе бірнеше өлшем қайталанған"
+
+msgid "One or more metrics do not exist"
+msgstr "Бір немесе бірнеше өлшем жоқ"
+
+msgid "One or more parameters needed to configure a database are missing."
+msgstr "Дерекқорды баптауға қажетті бір немесе бірнеше параметр жетіспейді."
+
+msgid "One or more parameters specified in the query are malformed."
+msgstr "Сұрауда көрсетілген бір немесе бірнеше параметр қате пішімделген."
+
+msgid "One or more parameters specified in the query are missing."
+msgstr "Сұрауда көрсетілген бір немесе бірнеше параметр жетіспейді."
+
+msgid "Only Total"
+msgstr "Тек жалпы жиынтық"
+
+msgid "Only `SELECT` statements are allowed"
+msgstr "Тек `SELECT` операторларына рұқсат етіледі"
+
+msgid "Only applies when \"Label Type\" is not set to a percentage."
+msgstr "\"Белгі түрі\" пайызға орнатылмаған кезде ғана қолданылады."
+
+msgid "Only applies when \"Label Type\" is set to show values."
+msgstr "\"Белгі түрі\" мәндерді көрсетуге орнатылған кезде ғана қолданылады."
+
+msgid ""
+"Only show the total value on the stacked chart, and not show on the selected"
+" category"
+msgstr ""
+"Қабатталған диаграммада тек жалпы мәнді көрсету және таңдалған санатта "
+"көрсетпеу"
+
+msgid "Only single queries supported"
+msgstr "Тек жалғыз сұрауларға қолдау көрсетіледі"
+
+msgid "Only the default catalog is supported for this connection"
+msgstr "Бұл қосылым үшін тек әдепкі каталогқа қолдау көрсетіледі"
+
+msgid "Oops! An error occurred!"
+msgstr "Қап! Қате орын алды!"
+
+msgid "Opacity"
+msgstr "Мөлдірлік"
+
+msgid "Opacity of Area Chart. Also applies to confidence band."
+msgstr ""
+"Аймақтық диаграмманың мөлдірлігі. Сондай-ақ сенімділік диапазонына "
+"қолданылады."
+
+msgid "Opacity of all clusters, points, and labels. Between 0 and 1."
+msgstr ""
+"Барлық кластерлердің, нүктелердің және белгілердің мөлдірлігі. 0 мен 1 "
+"арасында."
+
+msgid "Opacity of area chart."
+msgstr "Аймақтық диаграмманың мөлдірлігі."
+
+msgid "Opacity of bubbles, 0 means completely transparent, 1 means opaque"
+msgstr "Көпіршіктердің мөлдірлігі, 0 - толық мөлдір, 1 - мөлдір емес"
+
+msgid "Opacity, expects values between 0 and 100"
+msgstr "Мөлдірлік, 0 мен 100 арасындағы мәндер күтіледі"
+
+msgid "Open Datasource tab"
+msgstr "Дереккөз қойындысын ашу"
+
+msgid "Open SQL Lab in a new tab"
+msgstr "SQL Lab жаңа қойындыда ашу"
+
+msgid "Open in SQL Lab"
+msgstr "SQL Lab-та ашу"
+
+msgid "Open in SQL lab"
+msgstr "SQL Lab-та ашу"
+
+msgid "Open query in SQL Lab"
+msgstr "Сұрауды SQL Lab-та ашу"
+
+msgid ""
+"Operate the database in asynchronous mode, meaning that the queries are "
+"executed on remote workers as opposed to on the web server itself. This "
+"assumes that you have a Celery worker setup as well as a results backend. "
+"Refer to the installation docs for more information."
+msgstr ""
+"Дерекқорды асинхронды режимде пайдалану, яғни сұраулар веб-сервердің өзінде "
+"емес, қашықтағы воркерлерде орындалады. Бұл сізде Celery воркерінің және "
+"нәтижелер бэкендінің бапталғанын болжайды. Қосымша ақпарат алу үшін орнату "
+"құжаттамасын қараңыз."
+
+msgid "Operator"
+msgstr "Оператор"
+
+#, python-format
+msgid "Operator undefined for aggregator: %(name)s"
+msgstr "Агрегатор үшін оператор анықталмаған: %(name)s"
+
+msgid ""
+"Optional CA_BUNDLE contents to validate HTTPS requests. Only available on "
+"certain database engines."
+msgstr ""
+"HTTPS сұрауларын растауға арналған қосымша CA_BUNDLE мазмұны. Тек белгілі "
+"бір дерекқор қозғалтқыштарында қолжетімді."
+
+msgid "Optional d3 date format string"
+msgstr "Қосымша d3 күн пішімінің жолы"
+
+msgid "Optional d3 number format string"
+msgstr "Қосымша d3 сан пішімінің жолы"
+
+msgid "Optional name of the data column."
+msgstr "Деректер бағанының қосымша атауы."
+
+msgid "Optional warning about use of this metric"
+msgstr "Осы өлшемді пайдалану туралы қосымша ескерту"
+
+msgid "Options"
+msgstr "Опциялар"
+
+msgid "Or choose from a list of other databases we support:"
+msgstr "Немесе біз қолдайтын басқа дерекқорлар тізімінен таңдаңыз:"
+
+msgid "Order results by selected columns"
+msgstr "Нәтижелерді таңдалған бағандар бойынша реттеу"
+
+msgid "Ordering"
+msgstr "Реттеу"
+
+msgid ""
+"Orders the query result that generates the source data for this chart. If a "
+"series or row limit is reached, this determines what data are truncated. If "
+"undefined, defaults to the first metric (where appropriate)."
+msgstr ""
+"Осы диаграмма үшін бастапқы деректерді жасайтын сұрау нәтижесін реттейді. "
+"Егер серия немесе жол шегіне жетсе, бұл қандай деректердің қиылатынын "
+"анықтайды. Егер анықталмаса, әдепкі бойынша бірінші өлшемге (қажет болған "
+"жағдайда) сәйкес келеді."
+
+msgid "Orientation"
+msgstr "Бағдар"
+
+msgid "Orientation of bar chart"
+msgstr "Бағандық диаграмманың бағдары"
+
+msgid "Orientation of filter bar"
+msgstr "Сүзгі панелінің бағдары"
+
+msgid "Orientation of tree"
+msgstr "Ағаштың бағдары"
+
+msgid "Original"
+msgstr "Түпнұсқа"
+
+msgid "Original table column order"
+msgstr "Бастапқы кесте бағанының реті"
+
+msgid "Original value"
+msgstr "Бастапқы мән"
+
+msgid "Orthogonal"
+msgstr "Ортогональды"
+
+# здесь идет речь про прочие категории графиков, помимо основных категорий
+msgid "Other"
+msgstr "Басқа"

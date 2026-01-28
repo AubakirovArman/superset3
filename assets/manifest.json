@@ -1,0 +1,57 @@
+{
+  "app": "superset",
+  "entrypoints": {
+    "preamble": {
+      "css": [],
+      "js": [
+        "/static/assets/vendors.a15a2a17.entry.js",
+        "/static/assets/vendors-node_modules_pmmmwh_react-refresh-webpack-plugin_lib_runtime_RefreshUtils_js-node_mod-df4f99.073021f9.entry.js",
+        "/static/assets/preamble.e4efebc2.entry.js"
+      ]
+    },
+    "theme": {
+      "css": [],
+      "js": [
+        "/static/assets/vendors.a15a2a17.entry.js",
+        "/static/assets/vendors-node_modules_pmmmwh_react-refresh-webpack-plugin_lib_runtime_RefreshUtils_js-node_mod-df4f99.073021f9.entry.js",
+        "/static/assets/theme.326f31b6.entry.js"
+      ]
+    },
+    "menu": {
+      "css": [],
+      "js": [
+        "/static/assets/vendors.a15a2a17.entry.js",
+        "/static/assets/vendors-node_modules_pmmmwh_react-refresh-webpack-plugin_lib_runtime_RefreshUtils_js-node_mod-df4f99.073021f9.entry.js",
+        "/static/assets/vendors-node_modules_reduxjs_toolkit_dist_query_react_rtk-query-react_esm_js-node_modules_day-b3e2e1.766b9e2b.entry.js",
+        "/static/assets/packages_superset-ui-core_src_ui-overrides_ExtensionsRegistry_ts-src_components_UiConfigConte-27f319.7f24cbc2.entry.js",
+        "/static/assets/menu.75ab233f.entry.js"
+      ]
+    },
+    "spa": {
+      "css": [],
+      "js": [
+        "/static/assets/vendors.a15a2a17.entry.js",
+        "/static/assets/thumbnail.b524dd4f.entry.js",
+        "/static/assets/vendors-node_modules_pmmmwh_react-refresh-webpack-plugin_lib_runtime_RefreshUtils_js-node_mod-df4f99.073021f9.entry.js",
+        "/static/assets/vendors-node_modules_reduxjs_toolkit_dist_query_react_rtk-query-react_esm_js-node_modules_day-b3e2e1.766b9e2b.entry.js",
+        "/static/assets/vendors-node_modules_d3-tip_index_js-node_modules_diff-match-patch_index_js-node_modules_enco-a2d361.675b7da1.entry.js",
+        "/static/assets/packages_superset-ui-core_src_ui-overrides_ExtensionsRegistry_ts-src_components_UiConfigConte-27f319.7f24cbc2.entry.js",
+        "/static/assets/src_components_MessageToasts_ToastContainer_tsx-src_setup_setupCodeOverrides_ts-src_setup_set-aa4376.ac6b6bf3.entry.js",
+        "/static/assets/spa.625cb966.entry.js"
+      ]
+    },
+    "embedded": {
+      "css": [],
+      "js": [
+        "/static/assets/vendors.a15a2a17.entry.js",
+        "/static/assets/thumbnail.b524dd4f.entry.js",
+        "/static/assets/vendors-node_modules_pmmmwh_react-refresh-webpack-plugin_lib_runtime_RefreshUtils_js-node_mod-df4f99.073021f9.entry.js",
+        "/static/assets/vendors-node_modules_reduxjs_toolkit_dist_query_react_rtk-query-react_esm_js-node_modules_day-b3e2e1.766b9e2b.entry.js",
+        "/static/assets/vendors-node_modules_d3-tip_index_js-node_modules_diff-match-patch_index_js-node_modules_enco-a2d361.675b7da1.entry.js",
+        "/static/assets/packages_superset-ui-core_src_ui-overrides_ExtensionsRegistry_ts-src_components_UiConfigConte-27f319.7f24cbc2.entry.js",
+        "/static/assets/src_components_MessageToasts_ToastContainer_tsx-src_setup_setupCodeOverrides_ts-src_setup_set-aa4376.ac6b6bf3.entry.js",
+        "/static/assets/embedded.b609f0b8.entry.js"
+      ]
+    }
+  }
+}

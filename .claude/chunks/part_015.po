@@ -1,0 +1,500 @@
+#
+msgid ""
+msgstr ""
+
+msgid "Layer Name"
+msgstr "Қабат аты"
+
+msgid "Layer URL"
+msgstr "Қабат URL мекенжайы"
+
+msgid "Layer configuration"
+msgstr "Қабат конфигурациясы"
+
+msgid "Layer title"
+msgstr "Қабат тақырыбы"
+
+msgid "Layer type"
+msgstr "Қабат түрі"
+
+msgid "Layers"
+msgstr "Қабаттар"
+
+msgid "Layout"
+msgstr "Орналасу"
+
+msgid "Layout elements"
+msgstr "Орналасу элементтері"
+
+msgid "Layout type of graph"
+msgstr "Графтың орналасу түрі"
+
+msgid "Layout type of tree"
+msgstr "Ағаштың орналасу түрі"
+
+msgid "Least recently modified"
+msgstr "Ең ерте өзгертілген"
+
+msgid "Left"
+msgstr "Сол жақ"
+
+msgid "Left Margin"
+msgstr "Сол жақ шет"
+
+msgid "Left margin, in pixels, allowing for more room for axis labels"
+msgstr "Ось белгілеріне көбірек орын қалдыру үшін пиксельмен сол жақ шет"
+
+msgid "Left to Right"
+msgstr "Солдан оңға"
+
+msgid "Left value"
+msgstr "Сол жақ мән"
+
+msgid "Legacy"
+msgstr "Ескірген"
+
+msgid "Legend"
+msgstr "Шартты белгілер"
+
+msgid "Legend Format"
+msgstr "Шартты белгілер пішімі"
+
+msgid "Legend Orientation"
+msgstr "Шартты белгілер бағдары"
+
+msgid "Legend Position"
+msgstr "Шартты белгілер орны"
+
+msgid "Legend Type"
+msgstr "Шартты белгілер түрі"
+
+msgid "Legend type"
+msgstr "Шартты белгілер түрі"
+
+msgid "Less Than"
+msgstr "Кіші"
+
+msgid "Less Than or Equal"
+msgstr "Кіші немесе тең"
+
+msgid "Less or equal (<=)"
+msgstr "Кіші немесе тең (<=)"
+
+msgid "Less than (<)"
+msgstr "Кіші (<)"
+
+msgid "Lift percent precision"
+msgstr "Көтеру пайызының дәлдігі"
+
+msgid "Light"
+msgstr "Ашық"
+
+msgid "Light mode"
+msgstr "Ашық режим"
+
+msgid "Like"
+msgstr "Ұқсас"
+
+msgid "Like (case insensitive)"
+msgstr "Ұқсас (регистрді ескермей)"
+
+msgid "Limit type"
+msgstr "Шектеу түрі"
+
+msgid "Limits the number of cells that get retrieved."
+msgstr "Алынатын ұяшықтар санын шектейді."
+
+msgid "Limits the number of rows that get displayed."
+msgstr "Көрсетілетін жолдар санын шектейді."
+
+msgid ""
+"Limits the number of series that get displayed. A joined subquery (or an "
+"extra phase where subqueries are not supported) is applied to limit the "
+"number of series that get fetched and rendered. This feature is useful when "
+"grouping by high cardinality column(s) though does increase the query "
+"complexity and cost."
+msgstr ""
+"Көрсетілетін сериялар санын шектейді. Алынған және көрсетілетін сериялар "
+"санын шектеу үшін біріктірілген ішкі сұрау (немесе ішкі сұрауларға қолдау "
+"көрсетілмейтін қосымша кезең) қолданылады. Бұл мүмкіндік жоғары кардиналды "
+"баған(дар) бойынша топтау кезінде пайдалы, бірақ сұраудың күрделілігі мен "
+"құнын арттырады."
+
+msgid ""
+"Limits the number of the rows that are computed in the query that is the "
+"source of the data used for this chart."
+msgstr ""
+"Осы диаграмма үшін пайдаланылатын деректер көзі болып табылатын сұрауда "
+"есептелетін жолдар санын шектейді."
+
+msgid "Line"
+msgstr "Сызық"
+
+msgid "Line Chart"
+msgstr "Сызықтық диаграмма"
+
+msgid "Line Style"
+msgstr "Сызық стилі"
+
+msgid ""
+"Line chart is used to visualize measurements taken over a given category. "
+"Line chart is a type of chart which displays information as a series of data"
+" points connected by straight line segments. It is a basic type of chart "
+"common in many fields."
+msgstr ""
+"Сызықтық диаграмма берілген санат бойынша өлшемдерді визуализациялау үшін "
+"қолданылады. Сызықтық диаграмма - бұл түзу сызық кесінділерімен қосылған "
+"деректер нүктелерінің сериясы ретінде ақпаратты көрсететін диаграмма түрі. "
+"Бұл көптеген салаларда кең таралған диаграмманың негізгі түрі."
+
+msgid "Line charts on a map"
+msgstr "Картадағы сызықтық диаграммалар"
+
+msgid "Line interpolation as defined by d3.js"
+msgstr "d3.js анықтаған сызықтық интерполяция"
+
+msgid "Line width"
+msgstr "Сызық ені"
+
+msgid "Line width unit"
+msgstr "Сызық енінің өлшем бірлігі"
+
+msgid "Linear Color Scheme"
+msgstr "Сызықтық түс схемасы"
+
+msgid "Linear color scheme"
+msgstr "Сызықтық түс схемасы"
+
+msgid "Linear interpolation"
+msgstr "Сызықтық интерполяция"
+
+msgid "Linear palette"
+msgstr "Сызықтық палитра"
+
+msgid "Lines column"
+msgstr "Сызықтар бағаны"
+
+msgid "Lines encoding"
+msgstr "Сызықтарды кодтау"
+
+msgid "Link Copied!"
+msgstr "Сілтеме көшірілді!"
+
+msgid "List Groups"
+msgstr "Топтарды тізімдеу"
+
+msgid "List Roles"
+msgstr "Рөлдерді тізімдеу"
+
+msgid "List Unique Values"
+msgstr "Бірегей мәндерді тізімдеу"
+
+msgid "List Users"
+msgstr "Пайдаланушыларды тізімдеу"
+
+msgid "List of extra columns made available in JavaScript functions"
+msgstr "JavaScript функцияларында қолжетімді қосымша бағандар тізімі"
+
+msgid "List of n+1 values for bucketing metric into n buckets."
+msgstr "Өлшемді n себетке бөлуге арналған n+1 мәндер тізімі."
+
+msgid "List of the column names that should be read"
+msgstr "Оқылуы керек баған атауларының тізімі"
+
+msgid "List of values to mark with lines"
+msgstr "Сызықтармен белгілеуге арналған мәндер тізімі"
+
+msgid "List of values to mark with triangles"
+msgstr "Үшбұрыштармен белгілеуге арналған мәндер тізімі"
+
+msgid "List updated"
+msgstr "Тізім жаңартылды"
+
+msgid "Live render"
+msgstr "Тікелей көрсету"
+
+msgid "Load CSS template (optional)"
+msgstr "CSS үлгісін жүктеу (міндетті емес)"
+
+msgid "Loaded data cached"
+msgstr "Жүктелген деректер кэштелді"
+
+msgid "Loaded from cache"
+msgstr "Кэштен жүктелді"
+
+msgid "Loading..."
+msgstr "Жүктелуде..."
+
+msgid "Local"
+msgstr "Жергілікті"
+
+msgid "Local theme set for preview"
+msgstr "Алдын ала қарау үшін жергілікті тақырып орнатылды"
+
+#, python-format
+msgid "Local theme set to \"%s\""
+msgstr "Жергілікті тақырып \"%s\" мәніне орнатылды"
+
+msgid "Locate the chart"
+msgstr "Диаграмманы табу"
+
+msgid "Log"
+msgstr "Журнал"
+
+msgid "Log Scale"
+msgstr "Логарифмдік шкала"
+
+msgid "Log retention"
+msgstr "Журналды сақтау"
+
+msgid "Logarithmic axis"
+msgstr "Логарифмдік ось"
+
+msgid "Logarithmic scale on primary y-axis"
+msgstr "Негізгі y осіндегі логарифмдік шкала"
+
+msgid "Logarithmic scale on secondary y-axis"
+msgstr "Қосымша y осіндегі логарифмдік шкала"
+
+msgid "Logarithmic x-axis"
+msgstr "Логарифмдік x осі"
+
+msgid "Logarithmic y-axis"
+msgstr "Логарифмдік y осі"
+
+msgid "Login"
+msgstr "Кіру"
+
+msgid "Login count"
+msgstr "Кіру саны"
+
+msgid "Login with"
+msgstr "Арқылы кіру"
+
+msgid "Logout"
+msgstr "Шығу"
+
+msgid "Logs"
+msgstr "Журналдар"
+
+msgid "Lon"
+msgstr "Бойлық"
+
+msgid "Long dashed"
+msgstr "Ұзын үзік сызық"
+
+msgid "Longitude"
+msgstr "Бойлық"
+
+msgid "Longitude & Latitude"
+msgstr "Бойлық және ендік"
+
+msgid "Longitude & Latitude columns"
+msgstr "Бойлық және ендік бағандары"
+
+msgid "Longitude and Latitude"
+msgstr "Бойлық және ендік"
+
+msgid "Longitude of default viewport"
+msgstr "Әдепкі көрініс аймағының бойлығы"
+
+msgid "Lower Threshold"
+msgstr "Төменгі табалдырық"
+
+msgid "Lower threshold must be lower than upper threshold"
+msgstr "Төменгі табалдырық жоғарғы табалдырықтан төмен болуы керек"
+
+msgid "MAR"
+msgstr "НАУ"
+
+msgid "MAY"
+msgstr "МАМ"
+
+msgid "MON"
+msgstr "ДҮЙ"
+
+# Это название столбца таблицы, который появляется при включении сравнения с
+# предыдущим периодом. В столбце приведены значения для текущего периода. На
+# текущий момент, если включить этот перевод, значения в этом столбце
+# пропадают из визуализации.
+msgid "Main"
+msgstr "Негізгі"
+
+msgid ""
+"Make sure that the controls are configured properly and the datasource "
+"contains data for the selected time range"
+msgstr ""
+"Басқару элементтерінің дұрыс конфигурацияланғанына және дереккөзде таңдалған"
+" уақыт ауқымы үшін деректер бар екеніне көз жеткізіңіз"
+
+msgid "Make the x-axis categorical"
+msgstr "X осін категориялық ету"
+
+msgid ""
+"Malformed request. slice_id or table_name and db_name arguments are expected"
+msgstr ""
+"Қате сұрау. slice_id немесе table_name және db_name аргументтері күтіледі"
+
+msgid "Manage"
+msgstr "Басқару"
+
+msgid "Manage dashboard owners and access permissions"
+msgstr "Дашборд иелерін және қол жеткізу рұқсаттарын басқару"
+
+msgid "Manage email report"
+msgstr "Электрондық пошта есебін басқару"
+
+msgid "Manage your databases"
+msgstr "Дерекқорларыңызды басқарыңыз"
+
+msgid "Mandatory"
+msgstr "Міндетті"
+
+msgid "Manually set min/max values for the y-axis."
+msgstr "y осі үшін мин/макс мәндерді қолмен орнату."
+
+msgid "Map"
+msgstr "Карта"
+
+msgid "Map Options"
+msgstr "Карта опциялары"
+
+msgid "Map Style"
+msgstr "Карта стилі"
+
+msgid "MapBox"
+msgstr "MapBox"
+
+msgid "Mapbox"
+msgstr "Mapbox"
+
+msgid "March"
+msgstr "Наурыз"
+
+msgid "Margin"
+msgstr "Шет"
+
+msgid "Mark a column as temporal in \"Edit datasource\" modal"
+msgstr ""
+"\"Дереккөзді өңдеу\" модальды терезесінде бағанды уақытша ретінде белгілеңіз"
+
+msgid "Marker"
+msgstr "Маркер"
+
+msgid "Marker Size"
+msgstr "Маркер өлшемі"
+
+msgid "Marker labels"
+msgstr "Маркер белгілері"
+
+msgid "Marker line labels"
+msgstr "Маркер сызығының белгілері"
+
+msgid "Marker lines"
+msgstr "Маркер сызықтары"
+
+msgid "Marker size"
+msgstr "Маркер өлшемі"
+
+msgid "Markers"
+msgstr "Маркерлер"
+
+msgid "Markup type"
+msgstr "Белгілеу түрі"
+
+msgid "Match system"
+msgstr "Жүйеге сәйкестендіру"
+
+msgid "Match time shift color with original series"
+msgstr "Уақыт ауысымының түсін бастапқы сериямен сәйкестендіру"
+
+msgid "Matrixify"
+msgstr "Матрицалау"
+
+msgid "Max"
+msgstr "Макс"
+
+msgid "Max Bubble Size"
+msgstr "Көпіршіктің максималды өлшемі"
+
+msgid "Max value"
+msgstr "Макс мән"
+
+msgid "Max. features"
+msgstr "Макс. мүмкіндіктер"
+
+msgid "Maximum"
+msgstr "Максимум"
+
+msgid "Maximum Font Size"
+msgstr "Максималды қаріп өлшемі"
+
+msgid "Maximum Radius"
+msgstr "Максималды радиус"
+
+msgid "Maximum number of features to fetch from service"
+msgstr "Қызметтен алынатын мүмкіндіктердің максималды саны"
+
+msgid ""
+"Maximum radius size of the circle, in pixels. As the zoom level changes, "
+"this insures that the circle respects this maximum radius."
+msgstr ""
+"Шеңбердің пиксельмен максималды радиус өлшемі. Масштабтау деңгейі өзгерген "
+"кезде, бұл шеңбердің осы максималды радиусты сақтауын қамтамасыз етеді."
+
+msgid "Maximum value"
+msgstr "Максималды мән"
+
+msgid "Maximum value on the gauge axis"
+msgstr "Өлшеуіш осіндегі максималды мән"
+
+msgid "May"
+msgstr "Мамыр"
+
+msgid "Mean of values over specified period"
+msgstr "Көрсетілген кезеңдегі мәндердің орташа мәні"
+
+msgid "Mean values"
+msgstr "Орташа мәндер"
+
+msgid "Median"
+msgstr "Медиана"
+
+msgid ""
+"Median edge width, the thickest edge will be 4 times thicker than the "
+"thinnest."
+msgstr "Медиандық жиек ені, ең қалың жиек ең жіңішкеден 4 есе қалың болады."
+
+msgid ""
+"Median node size, the largest node will be 4 times larger than the smallest"
+msgstr "Медиандық түйін өлшемі, ең үлкен түйін ең кішіден 4 есе үлкен болады"
+
+msgid "Median values"
+msgstr "Медиандық мәндер"
+
+msgid "Medium"
+msgstr "Орташа"
+
+msgid "Memory in bytes - binary (1024B => 1KiB)"
+msgstr "Байттағы жад - екілік (1024B => 1KiB)"
+
+msgid "Memory in bytes - decimal (1024B => 1.024kB)"
+msgstr "Байттағы жад - ондық (1024B => 1.024kB)"
+
+msgid "Memory transfer rate in bytes - binary (1024B => 1KiB/s)"
+msgstr "Байттағы жадты тасымалдау жылдамдығы - екілік (1024B => 1KiB/s)"
+
+msgid "Memory transfer rate in bytes - decimal (1024B => 1.024kB/s)"
+msgstr "Байттағы жадты тасымалдау жылдамдығы - ондық (1024B => 1.024kB/s)"
+
+msgid "Menu actions trigger"
+msgstr "Мәзір әрекеттерінің триггері"
+
+msgid "Message content"
+msgstr "Хабарлама мазмұны"
+
+msgid "Metadata"
+msgstr "Метадеректер"
+
+msgid "Metadata Parameters"
+msgstr "Метадеректер параметрлері"

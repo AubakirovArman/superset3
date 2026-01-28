@@ -1,0 +1,502 @@
+#
+msgid ""
+msgstr ""
+
+msgid "Whether to display a legend for the chart"
+msgstr "Диаграмма үшін шартты белгілерді көрсету керек пе"
+
+msgid "Whether to display bubbles on top of countries"
+msgstr "Елдердің үстінде көпіршіктерді көрсету керек пе"
+
+msgid "Whether to display in the chart"
+msgstr "Диаграммада көрсету керек пе"
+
+msgid "Whether to display the X Axis"
+msgstr "X осін көрсету керек пе"
+
+msgid "Whether to display the Y Axis"
+msgstr "Y осін көрсету керек пе"
+
+msgid "Whether to display the aggregate count"
+msgstr "Жиынтық санды көрсету керек пе"
+
+msgid "Whether to display the interactive data table"
+msgstr "Интерактивті деректер кестесін көрсету керек пе"
+
+msgid "Whether to display the labels."
+msgstr "Белгілерді көрсету керек пе."
+
+msgid "Whether to display the legend (toggles)"
+msgstr "Шартты белгілерді көрсету керек пе (ауыстырып-қосқыштар)"
+
+msgid "Whether to display the metric name"
+msgstr "Метрика атауын көрсету керек пе"
+
+msgid "Whether to display the metric name as a title"
+msgstr "Метрика атауын тақырып ретінде көрсету керек пе"
+
+msgid "Whether to display the min and max values of the X-axis"
+msgstr "X осінің мин және макс мәндерін көрсету керек пе"
+
+msgid "Whether to display the min and max values of the Y-axis"
+msgstr "Y осінің мин және макс мәндерін көрсету керек пе"
+
+msgid "Whether to display the numerical values within the cells"
+msgstr "Ұяшықтар ішінде сандық мәндерді көрсету керек пе"
+
+msgid "Whether to display the percentage value in the tooltip"
+msgstr "Құралдар кеңесінде пайыздық мәнді көрсету керек пе"
+
+msgid "Whether to display the stroke"
+msgstr "Штрихты көрсету керек пе"
+
+msgid "Whether to display the time range interactive selector"
+msgstr "Уақыт ауқымының интерактивті таңдау құралын көрсету керек пе"
+
+msgid "Whether to display the timestamp"
+msgstr "Уақыт белгісін көрсету керек пе"
+
+msgid "Whether to display the tooltip labels."
+msgstr "Құралдар кеңесінің белгілерін көрсету керек пе."
+
+msgid "Whether to display the total value in the tooltip"
+msgstr "Құралдар кеңесінде жалпы мәнді көрсету керек пе"
+
+msgid "Whether to display the trend line"
+msgstr "Тренд сызығын көрсету керек пе"
+
+msgid "Whether to display the type icon (#, Δ, %)"
+msgstr "Түр белгішесін көрсету керек пе (#, Δ, %)"
+
+msgid "Whether to enable changing graph position and scaling."
+msgstr "График орнын өзгертуді және масштабтауды қосу керек пе."
+
+msgid "Whether to enable node dragging in force layout mode."
+msgstr "Күштік орналасу режимінде түйінді сүйреуді қосу керек пе."
+
+msgid "Whether to fill the objects"
+msgstr "Нысандарды толтыру керек пе"
+
+msgid "Whether to ignore locations that are null"
+msgstr "Нөлдік орындарды елемеу керек пе"
+
+msgid "Whether to include a client-side search box"
+msgstr "Клиенттік іздеу жолағын қосу керек пе"
+
+msgid "Whether to include the percentage in the tooltip"
+msgstr "Құралдар кеңесіне пайызды қосу керек пе"
+
+msgid "Whether to include the time granularity as defined in the time section"
+msgstr "Уақыт бөлімінде анықталғандай уақыт түйіршіктілігін қосу керек пе"
+
+msgid "Whether to make the grid 3D"
+msgstr "Торды 3D ету керек пе"
+
+msgid "Whether to populate autocomplete filters options"
+msgstr "Автотолтыру сүзгілерінің опцияларын толтыру керек пе"
+
+msgid "Whether to show as Nightingale chart."
+msgstr "Nightingale диаграммасы ретінде көрсету керек пе."
+
+msgid ""
+"Whether to show extra controls or not. Extra controls include things like "
+"making multiBar charts stacked or side by side."
+msgstr ""
+"Қосымша басқару элементтерін көрсету керек пе, жоқ па. Қосымша басқару "
+"элементтері multiBar диаграммаларын жинақталған немесе қатарлас жасау сияқты"
+" нәрселерді қамтиды."
+
+msgid "Whether to show minor ticks on the axis"
+msgstr "Осьте кіші белгілерді көрсету керек пе"
+
+msgid "Whether to show the pointer"
+msgstr "Көрсеткішті көрсету керек пе"
+
+msgid "Whether to show the progress of gauge chart"
+msgstr "Өлшеуіш диаграммасының орындалу барысын көрсету керек пе"
+
+msgid "Whether to show the split lines on the axis"
+msgstr "Осьте бөлу сызықтарын көрсету керек пе"
+
+msgid "Whether to sort ascending or descending on the base Axis."
+msgstr "Негізгі осьте өсу немесе кему ретімен сұрыптау керек пе."
+
+msgid "Whether to sort descending or ascending"
+msgstr "Кему немесе өсу ретімен сұрыптау керек пе"
+
+msgid "Whether to sort results by the selected metric in descending order."
+msgstr "Нәтижелерді таңдалған метрика бойынша кему ретімен сұрыптау керек пе."
+
+msgid "Whether to sort tooltip by the selected metric in descending order."
+msgstr ""
+"Құралдар кеңесін таңдалған метрика бойынша кему ретімен сұрыптау керек пе."
+
+msgid "Whether to truncate metrics"
+msgstr "Метрикаларды қысқарту керек пе"
+
+msgid "Which country to plot the map for?"
+msgstr "Картаны қай ел үшін салу керек?"
+
+msgid "Which relatives to highlight on hover"
+msgstr "Меңзегішті апарғанда қай туыстарды бөлектеу керек"
+
+msgid "Whisker/outlier options"
+msgstr "Мұрт/ауытқу опциялары"
+
+msgid "Width"
+msgstr "Ені"
+
+msgid "Width of the confidence interval. Should be between 0 and 1"
+msgstr "Сенімділік интервалының ені. 0 мен 1 арасында болуы керек"
+
+msgid "Width of the sparkline"
+msgstr "Спарклайн ені"
+
+msgid "Window must be > 0"
+msgstr "Терезе > 0 болуы керек"
+
+msgid "With a subheader"
+msgstr "Тақырыпшамен"
+
+msgid "Word Cloud"
+msgstr "Сөз бұлты"
+
+msgid "Word Rotation"
+msgstr "Сөзді бұру"
+
+msgid "Working"
+msgstr "Жұмыс істеуде"
+
+msgid "Working timeout"
+msgstr "Жұмыс күту уақыты"
+
+msgid "World Map"
+msgstr "Әлем картасы"
+
+msgid "Write a description for your query"
+msgstr "Сұрауыңызға сипаттама жазыңыз"
+
+msgid "Write a handlebars template to render the data"
+msgstr "Деректерді көрсету үшін handlebars шаблонын жазыңыз"
+
+msgid "X Axis"
+msgstr "X осі"
+
+msgid "X Axis Bounds"
+msgstr "X осінің шекаралары"
+
+msgid "X Axis Format"
+msgstr "X осінің пішімі"
+
+msgid "X Axis Label"
+msgstr "X осінің белгісі"
+
+msgid "X Axis Label Interval"
+msgstr "X осі белгісінің аралығы"
+
+msgid "X Axis Title"
+msgstr "X осінің тақырыбы"
+
+msgid "X Axis Title Margin"
+msgstr "X осі тақырыбының шегі"
+
+msgid "X Log Scale"
+msgstr "X логарифмдік шкаласы"
+
+msgid "X Tick Layout"
+msgstr "X белгісінің орналасуы"
+
+msgid "X axis title margin"
+msgstr "X осі тақырыбының шегі"
+
+msgid "X bounds"
+msgstr "X шекаралары"
+
+msgid "X-Axis Sort Ascending"
+msgstr "X-осі өсу ретімен сұрыптау"
+
+msgid "X-Axis Sort By"
+msgstr "X-осі бойынша сұрыптау"
+
+msgid "X-axis"
+msgstr "X-осі"
+
+msgid "X-scale interval"
+msgstr "X-шкала аралығы"
+
+# Не переводить
+msgid "XYZ"
+msgstr ""
+
+msgid "Y 2 bounds"
+msgstr "Y 2 шекаралары"
+
+msgid "Y Axis"
+msgstr "Y осі"
+
+msgid "Y Axis 2 Bounds"
+msgstr "Y осі 2 шекаралары"
+
+msgid "Y Axis Bounds"
+msgstr "Y осінің шекаралары"
+
+msgid "Y Axis Format"
+msgstr "Y осінің пішімі"
+
+msgid "Y Axis Label"
+msgstr "Y осінің белгісі"
+
+msgid "Y Axis Title"
+msgstr "Y осінің тақырыбы"
+
+msgid "Y Axis Title Margin"
+msgstr "Y осі тақырыбының шегі"
+
+msgid "Y Axis Title Position"
+msgstr "Y осі тақырыбының орны"
+
+msgid "Y Log Scale"
+msgstr "Y логарифмдік шкаласы"
+
+msgid "Y axis title margin"
+msgstr "Y осі тақырыбының шегі"
+
+msgid "Y bounds"
+msgstr "Y шекаралары"
+
+msgid "Y-Axis"
+msgstr "Y-осі"
+
+msgid "Y-Axis Sort Ascending"
+msgstr "Y-осі өсу ретімен сұрыптау"
+
+msgid "Y-Axis Sort By"
+msgstr "Y-осі бойынша сұрыптау"
+
+msgid "Y-axis"
+msgstr "Y-осі"
+
+msgid "Y-axis bounds"
+msgstr "Y-осінің шекаралары"
+
+msgid "Y-scale interval"
+msgstr "Y-шкала аралығы"
+
+msgid "Year"
+msgstr "Жыл"
+
+msgid "Year (freq=AS)"
+msgstr "Жыл (жиілік=AS)"
+
+msgid "Yearly seasonality"
+msgstr "Жылдық маусымдылық"
+
+#, python-format
+msgid "Years %s"
+msgstr "%s жыл"
+
+msgid "Yes"
+msgstr "Иә"
+
+msgid "Yes, cancel"
+msgstr "Иә, бас тарту"
+
+msgid "Yes, overwrite changes"
+msgstr "Иә, өзгерістерді қайта жазу"
+
+#, python-format
+msgid "You are adding tags to %s %ss"
+msgstr "Сіз %s %s-ке тегтер қосып жатырсыз"
+
+msgid "You are edting a query from the virtual dataset "
+msgstr "Сіз виртуалды датасеттен сұрауды өңдеп жатырсыз "
+
+msgid ""
+"You are importing one or more charts that already exist. Overwriting might "
+"cause you to lose some of your work. Are you sure you want to overwrite?"
+msgstr ""
+"Сіз бұрыннан бар бір немесе бірнеше диаграмманы импорттап жатырсыз. Қайта "
+"жазу жұмысыңыздың бір бөлігін жоғалтуға әкелуі мүмкін. Қайта жазғыңыз "
+"келетініне сенімдісіз бе?"
+
+msgid ""
+"You are importing one or more dashboards that already exist. Overwriting "
+"might cause you to lose some of your work. Are you sure you want to "
+"overwrite?"
+msgstr ""
+"Сіз бұрыннан бар бір немесе бірнеше дашбордты импорттап жатырсыз. Қайта жазу"
+" жұмысыңыздың бір бөлігін жоғалтуға әкелуі мүмкін. Қайта жазғыңыз келетініне"
+" сенімдісіз бе?"
+
+msgid ""
+"You are importing one or more databases that already exist. Overwriting "
+"might cause you to lose some of your work. Are you sure you want to "
+"overwrite?"
+msgstr ""
+"Сіз бұрыннан бар бір немесе бірнеше дерекқорды импорттап жатырсыз. Қайта "
+"жазу жұмысыңыздың бір бөлігін жоғалтуға әкелуі мүмкін. Қайта жазғыңыз "
+"келетініне сенімдісіз бе?"
+
+msgid ""
+"You are importing one or more datasets that already exist. Overwriting might"
+" cause you to lose some of your work. Are you sure you want to overwrite?"
+msgstr ""
+"Сіз бұрыннан бар бір немесе бірнеше датасетті импорттап жатырсыз. Қайта жазу"
+" жұмысыңыздың бір бөлігін жоғалтуға әкелуі мүмкін. Қайта жазғыңыз келетініне"
+" сенімдісіз бе?"
+
+msgid ""
+"You are importing one or more saved queries that already exist. Overwriting "
+"might cause you to lose some of your work. Are you sure you want to "
+"overwrite?"
+msgstr ""
+"Сіз бұрыннан бар бір немесе бірнеше сақталған сұрауды импорттап жатырсыз. "
+"Қайта жазу жұмысыңыздың бір бөлігін жоғалтуға әкелуі мүмкін. Қайта жазғыңыз "
+"келетініне сенімдісіз бе?"
+
+msgid ""
+"You are importing one or more themes that already exist. Overwriting might "
+"cause you to lose some of your work. Are you sure you want to overwrite?"
+msgstr ""
+"Сіз бұрыннан бар бір немесе бірнеше тақырыпты импорттап жатырсыз. Қайта жазу"
+" жұмысыңыздың бір бөлігін жоғалтуға әкелуі мүмкін. Қайта жазғыңыз келетініне"
+" сенімдісіз бе?"
+
+msgid ""
+"You are viewing this chart in a dashboard context with labels shared across multiple charts.\n"
+"        The color scheme selection is disabled."
+msgstr ""
+"Сіз бұл диаграмманы бірнеше диаграммалар арасында ортақ белгілері бар дашборд контексінде көріп отырсыз.\n"
+"        Түс схемасын таңдау өшірілген."
+
+msgid ""
+"You are viewing this chart in the context of a dashboard that is directly affecting its colors.\n"
+"        To edit the color scheme, open this chart outside of the dashboard."
+msgstr ""
+"Сіз бұл диаграмманы оның түстеріне тікелей әсер ететін дашборд контексінде көріп отырсыз.\n"
+"        Түс схемасын өңдеу үшін бұл диаграмманы дашбордтан тыс ашыңыз."
+
+msgid "You can"
+msgstr "Сіз жасай аласыз"
+
+msgid "You can add the components in the"
+msgstr "Компоненттерді қосуға болады"
+
+msgid "You can add the components in the edit mode."
+msgstr "Компоненттерді өңдеу режимінде қосуға болады."
+
+msgid "You can also just click on the chart to apply cross-filter."
+msgstr "Сондай-ақ, кросс-сүзгіні қолдану үшін диаграмманы басуға болады."
+
+msgid ""
+"You can choose to display all charts that you have access to or only the ones you own.\n"
+"              Your filter selection will be saved and remain active until you choose to change it."
+msgstr ""
+"Сіз өзіңіз қол жеткізе алатын барлық диаграммаларды немесе тек өзіңізге тиесілі диаграммаларды көрсетуді таңдай аласыз.\n"
+"              Сүзгі таңдауыңыз сақталады және оны өзгертуді таңдағанша белсенді болып қалады."
+
+msgid ""
+"You can create a new chart or use existing ones from the panel on the right"
+msgstr ""
+"Жаңа диаграмма жасай аласыз немесе оң жақтағы панельден барларын пайдалана "
+"аласыз"
+
+msgid "You can preview the list of dashboards in the chart settings dropdown."
+msgstr ""
+"Диаграмма параметрлерінің ашылмалы мәзірінде дашбордтар тізімін алдын ала "
+"қарауға болады."
+
+msgid "You can't apply cross-filter on this data point."
+msgstr "Бұл деректер нүктесіне кросс-сүзгіні қолдана алмайсыз."
+
+msgid ""
+"You cannot delete the last temporal filter as it's used for time range "
+"filters in dashboards."
+msgstr ""
+"Соңғы уақытша сүзгіні жоя алмайсыз, өйткені ол дашбордтардағы уақыт ауқымы "
+"сүзгілері үшін пайдаланылады."
+
+msgid "You cannot use 45° tick layout along with the time range filter"
+msgstr "Уақыт ауқымы сүзгісімен бірге 45° белгі орналасуын пайдалана алмайсыз"
+
+#, python-format
+msgid "You do not have permission to edit this %s"
+msgstr "Бұл %s өңдеуге рұқсатыңыз жоқ"
+
+msgid "You do not have permission to edit this chart"
+msgstr "Бұл диаграмманы өңдеуге рұқсатыңыз жоқ"
+
+msgid "You do not have permission to edit this dashboard"
+msgstr "Бұл дашбордты өңдеуге рұқсатыңыз жоқ"
+
+msgid "You do not have permission to read tags"
+msgstr "Тегтерді оқуға рұқсатыңыз жоқ"
+
+msgid "You do not have permissions to edit this dashboard."
+msgstr "Бұл дашбордты өңдеуге рұқсаттарыңыз жоқ."
+
+msgid "You do not have sufficient permissions to edit the chart"
+msgstr "Диаграмманы өңдеуге рұқсаттарыңыз жеткіліксіз"
+
+msgid "You don't have access to this chart."
+msgstr "Бұл диаграммаға рұқсатыңыз жоқ."
+
+msgid "You don't have access to this dashboard."
+msgstr "Бұл дашбордқа рұқсатыңыз жоқ."
+
+msgid "You don't have access to this dataset."
+msgstr "Бұл датасетке рұқсатыңыз жоқ."
+
+msgid "You don't have access to this embedded dashboard config."
+msgstr "Бұл ендірілген дашборд конфигурациясына рұқсатыңыз жоқ."
+
+msgid "You don't have permission to modify the value."
+msgstr "Мәнді өзгертуге рұқсатыңыз жоқ."
+
+#, python-format
+msgid "You don't have the rights to alter %(resource)s"
+msgstr "%(resource)s өзгерту құқығыңыз жоқ"
+
+msgid "You don't have the rights to alter this chart"
+msgstr "Бұл диаграмманы өзгерту құқығыңыз жоқ"
+
+msgid "You don't have the rights to alter this dashboard"
+msgstr "Бұл дашбордты өзгерту құқығыңыз жоқ"
+
+msgid "You don't have the rights to alter this title."
+msgstr "Бұл тақырыпты өзгерту құқығыңыз жоқ."
+
+msgid "You don't have the rights to create a chart"
+msgstr "Диаграмма жасау құқығыңыз жоқ"
+
+msgid "You don't have the rights to create a dashboard"
+msgstr "Дашборд жасау құқығыңыз жоқ"
+
+msgid "You don't have the rights to download as csv"
+msgstr "csv ретінде жүктеп алу құқығыңыз жоқ"
+
+msgid "You have removed this filter."
+msgstr "Сіз бұл сүзгіні жойдыңыз."
+
+msgid "You have unsaved changes"
+msgstr "Сізде сақталмаған өзгерістер бар"
+
+msgid "You have unsaved changes."
+msgstr "Сізде сақталмаған өзгерістер бар."
+
+#, python-format
+msgid ""
+"You have used all %(historyLength)s undo slots and will not be able to fully"
+" undo subsequent actions. You may save your current state to reset the "
+"history."
+msgstr ""
+"Сіз барлық %(historyLength)s қайтару слотын пайдаландыңыз және кейінгі "
+"әрекеттерді толығымен қайтара алмайсыз. Тарихты қайта орнату үшін ағымдағы "
+"күйіңізді сақтай аласыз."
+
+msgid ""
+"You must be a dataset owner in order to edit. Please reach out to a dataset "
+"owner to request modifications or edit access."
+msgstr ""
+"Өңдеу үшін датасет иесі болуыңыз керек. Өзгертулерді сұрау немесе өңдеу "
+"рұқсатын алу үшін датасет иесіне хабарласыңыз."

@@ -1,0 +1,145 @@
+import polib
+import os
+
+chunk_file = r"d:\sup\superset\superset\translations\kk\LC_MESSAGES\chunks\part_024.po"
+
+def translate_part_24():
+    if not os.path.exists(chunk_file):
+        print(f"File not found: {chunk_file}")
+        return
+
+    po = polib.pofile(chunk_file)
+
+    translations = {
+        "Tab title": "Қойынды тақырыбы",
+        "Table": "Кесте",
+        "Table %(table)s wasn't found in the database %(db)s": "%(table)s кестесі %(db)s дерекқорында табылмады",
+        "Table Name": "Кесте атауы",
+        "Table V2": "Кесте V2",
+        "Table [%(table)s] could not be found, please double check your database connection, schema, and table name": "[%(table)s] кестесі табылмады, дерекқор қосылымын, схеманы және кесте атауын тексеріңіз",
+        "Table actions": "Кесте әрекеттері",
+        "Table already exists. You can change your 'if table already exists' strategy to append or replace or provide a different Table Name to use.": "Кесте бар. Сіз 'егер кесте бар болса' стратегиясын қосу немесе ауыстыру деп өзгерте аласыз немесе басқа Кесте Атауын ұсына аласыз.",
+        "Table cache timeout": "Кесте кэшінің уақыты",
+        "Table columns": "Кесте бағандары",
+        "Table name": "Кесте атауы",
+        "Table name undefined": "Кесте атауы анықталмаған",
+        "Table or View \"%(table)s\" does not exist.": "\"%(table)s\" кестесі немесе көрінісі жоқ.",
+        "Table that visualizes paired t-tests, which are used to understand statistical differences between groups.": "Жұпталған t-тесттерді визуализациялайтын кесте, топтар арасындағы статистикалық айырмашылықтарды түсіну үшін қолданылады.",
+        "Tables": "Кестелер",
+        "Tabs": "Қойындылар",
+        "Tabular": "Кестелік",
+        "Tag": "Тег",
+        "Tag could not be created.": "Тег жасалмады.",
+        "Tag could not be deleted.": "Тег жойылмады.",
+        "Tag could not be found.": "Тег табылмады.",
+        "Tag could not be updated.": "Тег жаңартылмады.",
+        "Tag created": "Тег жасалды",
+        "Tag name": "Тег аты",
+        "Tag name is invalid (cannot contain ':')": "Тег аты жарамсыз (':' болмауы керек)",
+        "Tag parameters are invalid.": "Тег параметрлері жарамсыз.",
+        "Tag updated": "Тег жаңартылды",
+        "Tagged %s %ss": "%s %ss тегтелді",
+        "Tagged Object could not be deleted.": "Тегтелген нысан жойылмады.",
+        "Tags": "Тегтер",
+        "Target": "Мақсат",
+        "Target Color": "Мақсатты түс",
+        "Target category": "Мақсатты санат",
+        "Target value": "Мақсатты мән",
+        "Template": "Шаблон",
+        "Template for cell titles. Use Handlebars templating syntax (a popular templating library that uses double curly brackets for variable substitution): {{row}}, {{column}}, {{rowLabel}}, {{columnLabel}}": "Ұяшық тақырыптарына арналған шаблон. Handlebars шаблон синтаксисін қолданыңыз (айнымалыны ауыстыру үшін қос бұйра жақшаларды қолданатын танымал шаблон кітапханасы): {{row}}, {{column}}, {{rowLabel}}, {{columnLabel}}",
+        "Template parameters": "Шаблон параметрлері",
+        "Template processing error: %(error)s": "Шаблонды өңдеу қатесі: %(error)s",
+        "Templated link, it's possible to include {{ metric }} or other values coming from the controls.": "Шаблондық сілтеме, {{ metric }} немесе басқару элементтерінен келетін басқа мәндерді қосуға болады.",
+        "Temporal X-Axis": "Уақыттық X осі",
+        "Terminate running queries when browser window closed or navigated to another page. Available for Presto, Hive, MySQL, Postgres and Snowflake databases.": "Браузер терезесі жабылғанда немесе басқа бетке өткенде орындалып жатқан сұрауларды тоқтату. Presto, Hive, MySQL, Postgres және Snowflake дерекқорлары үшін қолжетімді.",
+        "Test connection": "Қосылымды тексеру",
+        "Text": "Мәтін",
+        "Text / Markdown": "Мәтін / Markdown",
+        "Text align": "Мәтінді туралау",
+        "Text embedded in email": "Email-ге кірістірілген мәтін",
+        "The API response from %s does not match the IDatabaseTable interface.": "%s API жауабы IDatabaseTable интерфейсіне сәйкес келмейді.",
+        "The CSS for individual dashboards can be altered here, or in the dashboard view where changes are immediately visible": "Жеке дашбордтарға арналған CSS-ті осында немесе дашборд көрінісінде өзгертуге болады, онда өзгерістер бірден көрінеді",
+        "The CTAS (create table as select) doesn't have a SELECT statement at the end. Please make sure your query has a SELECT as its last statement. Then, try running your query again.": "CTAS (create table as select) соңында SELECT операторы жоқ. Сұрауыңыздың соңғы операторы SELECT екеніне көз жеткізіңіз. Содан кейін сұрауыңызды қайта іске қосып көріңіз.",
+        "The GeoJsonLayer takes in GeoJSON formatted data and renders it as interactive polygons, lines and points (circles, icons and/or texts).": "GeoJsonLayer GeoJSON пішіміндегі деректерді қабылдайды және оны интерактивті полигондар, сызықтар және нүктелер (шеңберлер, белгішелер және/немесе мәтіндер) ретінде көрсетеді.",
+        "The Sankey chart visually tracks the movement and transformation of values across\n          system stages. Nodes represent stages, connected by links depicting value flow. Node\n          height corresponds to the visualized metric, providing a clear representation of\n          value distribution and transformation.": "Sankey диаграммасы жүйе кезеңдеріндегі мәндердің қозғалысы мен трансформациясын визуалды түрде бақылайды. Түйіндер кезеңдерді білдіреді, мән ағынын бейнелейтін сілтемелермен байланысқан. Түйін биіктігі визуализацияланған көрсеткішке сәйкес келеді, бұл мәндердің таралуы мен трансформациясының анық көрінісін береді.",
+        "The URL is missing the dataset_id or slice_id parameters.": "URL мекенжайында dataset_id немесе slice_id параметрлері жоқ.",
+        "The X-axis is not on the filters list": "X осі сүзгілер тізімінде жоқ",
+        "The X-axis is not on the filters list which will prevent it from being used in time range filters in dashboards. Would you like to add it to the filters list?": "X осі сүзгілер тізімінде жоқ, бұл оны дашбордтардағы уақыт ауқымы сүзгілерінде пайдалануға кедергі жасайды. Оны сүзгілер тізіміне қосқыңыз келе ме?",
+        "The annotation has been saved": "Аннотация сақталды",
+        "The annotation has been updated": "Аннотация жаңартылды",
+        "The background color of the charts.": "Диаграммалардың өң түсі.",
+        "The category of source nodes used to assign colors. If a node is associated with more than one category, only the first will be used.": "Түстерді тағайындау үшін қолданылатын бастапқы түйіндер санаты. Егер түйін бірнеше санатпен байланысты болса, тек біріншісі қолданылады.",
+        "The classic. Great for showing how much of a company each investor gets, what demographics follow your blog, or what portion of the budget goes to the military industrial complex.\n\n        Pie charts can be difficult to interpret precisely. If clarity of relative proportion is important, consider using a bar or other chart type instead.": "Классикалық. Әр инвестордың компаниядан қанша алатынын, блогыңызды қандай демографиялық топтар оқитынын немесе бюджеттің қандай бөлігі әскери өнеркәсіп кешеніне кететінін көрсету үшін тамаша. Дөңгелек диаграммаларды дәл түсіндіру қиын болуы мүмкін. Егер салыстырмалы пропорцияның анықтығы маңызды болса, оның орнына бағандық немесе басқа диаграмма түрін пайдалануды қарастырыңыз.",
+        "The color for points and clusters in RGB": "Нүктелер мен кластерлерге арналған RGB түсі",
+        "The color of the elements border": "Элементтер шекарасының түсі",
+        "The color of the isoband": "Изожолақ түсі",
+        "The color of the isoline": "Изосызық түсі",
+        "The color scheme for rendering chart": "Диаграмманы көрсетуге арналған түс схемасы",
+        "The color scheme is determined by the related dashboard.\n        Edit the color scheme in the dashboard properties.": "Түс схемасы тиісті дашбордпен анықталады. Түс схемасын дашборд сипаттарында өңдеңіз.",
+        "The color used when a value doesn't match any defined breakpoints.": "Мән ешқандай анықталған үзіліс нүктелеріне сәйкес келмегенде қолданылатын түс.",
+        "The colors of this chart might be overridden by custom label colors of the related dashboard.\n    Check the JSON metadata in the Advanced settings.": "Бұл диаграмманың түстері тиісті дашбордтың реттелетін белгі түстерімен ауыстырылуы мүмкін. Кеңейтілген параметрлердегі JSON метадеректерін тексеріңіз.",
+        "The column header label": "Баған тақырыбының белгісі",
+        "The column to be used as the source of the edge.": "Жиектің көзі ретінде пайдаланылатын баған.",
+        "The column to be used as the target of the edge.": "Жиектің мақсаты ретінде пайдаланылатын баған.",
+        "The column was deleted or renamed in the database.": "Баған дерекқорда жойылды немесе аты өзгертілді.",
+        "The configuration for the map layers": "Карта қабаттарының конфигурациясы",
+        "The corner radius of the chart background": "Диаграмма фонының бұрыштық радиусы",
+        "The country code standard that Superset should expect to find in the [country] column": "Superset [country] бағанында табуы керек ел кодының стандарты",
+        "The dashboard has been saved": "Дашборд сақталды",
+        "The data source seems to have been deleted": "Дереккөз жойылған сияқты",
+        "The database": "Дерекқор",
+        "The database columns that contains lines information": "Сызықтар ақпаратын қамтитын дерекқор бағандары",
+        "The database could not be found": "Дерекқор табылмады",
+        "The database is currently running too many queries.": "Дерекқор қазіргі уақытта тым көп сұрауларды орындауда.",
+        "The database is under an unusual load.": "Дерекқор әдеттен тыс жүктемеде.",
+        "The database referenced in this query was not found. Please contact an administrator for further assistance or try again.": "Осы сұрауда көрсетілген дерекқор табылмады. Қосымша көмек алу үшін әкімшіге хабарласыңыз немесе әрекетті қайталаңыз.",
+        "The database returned an unexpected error.": "Дерекқор күтпеген қатені қайтарды.",
+        "The database that was used to generate this query could not be found": "Осы сұрауды жасау үшін пайдаланылған дерекқор табылмады",
+        "The database was deleted.": "Дерекқор жойылды.",
+        "The database was not found.": "Дерекқор табылмады.",
+        "The dataset": "Деректер жиыны",
+        "The dataset associated with this chart no longer exists": "Бұл диаграммамен байланысты деректер жиыны енді жоқ",
+        "The dataset column/metric that returns the values on your chart's x-axis.": "Диаграмманың x осіндегі мәндерді қайтаратын деректер жиынының бағаны/өлшемі.",
+        "The dataset column/metric that returns the values on your chart's y-axis.": "Диаграмманың y осіндегі мәндерді қайтаратын деректер жиынының бағаны/өлшемі.",
+        "The dataset columns will be automatically synced\n              based on the changes in your SQL query. If your changes don't\n              impact the column definitions, you might want to skip this step.": "Деректер жиынының бағандары SQL сұрауыңыздағы өзгерістерге байланысты автоматты түрде синхрондалады. Егер өзгерістеріңіз баған анықтамаларына әсер етпесе, бұл қадамды өткізіп жіберуіңізге болады.",
+        "The dataset configuration exposed here\n                affects all the charts using this dataset.\n                Be mindful that changing settings\n                here may affect other charts\n                in undesirable ways.": "Мұнда көрсетілген деректер жиынының конфигурациясы осы деректер жиынын пайдаланатын барлық диаграммаларға әсер етеді. Мұндағы параметрлерді өзгерту басқа диаграммаларға қажетсіз жолдармен әсер етуі мүмкін екенін ескеріңіз.",
+        "The dataset has been saved": "Деректер жиыны сақталды",
+        "The dataset linked to this chart may have been deleted.": "Бұл диаграммаға сілтенген деректер жиыны жойылған болуы мүмкін.",
+        "The datasource couldn't be loaded": "Дереккөз жүктелмеді",
+        "The datasource is too large to query.": "Дереккөз сұрау үшін тым үлкен.",
+        "The default catalog that should be used for the connection.": "Қосылым үшін пайдаланылуы тиіс әдепкі каталог.",
+        "The default schema that should be used for the connection.": "Қосылым үшін пайдаланылуы тиіс әдепкі схема.",
+        "The description can be displayed as widget headers in the dashboard view. Supports markdown.": "Сипаттама дашборд көрінісінде виджет тақырыптары ретінде көрсетілуі мүмкін. Markdown қолдайды.",
+        "The display name of your dashboard": "Дашбордың көрсетілетін аты",
+        "The distance between cells, in pixels": "Ұяшықтар арасындағы қашықтық, пиксельмен",
+        "The duration of time in seconds before the cache is invalidated. Set to -1 to bypass the cache.": "Кэш жарамсыз деп танылғанға дейінгі уақыт ұзақтығы (секундпен). Кэшті айналып өту үшін -1 мәнін орнатыңыз.",
+        "The encoding format of the lines": "Сызықтардың кодтау пішімі",
+        "The engine_params object gets unpacked into the sqlalchemy.create_engine call.": "engine_params нысаны sqlalchemy.create_engine қоңырауына ашылады.",
+        "The exponent to compute all sizes from. \"EXP\" only": "Барлық өлшемдерді есептеуге арналған дәреже көрсеткіші. Тек \"EXP\"",
+        "The extension %(id)s could not be loaded.": "%(id)s кеңейтімі жүктелмеді.",
+        "The extent of the map on application start. FIT DATA automatically sets the extent so that all data points are included in the viewport. CUSTOM allows users to define the extent manually.": "Қолданба іске қосылғанда картаның ауқымы. FIT DATA барлық деректер нүктелері көру аймағына кіретіндей етіп ауқымды автоматты түрде орнатады. CUSTOM пайдаланушыларға ауқымды қолмен анықтауға мүмкіндік береді.",
+        "The following entries in `series_columns` are missing in `columns`: %(columns)s. ": "`series_columns` ішіндегі келесі жазбалар `columns` ішінде жоқ: %(columns)s. ",
+        "The following filters have the 'Select first filter value by default'\n                    option checked and could not be loaded, which is preventing the dashboard\n                    from rendering: %s": "Келесі сүзгілерде 'Әдепкі бойынша бірінші сүзгі мәнін таңдау' опциясы белгіленген және жүктелмеді, бұл дашбордтың көрсетілуіне кедергі келтіруде: %s",
+        "The function to use when aggregating points into groups": "Нүктелерді топтарға біріктіру кезінде қолданылатын функция",
+        "The group has been created successfully.": "Топ сәтті құрылды.",
+        "The group has been updated successfully.": "Топ сәтті жаңартылды.",
+        "The height of the current zoom level to compute all heights from": "Барлық биіктіктерді есептеу үшін ағымдағы масштабтау деңгейінің биіктігі",
+        "The histogram chart displays the distribution of a dataset by\n          representing the frequency or count of values within different ranges or bins.\n          It helps visualize patterns, clusters, and outliers in the data and provides\n          insights into its shape, central tendency, and spread.": "Гистограмма диаграммасы әртүрлі диапазондардағы немесе себеттердегі мәндердің жиілігін немесе санын көрсету арқылы деректер жиынының таралуын көрсетеді. Ол деректердегі үлгілерді, кластерлерді және ауытқуларды визуализациялауға көмектеседі және оның пішіні, орталық тенденциясы және таралуы туралы түсінік береді.",
+        "The host \"%(hostname)s\" might be down and can't be reached.": "\"%(hostname)s\" хосты істен шыққан болуы мүмкін және оған қол жеткізу мүмкін емес.",
+        "The host \"%(hostname)s\" might be down, and can't be reached on port %(port)s.": "\"%(hostname)s\" хосты істен шыққан болуы мүмкін және %(port)s портында оған қол жеткізу мүмкін емес.",
+        "The host might be down, and can't be reached on the provided port.": "Хост істен шыққан болуы мүмкін және берілген портта оған қол жеткізу мүмкін емес.",
+    }
+
+    count = 0
+    for entry in po:
+        if entry.msgid in translations:
+            entry.msgstr = translations[entry.msgid]
+            if 'fuzzy' in entry.flags:
+                entry.flags.remove('fuzzy')
+            count += 1
+    
+    po.save(chunk_file)
+    print(f"Updated {count} translations in {chunk_file}")
+
+if __name__ == "__main__":
+    translate_part_24()

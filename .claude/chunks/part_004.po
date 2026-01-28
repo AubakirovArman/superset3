@@ -1,0 +1,497 @@
+#
+msgid ""
+msgstr ""
+
+#, python-format
+msgid "An error occurred while fetching owners values: %s"
+msgstr "Иелердің мәндерін алу кезінде қате орын алды: %s"
+
+#, python-format
+msgid "An error occurred while fetching schema values: %s"
+msgstr "Схема мәндерін алу кезінде қате орын алды: %s"
+
+msgid "An error occurred while fetching tab state"
+msgstr "Қойынды күйін алу кезінде қате орын алды"
+
+msgid "An error occurred while fetching table metadata"
+msgstr "Кесте метадеректерін алу кезінде қате орын алды"
+
+msgid ""
+"An error occurred while fetching table metadata. Please contact your "
+"administrator."
+msgstr ""
+"Кесте метадеректерін алу кезінде қате орын алды. Әкімшіге хабарласыңыз."
+
+#, python-format
+msgid "An error occurred while fetching theme datasource values: %s"
+msgstr "Тақырып дереккөзінің мәндерін алу кезінде қате орын алды: %s"
+
+msgid "An error occurred while fetching usage data"
+msgstr "Пайдалану деректерін алу кезінде қате орын алды"
+
+#, python-format
+msgid "An error occurred while fetching user values: %s"
+msgstr "Пайдаланушы мәндерін алу кезінде қате орын алды: %s"
+
+msgid "An error occurred while formatting SQL"
+msgstr "SQL пішімдеу кезінде қате орын алды"
+
+#, python-format
+msgid "An error occurred while importing %s: %s"
+msgstr "%s импорттау кезінде қате орын алды: %s"
+
+msgid "An error occurred while loading dashboard information."
+msgstr "Дашборд ақпаратын жүктеу кезінде қате орын алды."
+
+msgid "An error occurred while loading the SQL"
+msgstr "SQL жүктеу кезінде қате орын алды"
+
+msgid "An error occurred while opening Explore"
+msgstr "Зерттеуді ашу кезінде қате орын алды"
+
+msgid "An error occurred while overwriting the dataset"
+msgstr "Деректер жиынын қайта жазу кезінде қате орын алды"
+
+msgid "An error occurred while parsing the key."
+msgstr "Кілтті талдау кезінде қате орын алды."
+
+msgid "An error occurred while pruning logs "
+msgstr "Журналдарды тазалау кезінде қате орын алды "
+
+msgid ""
+"An error occurred while removing query. Please contact your administrator."
+msgstr "Сұрауды жою кезінде қате орын алды. Әкімшіге хабарласыңыз."
+
+msgid ""
+"An error occurred while removing the table schema. Please contact your "
+"administrator."
+msgstr "Кесте схемасын жою кезінде қате орын алды. Әкімшіге хабарласыңыз."
+
+#, python-format
+msgid "An error occurred while rendering the visualization: %s"
+msgstr "Визуализацияны көрсету кезінде қате орын алды: %s"
+
+msgid "An error occurred while starring this chart"
+msgstr "Бұл диаграмманы таңдаулыларға қосу кезінде қате орын алды"
+
+msgid ""
+"An error occurred while storing your query in the backend. To avoid losing "
+"your changes, please save your query using the \"Save Query\" button."
+msgstr ""
+"Сұрауды серверде сақтау кезінде қате орын алды. Өзгерістерді жоғалтпау үшін "
+"\"Сұрауды сақтау\" түймесін пайдаланып сұрауды сақтаңыз."
+
+#, python-format
+msgid "An error occurred while syncing permissions for %s: %s"
+msgstr "%s үшін рұқсаттарды синхрондау кезінде қате орын алды: %s"
+
+msgid "An error occurred while updating the extension."
+msgstr "Кеңейтімді жаңарту кезінде қате орын алды."
+
+msgid "An error occurred while updating the value."
+msgstr "Мәнді жаңарту кезінде қате орын алды."
+
+msgid "An error occurred while upserting the extension."
+msgstr "Кеңейтімді кірістіру/жаңарту кезінде қате орын алды."
+
+msgid "An error occurred while upserting the value."
+msgstr "Мәнді кірістіру/жаңарту кезінде қате орын алды."
+
+msgid "An unexpected error occurred"
+msgstr "Күтпеген қате орын алды"
+
+msgid "Anchor to"
+msgstr "Байлау"
+
+msgid "Angle at which to end progress axis"
+msgstr "Прогресс осін аяқтау бұрышы"
+
+msgid "Angle at which to start progress axis"
+msgstr "Прогресс осін бастау бұрышы"
+
+msgid "Animation"
+msgstr "Анимация"
+
+msgid "Annotation"
+msgstr "Аннотация"
+
+#, python-format
+msgid "Annotation Layer %s"
+msgstr "Аннотация қабаты %s"
+
+msgid "Annotation Layers"
+msgstr "Аннотация қабаттары"
+
+msgid "Annotation Slice Configuration"
+msgstr "Аннотация тілімінің конфигурациясы"
+
+msgid "Annotation could not be created."
+msgstr "Аннотация жасалмады."
+
+msgid "Annotation could not be updated."
+msgstr "Аннотация жаңартылмады."
+
+msgid "Annotation layer"
+msgstr "Аннотация қабаты"
+
+msgid "Annotation layer could not be created."
+msgstr "Аннотация қабаты жасалмады."
+
+msgid "Annotation layer could not be updated."
+msgstr "Аннотация қабаты жаңартылмады."
+
+msgid "Annotation layer description columns"
+msgstr "Аннотация қабатының сипаттама бағандары"
+
+msgid "Annotation layer has associated annotations."
+msgstr "Аннотация қабатында байланысты аннотациялар бар."
+
+msgid "Annotation layer interval end"
+msgstr "Аннотация қабатының интервалының соңы"
+
+msgid "Annotation layer name"
+msgstr "Аннотация қабатының атауы"
+
+msgid "Annotation layer not found."
+msgstr "Аннотация қабаты табылмады."
+
+msgid "Annotation layer opacity"
+msgstr "Аннотация қабатының мөлдірлігі"
+
+msgid "Annotation layer parameters are invalid."
+msgstr "Аннотация қабатының параметрлері жарамсыз."
+
+msgid "Annotation layer stroke"
+msgstr "Аннотация қабатының штрихы"
+
+msgid "Annotation layer time column"
+msgstr "Аннотация қабатының уақыт бағаны"
+
+msgid "Annotation layer title column"
+msgstr "Аннотация қабатының тақырып бағаны"
+
+msgid "Annotation layer type"
+msgstr "Аннотация қабатының түрі"
+
+msgid "Annotation layer value"
+msgstr "Аннотация қабатының мәні"
+
+msgid "Annotation layers"
+msgstr "Аннотация қабаттары"
+
+msgid "Annotation layers are still loading."
+msgstr "Аннотация қабаттары әлі жүктелуде."
+
+msgid "Annotation layers could not be deleted."
+msgstr "Аннотация қабаттарын жою мүмкін болмады."
+
+msgid "Annotation not found."
+msgstr "Аннотация табылмады."
+
+msgid "Annotation parameters are invalid."
+msgstr "Аннотация параметрлері жарамсыз."
+
+msgid "Annotation source"
+msgstr "Аннотация көзі"
+
+msgid "Annotation source type"
+msgstr "Аннотация көзінің түрі"
+
+msgid "Annotation template created"
+msgstr "Аннотация шаблоны жасалды"
+
+msgid "Annotation template updated"
+msgstr "Аннотация шаблоны жаңартылды"
+
+msgid "Annotations and Layers"
+msgstr "Аннотациялар және қабаттар"
+
+msgid "Annotations and layers"
+msgstr "Аннотациялар және қабаттар"
+
+msgid "Annotations could not be deleted."
+msgstr "Аннотацияларды жою мүмкін болмады."
+
+msgid "Ant Design Theme Editor"
+msgstr "Ant Design тақырып редакторы"
+
+msgid "Any"
+msgstr "Кез келген"
+
+msgid "Any additional detail to show in the certification tooltip."
+msgstr "Сертификаттау кеңесінде көрсетілетін кез келген қосымша мәлімет."
+
+msgid ""
+"Any color palette selected here will override the colors applied to this "
+"dashboard's individual charts"
+msgstr ""
+"Осы жерде таңдалған кез келген түстер палитрасы осы дашбордтың жеке "
+"диаграммаларына қолданылған түстерді қайта жазады"
+
+msgid ""
+"Any dashboards using these themes will be automatically dissociated from "
+"them."
+msgstr ""
+"Осы тақырыптарды пайдаланатын кез келген дашбордтар олардан автоматты түрде "
+"ажыратылады."
+
+msgid ""
+"Any dashboards using this theme will be automatically dissociated from it."
+msgstr ""
+"Осы тақырыпты пайдаланатын кез келген дашбордтар одан автоматты түрде "
+"ажыратылады."
+
+msgid ""
+"Any databases that allow connections via SQL Alchemy URIs can be added. "
+msgstr ""
+"SQL Alchemy URI арқылы қосылуға мүмкіндік беретін кез келген дерекқорларды "
+"қосуға болады. "
+
+msgid ""
+"Any databases that allow connections via SQL Alchemy URIs can be added. "
+"Learn about how to connect a database driver "
+msgstr ""
+"SQL Alchemy URI арқылы қосылуға мүмкіндік беретін кез келген дерекқорларды "
+"қосуға болады. Дерекқор драйверін қосу туралы біліңіз "
+
+#, python-format
+msgid "Applied cross-filters (%d)"
+msgstr "Қолданылған кросс-сүзгілер (%d)"
+
+#, python-format
+msgid "Applied filters (%d)"
+msgstr "Қолданылған сүзгілер (%d)"
+
+#, python-format
+msgid "Applied filters (%s)"
+msgstr "Қолданылған сүзгілер (%s)"
+
+#, python-format
+msgid "Applied filters: %s"
+msgstr "Қолданылған сүзгілер: %s"
+
+msgid ""
+"Applied rolling window did not return any data. Please make sure the source "
+"query satisfies the minimum periods defined in the rolling window."
+msgstr ""
+"Қолданылған жылжымалы терезе ешқандай деректерді қайтармады. Бастапқы "
+"сұраудың жылжымалы терезеде анықталған ең аз кезеңдерді қанағаттандыратынына"
+" көз жеткізіңіз."
+
+msgid "Apply"
+msgstr "Қолдану"
+
+msgid "Apply Filter"
+msgstr "Сүзгіні қолдану"
+
+msgid "Apply another dashboard filter"
+msgstr "Басқа дашборд сүзгісін қолдану"
+
+msgid "Apply conditional color formatting to metric"
+msgstr "Өлшемге шартты түс пішімдеуін қолдану"
+
+msgid "Apply conditional color formatting to metrics"
+msgstr "Өлшемдерге шартты түс пішімдеуін қолдану"
+
+msgid "Apply conditional color formatting to numeric columns"
+msgstr "Сандық бағандарға шартты түс пішімдеуін қолдану"
+
+msgid ""
+"Apply custom CSS to the dashboard. Use class names or element selectors to "
+"target specific components."
+msgstr ""
+"Дашбордқа арнайы CSS қолданыңыз. Арнайы компоненттерді нысанаға алу үшін "
+"сынып атауларын немесе элемент селекторларын пайдаланыңыз."
+
+msgid "Apply filters"
+msgstr "Сүзгілерді қолдану"
+
+msgid "Apply metrics on"
+msgstr "Өлшемдерді қолдану"
+
+msgid "April"
+msgstr "Сәуір"
+
+msgid "Arc"
+msgstr "Доға"
+
+msgid "Are you sure you intend to overwrite the following values?"
+msgstr "Келесі мәндерді қайта жазғыңыз келетініне сенімдісіз бе?"
+
+msgid "Are you sure you want to cancel?"
+msgstr "Болдырмағыңыз келетініне сенімдісіз бе?"
+
+msgid "Are you sure you want to delete"
+msgstr "Жойғыңыз келетініне сенімдісіз бе"
+
+#, python-format
+msgid "Are you sure you want to delete %s?"
+msgstr "%s жойғыңыз келетініне сенімдісіз бе?"
+
+#, python-format
+msgid "Are you sure you want to delete the selected %s?"
+msgstr "Таңдалған %s жойғыңыз келетініне сенімдісіз бе?"
+
+msgid "Are you sure you want to delete the selected annotations?"
+msgstr "Таңдалған аннотацияларды жойғыңыз келетініне сенімдісіз бе?"
+
+msgid "Are you sure you want to delete the selected charts?"
+msgstr "Таңдалған диаграммаларды жойғыңыз келетініне сенімдісіз бе?"
+
+msgid "Are you sure you want to delete the selected dashboards?"
+msgstr "Таңдалған дашбордтарды жойғыңыз келетініне сенімдісіз бе?"
+
+msgid "Are you sure you want to delete the selected datasets?"
+msgstr "Таңдалған деректер жиындарын жойғыңыз келетініне сенімдісіз бе?"
+
+msgid "Are you sure you want to delete the selected groups?"
+msgstr "Таңдалған топтарды жойғыңыз келетініне сенімдісіз бе?"
+
+msgid "Are you sure you want to delete the selected layers?"
+msgstr "Таңдалған қабаттарды жойғыңыз келетініне сенімдісіз бе?"
+
+msgid "Are you sure you want to delete the selected queries?"
+msgstr "Таңдалған сұрауларды жойғыңыз келетініне сенімдісіз бе?"
+
+msgid "Are you sure you want to delete the selected roles?"
+msgstr "Таңдалған рөлдерді жойғыңыз келетініне сенімдісіз бе?"
+
+msgid "Are you sure you want to delete the selected rules?"
+msgstr "Таңдалған ережелерді жойғыңыз келетініне сенімдісіз бе?"
+
+msgid "Are you sure you want to delete the selected tags?"
+msgstr "Таңдалған тегтерді жойғыңыз келетініне сенімдісіз бе?"
+
+msgid "Are you sure you want to delete the selected templates?"
+msgstr "Таңдалған шаблондарды жойғыңыз келетініне сенімдісіз бе?"
+
+msgid "Are you sure you want to delete the selected themes?"
+msgstr "Таңдалған тақырыптарды жойғыңыз келетініне сенімдісіз бе?"
+
+msgid "Are you sure you want to delete the selected users?"
+msgstr "Таңдалған пайдаланушыларды жойғыңыз келетініне сенімдісіз бе?"
+
+msgid "Are you sure you want to overwrite this dataset?"
+msgstr "Бұл деректер жиынын қайта жазғыңыз келетініне сенімдісіз бе?"
+
+msgid "Are you sure you want to proceed?"
+msgstr "Жалғастырғыңыз келетініне сенімдісіз бе?"
+
+msgid ""
+"Are you sure you want to remove the system dark theme? The application will "
+"fall back to the configuration file dark theme."
+msgstr ""
+"Жүйелік қараңғы тақырыпты жойғыңыз келетініне сенімдісіз бе? Қолданба "
+"конфигурация файлының қараңғы тақырыбына қайтады."
+
+msgid ""
+"Are you sure you want to remove the system default theme? The application "
+"will fall back to the configuration file default."
+msgstr ""
+"Жүйелік әдепкі тақырыпты жойғыңыз келетініне сенімдісіз бе? Қолданба "
+"конфигурация файлының әдепкі мәніне қайтады."
+
+msgid "Are you sure you want to save and apply changes?"
+msgstr "Өзгерістерді сақтап, қолданғыңыз келетініне сенімдісіз бе?"
+
+#, python-format
+msgid ""
+"Are you sure you want to set \"%s\" as the system dark theme? This will "
+"apply to all users who haven't set a personal preference."
+msgstr ""
+"\"%s\" жүйелік қараңғы тақырып ретінде орнатқыңыз келетініне сенімдісіз бе? "
+"Бұл жеке қалауын орнатпаған барлық пайдаланушыларға қолданылады."
+
+#, python-format
+msgid ""
+"Are you sure you want to set \"%s\" as the system default theme? This will "
+"apply to all users who haven't set a personal preference."
+msgstr ""
+"\"%s\" жүйелік әдепкі тақырып ретінде орнатқыңыз келетініне сенімдісіз бе? "
+"Бұл жеке қалауын орнатпаған барлық пайдаланушыларға қолданылады."
+
+msgid "Area"
+msgstr "Аудан"
+
+msgid "Area Chart"
+msgstr "Аудандық диаграмма"
+
+msgid "Area chart"
+msgstr "Аудандық диаграмма"
+
+msgid "Area chart opacity"
+msgstr "Аудандық диаграмма мөлдірлігі"
+
+msgid ""
+"Area charts are similar to line charts in that they represent variables with"
+" the same scale, but area charts stack the metrics on top of each other."
+msgstr ""
+"Аудандық диаграммалар сызықтық диаграммаларға ұқсас, өйткені олар "
+"айнымалыларды бірдей масштабпен көрсетеді, бірақ аудандық диаграммалар "
+"көрсеткіштерді бір-бірінің үстіне жинайды."
+
+msgid "Arrow"
+msgstr "Көрсеткі"
+
+msgid "Ascending"
+msgstr "Өсу ретімен"
+
+msgid "Assign a set of parameters as"
+msgstr "Параметрлер жиынтығын келесідей тағайындаңыз"
+
+msgid "Assist"
+msgstr "Көмек"
+
+msgid "Asynchronous query execution"
+msgstr "Асинхронды сұрауды орындау"
+
+msgid "Attribution"
+msgstr "Атрибуция"
+
+msgid "August"
+msgstr "Тамыз"
+
+msgid "Authorization needed"
+msgstr "Авторизация қажет"
+
+msgid "Auto"
+msgstr "Авто"
+
+msgid "Auto Zoom"
+msgstr "Автоматты масштабтау"
+
+msgid "Autocomplete"
+msgstr "Автотолтыру"
+
+msgid "Autocomplete filters"
+msgstr "Автотолтыру сүзгілері"
+
+msgid "Autocomplete query predicate"
+msgstr "Автотолтыру сұрау предикаты"
+
+msgid "Automatically adjust column width based on available space"
+msgstr "Қолжетімді орынға негізделген баған енін автоматты түрде реттеу"
+
+msgid "Automatically adjust column width based on content"
+msgstr "Мазмұнға негізделген баған енін автоматты түрде реттеу"
+
+msgid "Automatically sync columns"
+msgstr "Бағандарды автоматты түрде синхрондау"
+
+msgid "Autosize All Columns"
+msgstr "Барлық бағандарды автоматты өлшемдеу"
+
+msgid "Autosize Column"
+msgstr "Бағанды автоматты өлшемдеу"
+
+msgid "Autosize This Column"
+msgstr "Осы бағанды автоматты өлшемдеу"
+
+msgid "Autosize all columns"
+msgstr "Барлық бағандарды автоматты өлшемдеу"
+
+msgid "Available Handlebars Helpers in Superset:"
+msgstr "Superset-те қолжетімді Handlebars көмекшілері:"
+
+msgid "Available sorting modes:"
+msgstr "Қолжетімді сұрыптау режимдері:"
